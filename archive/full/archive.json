@@ -639,6 +639,28 @@
    "hypothesis": "Manhattan distance is computationally simpler and, given the grid structure, should produce similar spatial clustering patterns (E4) and trait responses (E5).",
    "ncd_canonical": 0.3231,
    "audited": false
+  },
+  {
+   "id": "b39f5cf77847dbc9",
+   "trajectory": 4,
+   "parent": "24112049e6b70bb5",
+   "C": 6078,
+   "eq_distance": 0.923890878335972,
+   "label": "mechanism",
+   "delta_C": 12,
+   "digests": [
+    "e339667b0817b8d8",
+    "8a0e87d081cd118a",
+    "48ffcef36ca55fc6"
+   ],
+   "generation": 48,
+   "desc": "```str_replace",
+   "move": "",
+   "mechanism": "",
+   "action": "",
+   "hypothesis": "",
+   "ncd_canonical": 0.4499,
+   "audited": false
   }
  ],
  "audits": [
@@ -847,12 +869,12 @@
    }
   }
  ],
- "generation": 47,
+ "generation": 49,
  "trajectory": 4,
  "trajectory_start_gen": 42,
  " trajectory_started_at": "2026-11-08T20:28:46+00:00",
- "last_best_improvement_gen": 45,
- "attempts_since_improvement": 10,
- "trajectory_attempts": 21,
+ "last_best_improvement_gen": 48,
+ "attempts_since_improvement": 7,
+ "trajectory_attempts": 33,
  "trajectory_started_at": "2026-11-24T17:20:14+00:00"
 }
