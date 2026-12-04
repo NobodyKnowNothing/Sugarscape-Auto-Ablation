@@ -15,7 +15,8 @@
       "cross_trajectory_history": {
         "T1": "kept",
         "T2": "kept",
-        "T3": "kept"
+        "T3": "kept",
+        "T4": "kept"
       }
     },
     "move_welfare": {
@@ -26,12 +27,13 @@
       "cross_trajectory_history": {
         "T1": "kept",
         "T2": "kept",
-        "T3": "kept"
+        "T3": "kept",
+        "T4": "kept"
       }
     },
     "move_tiebreak": {
       "rule": "Among best cells prefer the nearest (euclidean, 1% tolerance), then random",
-      "status": "replaced",
+      "status": "kept",
       "canonical_knockout": null,
       "evidence": [
         {
@@ -89,7 +91,8 @@
       "cross_trajectory_history": {
         "T1": "kept",
         "T2": "kept",
-        "T3": "replaced"
+        "T3": "replaced",
+        "T4": "replaced"
       }
     },
     "welfare": {
@@ -118,7 +121,8 @@
       "cross_trajectory_history": {
         "T1": "kept",
         "T2": "kept",
-        "T3": "kept"
+        "T3": "kept",
+        "T4": "kept"
       }
     },
     "metabolism": {
@@ -129,7 +133,8 @@
       "cross_trajectory_history": {
         "T1": "kept",
         "T2": "kept",
-        "T3": "kept"
+        "T3": "kept",
+        "T4": "kept"
       }
     },
     "death": {
@@ -140,7 +145,8 @@
       "cross_trajectory_history": {
         "T1": "kept",
         "T2": "kept",
-        "T3": "kept"
+        "T3": "kept",
+        "T4": "kept"
       }
     },
     "vision": {
@@ -151,7 +157,8 @@
       "cross_trajectory_history": {
         "T1": "kept",
         "T2": "kept",
-        "T3": "kept"
+        "T3": "kept",
+        "T4": "kept"
       }
     },
     "trade": {
@@ -162,7 +169,8 @@
       "cross_trajectory_history": {
         "T1": "kept",
         "T2": "kept",
-        "T3": "kept"
+        "T3": "kept",
+        "T4": "kept"
       }
     },
     "mrs_stop": {
@@ -191,7 +199,8 @@
       "cross_trajectory_history": {
         "T1": "removed",
         "T2": "kept",
-        "T3": "kept"
+        "T3": "kept",
+        "T4": "kept"
       }
     },
     "price_rule": {
@@ -202,7 +211,8 @@
       "cross_trajectory_history": {
         "T1": "kept",
         "T2": "kept",
-        "T3": "kept"
+        "T3": "kept",
+        "T4": "kept"
       }
     },
     "heterogeneity": {
@@ -213,7 +223,8 @@
       "cross_trajectory_history": {
         "T1": "kept",
         "T2": "kept",
-        "T3": "kept"
+        "T3": "kept",
+        "T4": "kept"
       }
     },
     "two_goods": {
@@ -224,7 +235,8 @@
       "cross_trajectory_history": {
         "T1": "kept",
         "T2": "kept",
-        "T3": "kept"
+        "T3": "kept",
+        "T4": "kept"
       }
     },
     "random_activation": {
@@ -235,7 +247,8 @@
       "cross_trajectory_history": {
         "T1": "kept",
         "T2": "kept",
-        "T3": "kept"
+        "T3": "kept",
+        "T4": "kept"
       }
     },
     "mesa_framework": {
@@ -298,7 +311,8 @@
       "cross_trajectory_history": {
         "T1": "kept",
         "T2": "replaced",
-        "T3": "replaced"
+        "T3": "replaced",
+        "T4": "kept"
       }
     }
   }

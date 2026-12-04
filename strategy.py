@@ -55,7 +55,17 @@ except ImportError:
 # ===========================================================================
 
 def get_distance(cell_1, cell_2):
-    return math.dist(cell_1.coordinate, cell_2.coordinate)
+    """
+    Calculate the Euclidean distance between two positions
+
+    used in trade.move()
+    """
+
+    x1, y1 = cell_1.coordinate
+    x2, y2 = cell_2.coordinate
+    dx = x1 - x2
+    dy = y1 - y2
+    return math.sqrt(dx**2 + dy**2)
 
 class Trader(CellAgent):
     """
@@ -82,6 +92,15 @@ class Trader(CellAgent):
         self.metabolism_spice = metabolism_spice
         self.vision = vision
 
+    def get_trader(self, cell):
+        """
+        helper function used in self.trade_with_neighbors()
+        """
+
+        for agent in cell.agents:
+            if isinstance(agent, Trader):
+                return agent
+
     def calculate_welfare(self, sugar, spice):
         """
         helper function
@@ -97,6 +116,13 @@ class Trader(CellAgent):
         return sugar ** (self.metabolism_sugar / m_total) * spice ** (
             self.metabolism_spice / m_total
         )
+
+    def is_starved(self):
+        """
+        Helper function for self.maybe_die()
+        """
+
+        return (self.sugar <= 0) or (self.spice <= 0)
 
     def calculate_MRS(self, sugar, spice):
         """
@@ -159,12 +185,17 @@ class Trader(CellAgent):
         ):
             return False
 
-        # trade criteria - are both agents better off?
+        # trade criteria #1 - are both agents better off?
         both_agents_better_off = (
             welfare_self < self.calculate_welfare(self_sugar, self_spice)
         ) and (welfare_other < other.calculate_welfare(other_sugar, other_spice))
 
-        if not both_agents_better_off:
+        # trade criteria #2 is their mrs crossing with potential trade
+        mrs_not_crossing = self.calculate_MRS(
+            self_sugar, self_spice
+        ) > other.calculate_MRS(other_sugar, other_spice)
+
+        if not (both_agents_better_off and mrs_not_crossing):
             return False
 
         # criteria met, execute trade
@@ -284,7 +315,11 @@ class Trader(CellAgent):
         self.spice -= self.metabolism_spice
 
     def maybe_die(self):
-        if (self.sugar <= 0) or (self.spice <= 0):
+        """
+        Function to remove Traders who have consumed all their sugar or spice
+        """
+
+        if self.is_starved():
             self.remove()
 
     def step(self):
@@ -294,9 +329,18 @@ class Trader(CellAgent):
         self.maybe_die()
 
     def trade_with_neighbors(self):
+        """
+        Function for trader agents to decide who to trade with in three parts
+
+        1- identify neighbors who can trade
+        2- trade (2 sessions)
+        3- collect data
+        """
+        # iterate through traders in neighboring cells and trade
         for a in self.cell.get_neighborhood(radius=self.vision).agents:
-            if isinstance(a, Trader):
-                self.trade(a)
+            self.trade(a)
+
+        return
 
 # ===========================================================================
 # Sugarscape Model (from model.py)

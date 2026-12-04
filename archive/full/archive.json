@@ -594,7 +594,7 @@
    "action": "refactor",
    "hypothesis": "Inlining small, single-use helper functions reduces the total number of lines and method definitions without changing the agent's behavior.",
    "ncd_canonical": 0.2866,
-   "audited": false
+   "audited": true
   },
   {
    "id": "24112049e6b70bb5",
@@ -616,7 +616,7 @@
    "action": "refactor",
    "hypothesis": "Pure refactoring using modern standard library functions like `math.dist` reduces the code size without altering the logic, stochasticity, or emergent features.",
    "ncd_canonical": 0.4422,
-   "audited": false
+   "audited": true
   },
   {
    "id": "b4ac967789844c95",
@@ -638,7 +638,7 @@
    "action": "substitute",
    "hypothesis": "Manhattan distance is computationally simpler and, given the grid structure, should produce similar spatial clustering patterns (E4) and trait responses (E5).",
    "ncd_canonical": 0.3231,
-   "audited": false
+   "audited": true
   },
   {
    "id": "b39f5cf77847dbc9",
@@ -660,7 +660,24 @@
    "action": "",
    "hypothesis": "",
    "ncd_canonical": 0.4499,
-   "audited": false
+   "audited": true
+  },
+  {
+   "id": "af314acdce5789e2",
+   "trajectory": 5,
+   "parent": null,
+   "C": 6158,
+   "eq_distance": 0.0,
+   "label": "origin",
+   "delta_C": 0,
+   "digests": [
+    "6e61de32fd87a22b",
+    "71dbacda95640fe3",
+    "b1f2aaa5749d37ab"
+   ],
+   "generation": 54,
+   "desc": "canonical Sugarscape origin (trajectory 5)",
+   "audited": true
   }
  ],
  "audits": [
@@ -867,14 +884,58 @@
     "worst": 0.1191351187562028,
     "any_statistic_union": 0.6373694318620797
    }
+  },
+  {
+   "trajectory": 4,
+   "model": "b39f5cf77847dbc9",
+   "time": "2026-12-04T07:05:49+00:00",
+   "passed": true,
+   "features": {
+    "E1": "pass",
+    "E2": "pass",
+    "E3": "pass",
+    "E4": "pass",
+    "E5": "pass"
+   },
+   "reason": "",
+   "eq_distance": 0.9659564451598095,
+   "located_failures": [],
+   "coverage": {
+    "per_statistic": {
+     "gini_T|trade": 0.013200709498197849,
+     "gini_c1|trade": 0.001876402148921511,
+     "top10_T|trade": 0.0627478310370801,
+     "cv_T|trade": 0.012102536589054531,
+     "loghill_T|trade": 0.035415788640848066,
+     "plateau_frac|trade": 0.02031568407318992,
+     "disp_late|trade": 0.03262147527685157,
+     "disp_decay|trade": 0.034243773286014696,
+     "price_level|trade": 0.0,
+     "exch_rate|trade": 0.03698811223392073,
+     "drc_c1|trade": 2.829996995439927e-05,
+     "drc_T|trade": 0.015240794361092012,
+     "moran_T|trade": 0.002163523642719015,
+     "gini_T|notrade": 0.013189333362272753,
+     "gini_c1|notrade": 0.0,
+     "top10_T|notrade": 0.0485501760552062,
+     "cv_T|notrade": 0.007892182990258994,
+     "loghill_T|notrade": 0.03342501830554862,
+     "plateau_frac|notrade": 0.05692335870581684,
+     "drc_c1|notrade": 0.011561245888454036,
+     "drc_T|notrade": 0.04026797656867015,
+     "moran_T|notrade": 0.02843420232756684
+    },
+    "worst": 0.0627478310370801,
+    "any_statistic_union": 0.5071884249616389
+   }
   }
  ],
- "generation": 52,
- "trajectory": 4,
- "trajectory_start_gen": 42,
+ "generation": 55,
+ "trajectory": 5,
+ "trajectory_start_gen": 54,
  " trajectory_started_at": "2026-11-08T20:28:46+00:00",
- "last_best_improvement_gen": 48,
- "attempts_since_improvement": 19,
- "trajectory_attempts": 45,
- "trajectory_started_at": "2026-11-24T17:20:14+00:00"
+ "last_best_improvement_gen": 54,
+ "attempts_since_improvement": 4,
+ "trajectory_attempts": 4,
+ "trajectory_started_at": "2026-12-04T07:05:51+00:00"
 }

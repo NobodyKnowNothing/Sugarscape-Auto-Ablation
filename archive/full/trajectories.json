@@ -263,5 +263,81 @@
         "desc": "Replace Agent objects with NumPy arrays"
       }
     ]
+  },
+  {
+    "trajectory_id": 4,
+    "started_at": "2026-11-24T17:20:14+00:00",
+    "completed_at": "2026-12-04T07:05:49+00:00",
+    "start_generation": 43,
+    "end_generation": 54,
+    "generations_run": 12,
+    "attempts_evaluated": 53,
+    "variants_accepted": 4,
+    "origin_id": "af314acdce5789e2",
+    "origin_C": 6158,
+    "champion_id": "b39f5cf77847dbc9",
+    "champion_C": 6078,
+    "champion_eq_distance": 0.923890878335972,
+    "total_bytes_saved": 80,
+    "compression_ratio": 0.987,
+    "bytes_saved_refactor": 68.0,
+    "bytes_saved_mechanism": 12.0,
+    "mechanisms_modified": {
+      "move_tiebreak": "replaced"
+    },
+    "mechanisms_kept": [
+      "growback",
+      "move_welfare",
+      "welfare",
+      "metabolism",
+      "death",
+      "vision",
+      "trade",
+      "mrs_stop",
+      "price_rule",
+      "heterogeneity",
+      "two_goods",
+      "random_activation",
+      "mesa_framework"
+    ],
+    "plateau_reason": "frontier_stagnation: 6 generations (27 attempts) without C_min improvement (95% upper bound on per-attempt improvement rate p < 0.105)",
+    "lineage": [
+      {
+        "id": "af314acdce5789e2",
+        "C": 6158,
+        "delta_C": 0,
+        "label": "origin",
+        "move": "",
+        "mechanism": "",
+        "desc": "canonical Sugarscape origin (trajectory 4)"
+      },
+      {
+        "id": "619ffc258f450a9d",
+        "C": 6126,
+        "delta_C": 32,
+        "label": "refactor",
+        "move": "refactor",
+        "mechanism": "none",
+        "desc": "Inline `get_trader` and `is_starved` to reduce function call overhead and code size."
+      },
+      {
+        "id": "24112049e6b70bb5",
+        "C": 6090,
+        "delta_C": 36,
+        "label": "refactor",
+        "move": "refactor",
+        "mechanism": "none",
+        "desc": "Use `math.dist` and simplify the initialization."
+      },
+      {
+        "id": "b39f5cf77847dbc9",
+        "C": 6078,
+        "delta_C": 12,
+        "label": "mechanism",
+        "move": "",
+        "mechanism": "",
+        "desc": "```str_replace"
+      }
+    ]
   }
 ]
