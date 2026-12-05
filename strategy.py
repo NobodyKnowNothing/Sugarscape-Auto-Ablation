@@ -54,19 +54,6 @@ except ImportError:
 # Agent Helper Functions & Trader Class (from agents.py)
 # ===========================================================================
 
-def get_distance(cell_1, cell_2):
-    """
-    Calculate the Euclidean distance between two positions
-
-    used in trade.move()
-    """
-
-    x1, y1 = cell_1.coordinate
-    x2, y2 = cell_2.coordinate
-    dx = x1 - x2
-    dy = y1 - y2
-    return math.sqrt(dx**2 + dy**2)
-
 class Trader(CellAgent):
     """
     Trader:
@@ -135,20 +122,6 @@ class Trader(CellAgent):
 
         return (spice / self.metabolism_spice) / (sugar / self.metabolism_sugar)
 
-    def calculate_sell_spice_amount(self, price):
-        """
-        helper function for self.maybe_sell_spice() which is called from
-        self.trade()
-        """
-
-        if price >= 1:
-            sugar = 1
-            spice = int(price)
-        else:
-            sugar = int(1 / price)
-            spice = 1
-        return sugar, spice
-
     def sell_spice(self, other, sugar, spice):
         """
         used in self.maybe_sell_spice()
@@ -167,7 +140,8 @@ class Trader(CellAgent):
         helper function for self.trade()
         """
 
-        sugar_exchanged, spice_exchanged = self.calculate_sell_spice_amount(price)
+        sugar_exchanged = 1 if price >= 1 else int(1 / price)
+        spice_exchanged = int(price) if price >= 1 else 1
 
         # Assess new sugar and spice amount - what if change did occur
         self_sugar = self.sugar + sugar_exchanged
@@ -294,12 +268,12 @@ class Trader(CellAgent):
             if math.isclose(welfare, max_welfare)
         ]
 
-        min_dist = min(get_distance(self.cell, cell) for cell in candidates)
+        min_dist_sq = min((self.cell.coordinate[0]-cell.coordinate[0])**2 + (self.cell.coordinate[1]-cell.coordinate[1])**2 for cell in candidates)
 
         final_candidates = [
             cell
             for cell in candidates
-            if math.isclose(get_distance(self.cell, cell), min_dist, rel_tol=1e-02)
+            if math.isclose((self.cell.coordinate[0]-cell.coordinate[0])**2 + (self.cell.coordinate[1]-cell.coordinate[1])**2, min_dist_sq, rel_tol=1e-02)
         ]
 
         # 4. Move Agent

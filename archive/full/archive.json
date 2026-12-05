@@ -678,6 +678,50 @@
    "generation": 54,
    "desc": "canonical Sugarscape origin (trajectory 5)",
    "audited": true
+  },
+  {
+   "id": "919eb286117d3865",
+   "trajectory": 5,
+   "parent": "af314acdce5789e2",
+   "C": 6114,
+   "eq_distance": 0.8332097929772286,
+   "label": "refactor",
+   "delta_C": 44,
+   "digests": [
+    "6e61de32fd87a22b",
+    "71dbacda95640fe3",
+    "b1f2aaa5749d37ab"
+   ],
+   "generation": 56,
+   "desc": "Inline helper functions `get_distance` and `calculate_sell_spice_amount` to reduce call overhead and line count.",
+   "move": "refactor",
+   "mechanism": "none",
+   "action": "refactor",
+   "hypothesis": "Inlining these small, single-use logic blocks removes function overhead and reduces the total number of lines and symbols without altering any behavior.",
+   "ncd_canonical": 0.5436,
+   "audited": false
+  },
+  {
+   "id": "6c1cfca52d5c69f8",
+   "trajectory": 5,
+   "parent": "919eb286117d3865",
+   "C": 6106,
+   "eq_distance": 0.7080579744612799,
+   "label": "refactor",
+   "delta_C": 8,
+   "digests": [
+    "6e61de32fd87a22b",
+    "71dbacda95640fe3",
+    "b1f2aaa5749d37ab"
+   ],
+   "generation": 57,
+   "desc": "Substitute Euclidean distance with squared Euclidean distance in the movement tie-breaker.",
+   "move": "substitute_rule",
+   "mechanism": "move_tiebreak",
+   "action": "substitute",
+   "hypothesis": "Since the square root is a monotonic function, minimizing squared distance is mathematically identical to minimizing Euclidean distance, thus preserving the tie-breaking behavior exactly while removing expensive calculations.",
+   "ncd_canonical": 0.5442,
+   "audited": false
   }
  ],
  "audits": [
@@ -930,12 +974,12 @@
    }
   }
  ],
- "generation": 55,
+ "generation": 57,
  "trajectory": 5,
  "trajectory_start_gen": 54,
  " trajectory_started_at": "2026-11-08T20:28:46+00:00",
- "last_best_improvement_gen": 54,
- "attempts_since_improvement": 4,
- "trajectory_attempts": 4,
+ "last_best_improvement_gen": 57,
+ "attempts_since_improvement": 1,
+ "trajectory_attempts": 12,
  "trajectory_started_at": "2026-12-04T07:05:51+00:00"
 }

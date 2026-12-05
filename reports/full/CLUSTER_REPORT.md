@@ -1,8 +1,8 @@
 # Sugarscape Auto-Ablation: Behavioral Clustering & Attractor Report (`full`)
 
-- **Updated**: `2026-12-04T07:11:41+00:00`
+- **Updated**: `2026-12-05T15:34:44+00:00`
 - **Active Trajectory**: `Trajectory #5` (`4` plateau resets completed)
-- **Total Attempts Logged**: `202` (`140` with full behavioral vectors)
+- **Total Attempts Logged**: `210` (`147` with full behavioral vectors)
 
 ![Behavioral Attractor Map](./attractor_map.svg)
 
@@ -18,17 +18,17 @@ Each trajectory starts from the canonical flattened Mesa Sugarscape (`canonical_
 | **T2** | ✅ Plateaued & Reset | 15 | 61 | `6158` B | `1175` B (`5869928c303c094b`) | **-4983 B** | `0.858` | mesa_framework:replaced | frontier_stagnation: 6 generations (27 attempts) without C_min improvement (95% upper bound on per-attempt improvement rate p < 0.105) |
 | **T3** | ✅ Plateaued & Reset | 17 | 59 | `6158` B | `1074` B (`ced26fba3b702b5f`) | **-5084 B** | `0.875` | move_tiebreak:replaced, mesa_framework:replaced | diminishing_returns: relative C reduction over last 6 generations is 0.0000% (< 0.20% threshold) with 0 mechanism-level acceptances |
 | **T4** | ✅ Plateaued & Reset | 12 | 53 | `6158` B | `6078` B (`b39f5cf77847dbc9`) | **-80 B** | `0.450` | move_tiebreak:replaced | frontier_stagnation: 6 generations (27 attempts) without C_min improvement (95% upper bound on per-attempt improvement rate p < 0.105) |
-| **T5** | 🔄 Active | — | — | — | `6158` B (`af314acdce5789e2`) | — | `0.000` | (in progress) | active trajectory |
+| **T5** | 🔄 Active | — | — | — | `6106` B (`6c1cfca52d5c69f8`) | — | `0.544` | (in progress) | active trajectory |
 
 ### Cross-Trajectory Champion Convergence (Pairwise AST Normalized Compression Distance)
 
 | Champion | T1 | T2 | T3 | T4 | T5 |
 | :--- | :---: | :---: | :---: | :---: | :---: |
-| **T1** | `0.000` | `0.860` | `0.877` | `0.443` | `0.169` |
-| **T2** | `0.867` | `0.000` | `0.785` | `0.866` | `0.867` |
-| **T3** | `0.882` | `0.776` | `0.000` | `0.879` | `0.882` |
-| **T4** | `0.436` | `0.854` | `0.872` | `0.000` | `0.457` |
-| **T5** | `0.173` | `0.858` | `0.875` | `0.450` | `0.000` |
+| **T1** | `0.000` | `0.860` | `0.877` | `0.443` | `0.545` |
+| **T2** | `0.867` | `0.000` | `0.785` | `0.866` | `0.868` |
+| **T3** | `0.882` | `0.776` | `0.000` | `0.879` | `0.878` |
+| **T4** | `0.436` | `0.854` | `0.872` | `0.000` | `0.485` |
+| **T5** | `0.543` | `0.856` | `0.871` | `0.481` | `0.000` |
 
 ---
 
@@ -38,12 +38,12 @@ Rejected attempts are clustered in standardized behavioral response space and ma
 
 | Cluster | Archetype | Count | Trajectories Hit | Cross-Trajectory? | Failed Features | Top Failing Statistics | Nearest Control | Targeted Mechanisms |
 | :---: | :--- | :---: | :---: | :---: | :---: | :--- | :--- | :--- |
-| **`F1`** | E2+E3 Breakdown (~ko_no_mrs_stop) | `13` | T1, T2, T3, T4 | 🔥 **YES** | `E2, E3, E5, E1, E4` | `pop_traj(l2), plateau_frac(l2), disp_traj(l2)` | `ko_no_mrs_stop` | move_tiebreak (8), two_goods (2), mesa_framework (1) |
+| **`F1`** | E2+E3 Breakdown (~ko_no_mrs_stop) | `14` | T1, T2, T3, T4, T5 | 🔥 **YES** | `E2, E3, E5, E1, E4` | `pop_traj(l2), plateau_frac(l2), disp_traj(l2)` | `ko_no_mrs_stop` | move_tiebreak (9), two_goods (2), mesa_framework (1) |
 | **`F2`** | E1+E2 Breakdown (~ko_ignore_regrowth) | `6` | T1, T2, T3, T4 | 🔥 **YES** | `E1, E2, E3, E4, E5` | `loghill_T(slope), disp_late(slope), drc_T(slope)` | `ko_ignore_regrowth` | mesa_framework (2), growback (1), price_rule (1) |
 | **`F3`** | E1+E2 Breakdown (~ko_ignore_regrowth) | `2` | T2 | No | `E1, E2, E3, E4, E5` | `plateau_frac(slope), pop_traj(l2), disp_late(slope)` | `ko_ignore_regrowth` | heterogeneity (1), none (1) |
 | **`F4`** | E1+E2 Breakdown (~ko_ignore_endowment) | `1` | T2 | No | `E1, E2, E3, E4` | `—` | `ko_ignore_endowment` | heterogeneity (1) |
 | **`F5`** | E1+E2 Breakdown (~null_static_agents) | `1` | T4 | No | `E1, E2, E3, E4, E5` | `exch_rate(slope), exch_rate(l2)` | `null_static_agents` | trade (1) |
-| **`G0`** | Stage 0 Gate Rejection (Complexity / Guard / Smoke) | `87` | T1, T2, T3, T4, T5 | 🔥 **YES** | `Stage 0/1` | `—` | `stage_0_gate` | mesa_framework (28), two_goods (15), none (12) |
+| **`G0`** | Stage 0 Gate Rejection (Complexity / Guard / Smoke) | `91` | T1, T2, T3, T4, T5 | 🔥 **YES** | `Stage 0/1` | `—` | `stage_0_gate` | mesa_framework (29), two_goods (15), none (12) |
 | **`G1`** | Stage 1 Gate Rejection (Complexity / Guard / Smoke) | `3` | T2, T3 | 🔥 **YES** | `Stage 0/1` | `—` | `stage_1_gate` | mesa_framework (2), none (1) |
 
 ---
@@ -56,15 +56,15 @@ Worst-case feature discrepancy ratio ($\text{ratio} < 1.0$ passes equivalence; $
 | :--- | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | **`growback`** | compressible | `2` (`1` / `1`) | — | `1.99` | `1.61` | `1.81` | `1.58` | `3.13` | `F2` |
 | **`move_welfare`** | untested/under-explored | `0` (`0` / `0`) | — | `0.00` | `0.00` | `0.00` | `0.00` | `0.00` | `none` |
-| **`move_tiebreak`** | compressible | `21` (`6` / `15`) | T3, T4 | `2.18` | `2.22` | `2.27` | `3.60` | `6.36` | `F1` |
+| **`move_tiebreak`** | compressible | `23` (`7` / `16`) | T3, T4 | `2.18` | `2.22` | `2.27` | `3.60` | `6.36` | `F1` |
 | **`welfare`** | compressible | `2` (`1` / `1`) | — | `0.75` | `0.80` | `0.63` | `0.63` | `0.63` | `G0` |
 | **`metabolism`** | untested/under-explored | `1` (`0` / `1`) | — | `0.00` | `0.00` | `0.00` | `0.00` | `0.00` | `G0` |
 | **`death`** | untested/under-explored | `0` (`0` / `0`) | — | `0.00` | `0.00` | `0.00` | `0.00` | `0.00` | `none` |
 | **`vision`** | untested/under-explored | `0` (`0` / `0`) | — | `0.00` | `0.00` | `0.00` | `0.00` | `0.00` | `none` |
 | **`trade`** | compressible | `11` (`2` / `9`) | — | `1.52` | `1.65` | `26.57` | `1.67` | `33.43` | `G0` |
 | **`mrs_stop`** | compressible | `5` (`3` / `2`) | T1 | `0.79` | `0.55` | `0.81` | `0.56` | `0.78` | `G0` |
-| **`price_rule`** | compressible | `6` (`1` / `5`) | — | `2.26` | `1.32` | `3.12` | `1.35` | `4.16` | `G0` |
-| **`heterogeneity`** | load-bearing (candidate) | `4` (`0` / `4`) | — | `2.98` | `9.85` | `4.36` | `4.94` | `14.59` | `G0` |
+| **`price_rule`** | compressible | `7` (`1` / `6`) | — | `2.26` | `1.32` | `3.12` | `1.35` | `4.16` | `G0` |
+| **`heterogeneity`** | load-bearing (candidate) | `5` (`0` / `5`) | — | `2.98` | `9.85` | `4.36` | `4.94` | `14.59` | `G0` |
 | **`two_goods`** | compressible | `18` (`1` / `17`) | — | `1.06` | `1.77` | `1.36` | `1.22` | `1.64` | `G0` |
-| **`random_activation`** | compressible | `7` (`1` / `6`) | — | `1.36` | `0.79` | `0.87` | `0.91` | `1.19` | `G0` |
-| **`mesa_framework`** | compressible | `36` (`3` / `33`) | T2, T3 | `1.73` | `1.75` | `1.85` | `1.34` | `4.53` | `G0` |
+| **`random_activation`** | compressible | `8` (`1` / `7`) | — | `1.36` | `0.79` | `0.87` | `0.91` | `1.19` | `G0` |
+| **`mesa_framework`** | compressible | `37` (`3` / `34`) | T2, T3 | `1.73` | `1.75` | `1.85` | `1.34` | `4.53` | `G0` |
