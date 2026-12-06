@@ -1,8 +1,8 @@
 # Sugarscape Auto-Ablation: Behavioral Clustering & Attractor Report (`full`)
 
-- **Updated**: `2026-12-05T15:34:44+00:00`
+- **Updated**: `2026-12-06T15:23:13+00:00`
 - **Active Trajectory**: `Trajectory #5` (`4` plateau resets completed)
-- **Total Attempts Logged**: `210` (`147` with full behavioral vectors)
+- **Total Attempts Logged**: `218` (`151` with full behavioral vectors)
 
 ![Behavioral Attractor Map](./attractor_map.svg)
 
@@ -43,7 +43,7 @@ Rejected attempts are clustered in standardized behavioral response space and ma
 | **`F3`** | E1+E2 Breakdown (~ko_ignore_regrowth) | `2` | T2 | No | `E1, E2, E3, E4, E5` | `plateau_frac(slope), pop_traj(l2), disp_late(slope)` | `ko_ignore_regrowth` | heterogeneity (1), none (1) |
 | **`F4`** | E1+E2 Breakdown (~ko_ignore_endowment) | `1` | T2 | No | `E1, E2, E3, E4` | `—` | `ko_ignore_endowment` | heterogeneity (1) |
 | **`F5`** | E1+E2 Breakdown (~null_static_agents) | `1` | T4 | No | `E1, E2, E3, E4, E5` | `exch_rate(slope), exch_rate(l2)` | `null_static_agents` | trade (1) |
-| **`G0`** | Stage 0 Gate Rejection (Complexity / Guard / Smoke) | `91` | T1, T2, T3, T4, T5 | 🔥 **YES** | `Stage 0/1` | `—` | `stage_0_gate` | mesa_framework (29), two_goods (15), none (12) |
+| **`G0`** | Stage 0 Gate Rejection (Complexity / Guard / Smoke) | `94` | T1, T2, T3, T4, T5 | 🔥 **YES** | `Stage 0/1` | `—` | `stage_0_gate` | mesa_framework (31), two_goods (15), none (12) |
 | **`G1`** | Stage 1 Gate Rejection (Complexity / Guard / Smoke) | `3` | T2, T3 | 🔥 **YES** | `Stage 0/1` | `—` | `stage_1_gate` | mesa_framework (2), none (1) |
 
 ---
@@ -54,7 +54,7 @@ Worst-case feature discrepancy ratio ($\text{ratio} < 1.0$ passes equivalence; $
 
 | Mechanism | Classification | Attempts (Acc / Rej) | Trajectories Modified | Max E1 | Max E2 | Max E3 | Max E4 | Max E5 | Primary Failure Attractor |
 | :--- | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| **`growback`** | compressible | `2` (`1` / `1`) | — | `1.99` | `1.61` | `1.81` | `1.58` | `3.13` | `F2` |
+| **`growback`** | compressible | `3` (`1` / `2`) | — | `1.99` | `1.61` | `1.81` | `1.58` | `3.13` | `F2` |
 | **`move_welfare`** | untested/under-explored | `0` (`0` / `0`) | — | `0.00` | `0.00` | `0.00` | `0.00` | `0.00` | `none` |
 | **`move_tiebreak`** | compressible | `23` (`7` / `16`) | T3, T4 | `2.18` | `2.22` | `2.27` | `3.60` | `6.36` | `F1` |
 | **`welfare`** | compressible | `2` (`1` / `1`) | — | `0.75` | `0.80` | `0.63` | `0.63` | `0.63` | `G0` |
@@ -67,4 +67,4 @@ Worst-case feature discrepancy ratio ($\text{ratio} < 1.0$ passes equivalence; $
 | **`heterogeneity`** | load-bearing (candidate) | `5` (`0` / `5`) | — | `2.98` | `9.85` | `4.36` | `4.94` | `14.59` | `G0` |
 | **`two_goods`** | compressible | `18` (`1` / `17`) | — | `1.06` | `1.77` | `1.36` | `1.22` | `1.64` | `G0` |
 | **`random_activation`** | compressible | `8` (`1` / `7`) | — | `1.36` | `0.79` | `0.87` | `0.91` | `1.19` | `G0` |
-| **`mesa_framework`** | compressible | `37` (`3` / `34`) | T2, T3 | `1.73` | `1.75` | `1.85` | `1.34` | `4.53` | `G0` |
+| **`mesa_framework`** | compressible | `39` (`3` / `36`) | T2, T3 | `1.73` | `1.75` | `1.85` | `1.34` | `4.53` | `G0` |

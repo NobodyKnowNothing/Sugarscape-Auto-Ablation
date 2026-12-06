@@ -722,6 +722,28 @@
    "hypothesis": "Since the square root is a monotonic function, minimizing squared distance is mathematically identical to minimizing Euclidean distance, thus preserving the tie-breaking behavior exactly while removing expensive calculations.",
    "ncd_canonical": 0.5442,
    "audited": false
+  },
+  {
+   "id": "03df6c71470ab395",
+   "trajectory": 5,
+   "parent": "af314acdce5789e2",
+   "C": 6138,
+   "eq_distance": 0.731281338052524,
+   "label": "refactor",
+   "delta_C": 20,
+   "digests": [
+    "6e61de32fd87a22b",
+    "71dbacda95640fe3",
+    "b1f2aaa5749d37ab"
+   ],
+   "generation": 58,
+   "desc": "Inline the small helper methods `is_starved`, `calculate_MRS`, and `calculate_welfare` to reduce function call overhead.",
+   "move": "refactor",
+   "mechanism": "none",
+   "action": "refactor",
+   "hypothesis": "Inlining simple arithmetic expressions directly into the methods that use them reduces the number of defined functions and call overhead without altering the logic.",
+   "ncd_canonical": 0.2164,
+   "audited": false
   }
  ],
  "audits": [
@@ -974,12 +996,12 @@
    }
   }
  ],
- "generation": 57,
+ "generation": 59,
  "trajectory": 5,
  "trajectory_start_gen": 54,
  " trajectory_started_at": "2026-11-08T20:28:46+00:00",
  "last_best_improvement_gen": 57,
- "attempts_since_improvement": 1,
- "trajectory_attempts": 12,
+ "attempts_since_improvement": 9,
+ "trajectory_attempts": 20,
  "trajectory_started_at": "2026-12-04T07:05:51+00:00"
 }
