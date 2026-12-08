@@ -744,6 +744,28 @@
    "hypothesis": "Inlining simple arithmetic expressions directly into the methods that use them reduces the number of defined functions and call overhead without altering the logic.",
    "ncd_canonical": 0.2164,
    "audited": false
+  },
+  {
+   "id": "030c8657853b01dc",
+   "trajectory": 5,
+   "parent": "6c1cfca52d5c69f8",
+   "C": 1197,
+   "eq_distance": 0.7566964542494752,
+   "label": "mechanism",
+   "delta_C": 4909,
+   "digests": [
+    "e38ce3cabcf80f2d",
+    "19d96bbba1b41621",
+    "1c06903d720e9aea"
+   ],
+   "generation": 62,
+   "desc": "Replace Mesa framework with custom NumPy grid and agent loop.",
+   "move": "replace_library",
+   "mechanism": "mesa_framework",
+   "action": "replace",
+   "hypothesis": "A custom NumPy-based implementation removes the overhead of the Mesa `Model`, `Agent`, and `Grid` classes. By strictly adhering to the resource regrowth, movement, and trade rules, the same emergent society-level patterns can be produced with significantly less executed code.",
+   "ncd_canonical": 0.852,
+   "audited": false
   }
  ],
  "audits": [
@@ -996,12 +1018,12 @@
    }
   }
  ],
- "generation": 60,
+ "generation": 62,
  "trajectory": 5,
  "trajectory_start_gen": 54,
  " trajectory_started_at": "2026-11-08T20:28:46+00:00",
- "last_best_improvement_gen": 57,
- "attempts_since_improvement": 9,
- "trajectory_attempts": 20,
+ "last_best_improvement_gen": 62,
+ "attempts_since_improvement": 0,
+ "trajectory_attempts": 28,
  "trajectory_started_at": "2026-12-04T07:05:51+00:00"
 }

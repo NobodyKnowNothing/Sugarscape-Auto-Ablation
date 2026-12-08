@@ -306,6 +306,23 @@
             "E5": "pass"
           },
           "eq_distance": 0.7188163653339676
+        },
+        {
+          "trajectory": 5,
+          "generation": 62,
+          "candidate": "030c8657853b01dc",
+          "action": "replace",
+          "description": "Replace Mesa framework with custom NumPy grid and agent loop.",
+          "hypothesis": "A custom NumPy-based implementation removes the overhead of the Mesa `Model`, `Agent`, and `Grid` classes. By strictly adhering to the resource regrowth, movement, and trade rules, the same emergent society-level patterns can be produced with significantly less executed code.",
+          "judge_hash": "7fb5260dd83ddfd8",
+          "features": {
+            "E1": "pass",
+            "E2": "pass",
+            "E3": "pass",
+            "E4": "pass",
+            "E5": "pass"
+          },
+          "eq_distance": 0.7566964542494752
         }
       ],
       "cross_trajectory_history": {
