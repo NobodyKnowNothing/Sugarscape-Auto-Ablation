@@ -1,8 +1,8 @@
 # Sugarscape Auto-Ablation: Behavioral Clustering & Attractor Report (`full`)
 
-- **Updated**: `2026-12-08T18:31:30+00:00`
+- **Updated**: `2026-12-09T21:20:32+00:00`
 - **Active Trajectory**: `Trajectory #5` (`4` plateau resets completed)
-- **Total Attempts Logged**: `226` (`157` with full behavioral vectors)
+- **Total Attempts Logged**: `238` (`167` with full behavioral vectors)
 
 ![Behavioral Attractor Map](./attractor_map.svg)
 
@@ -38,12 +38,12 @@ Rejected attempts are clustered in standardized behavioral response space and ma
 
 | Cluster | Archetype | Count | Trajectories Hit | Cross-Trajectory? | Failed Features | Top Failing Statistics | Nearest Control | Targeted Mechanisms |
 | :---: | :--- | :---: | :---: | :---: | :---: | :--- | :--- | :--- |
-| **`F1`** | E2+E3 Breakdown (~ko_no_mrs_stop) | `15` | T1, T2, T3, T4, T5 | 🔥 **YES** | `E2, E3, E5, E1, E4` | `pop_traj(l2), plateau_frac(l2), disp_traj(l2)` | `ko_no_mrs_stop` | move_tiebreak (10), two_goods (2), mesa_framework (1) |
+| **`F1`** | E2+E3 Breakdown (~ko_no_mrs_stop) | `17` | T1, T2, T3, T4, T5 | 🔥 **YES** | `E2, E3, E5, E1, E4` | `pop_traj(l2), plateau_frac(l2), disp_traj(l2)` | `ko_no_mrs_stop` | move_tiebreak (10), two_goods (2), mesa_framework (2) |
 | **`F2`** | E1+E2 Breakdown (~ko_ignore_regrowth) | `7` | T1, T2, T3, T4, T5 | 🔥 **YES** | `E1, E2, E3, E4, E5` | `disp_late(slope), loghill_T(slope), drc_T(slope)` | `ko_ignore_regrowth` | mesa_framework (3), growback (1), price_rule (1) |
-| **`F3`** | E1+E2 Breakdown (~ko_ignore_regrowth) | `2` | T2 | No | `E1, E2, E3, E4, E5` | `plateau_frac(slope), pop_traj(l2), disp_late(slope)` | `ko_ignore_regrowth` | heterogeneity (1), none (1) |
-| **`F4`** | E1+E2 Breakdown (~ko_ignore_endowment) | `1` | T2 | No | `E1, E2, E3, E4` | `—` | `ko_ignore_endowment` | heterogeneity (1) |
-| **`F5`** | E1+E2 Breakdown (~null_static_agents) | `1` | T4 | No | `E1, E2, E3, E4, E5` | `exch_rate(slope), exch_rate(l2)` | `null_static_agents` | trade (1) |
-| **`G0`** | Stage 0 Gate Rejection (Complexity / Guard / Smoke) | `97` | T1, T2, T3, T4, T5 | 🔥 **YES** | `Stage 0/1` | `—` | `stage_0_gate` | mesa_framework (31), two_goods (15), none (13) |
+| **`F3`** | E1+E2 Breakdown (~null_static_agents) | `2` | T4, T5 | 🔥 **YES** | `E1, E2, E3, E4, E5` | `exch_rate(slope), exch_rate(l2)` | `null_static_agents` | trade (2) |
+| **`F4`** | E1+E2 Breakdown (~ko_ignore_regrowth) | `2` | T2 | No | `E1, E2, E3, E4, E5` | `plateau_frac(slope), pop_traj(l2), disp_late(slope)` | `ko_ignore_regrowth` | heterogeneity (1), none (1) |
+| **`F5`** | E1+E2 Breakdown (~ko_ignore_endowment) | `1` | T2 | No | `E1, E2, E3, E4` | `—` | `ko_ignore_endowment` | heterogeneity (1) |
+| **`G0`** | Stage 0 Gate Rejection (Complexity / Guard / Smoke) | `104` | T1, T2, T3, T4, T5 | 🔥 **YES** | `Stage 0/1` | `—` | `stage_0_gate` | mesa_framework (32), two_goods (16), none (16) |
 | **`G1`** | Stage 1 Gate Rejection (Complexity / Guard / Smoke) | `3` | T2, T3 | 🔥 **YES** | `Stage 0/1` | `—` | `stage_1_gate` | mesa_framework (2), none (1) |
 
 ---
@@ -56,15 +56,15 @@ Worst-case feature discrepancy ratio ($\text{ratio} < 1.0$ passes equivalence; $
 | :--- | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | **`growback`** | compressible | `4` (`1` / `3`) | — | `1.99` | `1.61` | `1.81` | `1.58` | `3.13` | `G0` |
 | **`move_welfare`** | untested/under-explored | `0` (`0` / `0`) | — | `0.00` | `0.00` | `0.00` | `0.00` | `0.00` | `none` |
-| **`move_tiebreak`** | compressible | `24` (`7` / `17`) | T3, T4 | `2.18` | `2.22` | `2.27` | `3.60` | `6.36` | `F1` |
+| **`move_tiebreak`** | compressible | `26` (`7` / `19`) | T3, T4 | `2.18` | `2.22` | `2.27` | `3.60` | `6.36` | `F1` |
 | **`welfare`** | compressible | `2` (`1` / `1`) | — | `0.75` | `0.80` | `0.63` | `0.63` | `0.63` | `G0` |
 | **`metabolism`** | untested/under-explored | `1` (`0` / `1`) | — | `0.00` | `0.00` | `0.00` | `0.00` | `0.00` | `G0` |
 | **`death`** | untested/under-explored | `0` (`0` / `0`) | — | `0.00` | `0.00` | `0.00` | `0.00` | `0.00` | `none` |
 | **`vision`** | untested/under-explored | `0` (`0` / `0`) | — | `0.00` | `0.00` | `0.00` | `0.00` | `0.00` | `none` |
-| **`trade`** | compressible | `11` (`2` / `9`) | — | `1.52` | `1.65` | `26.57` | `1.67` | `33.43` | `G0` |
-| **`mrs_stop`** | compressible | `5` (`3` / `2`) | T1 | `0.79` | `0.55` | `0.81` | `0.56` | `0.78` | `G0` |
+| **`trade`** | compressible | `12` (`2` / `10`) | — | `1.57` | `1.65` | `26.57` | `1.67` | `33.43` | `G0` |
+| **`mrs_stop`** | compressible | `6` (`3` / `3`) | T1 | `0.79` | `0.68` | `1.03` | `0.56` | `0.78` | `G0` |
 | **`price_rule`** | compressible | `8` (`1` / `7`) | — | `2.26` | `1.32` | `3.12` | `1.35` | `4.16` | `G0` |
 | **`heterogeneity`** | load-bearing (candidate) | `5` (`0` / `5`) | — | `2.98` | `9.85` | `4.36` | `4.94` | `14.59` | `G0` |
-| **`two_goods`** | compressible | `18` (`1` / `17`) | — | `1.06` | `1.77` | `1.36` | `1.22` | `1.64` | `G0` |
+| **`two_goods`** | compressible | `19` (`1` / `18`) | — | `1.06` | `1.77` | `1.36` | `1.22` | `1.64` | `G0` |
 | **`random_activation`** | compressible | `8` (`1` / `7`) | — | `1.36` | `0.79` | `0.87` | `0.91` | `1.19` | `G0` |
-| **`mesa_framework`** | compressible | `41` (`4` / `37`) | T2, T3 | `2.20` | `2.14` | `3.52` | `1.50` | `11.71` | `G0` |
+| **`mesa_framework`** | compressible | `43` (`4` / `39`) | T2, T3 | `2.20` | `2.14` | `3.52` | `1.50` | `11.71` | `G0` |
