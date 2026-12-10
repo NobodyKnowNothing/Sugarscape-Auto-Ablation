@@ -699,7 +699,7 @@
    "action": "refactor",
    "hypothesis": "Inlining these small, single-use logic blocks removes function overhead and reduces the total number of lines and symbols without altering any behavior.",
    "ncd_canonical": 0.5436,
-   "audited": false
+   "audited": true
   },
   {
    "id": "6c1cfca52d5c69f8",
@@ -721,7 +721,7 @@
    "action": "substitute",
    "hypothesis": "Since the square root is a monotonic function, minimizing squared distance is mathematically identical to minimizing Euclidean distance, thus preserving the tie-breaking behavior exactly while removing expensive calculations.",
    "ncd_canonical": 0.5442,
-   "audited": false
+   "audited": true
   },
   {
    "id": "03df6c71470ab395",
@@ -765,7 +765,24 @@
    "action": "replace",
    "hypothesis": "A custom NumPy-based implementation removes the overhead of the Mesa `Model`, `Agent`, and `Grid` classes. By strictly adhering to the resource regrowth, movement, and trade rules, the same emergent society-level patterns can be produced with significantly less executed code.",
    "ncd_canonical": 0.852,
-   "audited": false
+   "audited": true
+  },
+  {
+   "id": "af314acdce5789e2",
+   "trajectory": 6,
+   "parent": null,
+   "C": 6158,
+   "eq_distance": 0.0,
+   "label": "origin",
+   "delta_C": 0,
+   "digests": [
+    "6e61de32fd87a22b",
+    "71dbacda95640fe3",
+    "b1f2aaa5749d37ab"
+   ],
+   "generation": 68,
+   "desc": "canonical Sugarscape origin (trajectory 6)",
+   "audited": true
   }
  ],
  "audits": [
@@ -1016,14 +1033,58 @@
     "worst": 0.0627478310370801,
     "any_statistic_union": 0.5071884249616389
    }
+  },
+  {
+   "trajectory": 5,
+   "model": "030c8657853b01dc",
+   "time": "2026-12-10T22:28:58+00:00",
+   "passed": true,
+   "features": {
+    "E1": "pass",
+    "E2": "pass",
+    "E3": "pass",
+    "E4": "pass",
+    "E5": "pass"
+   },
+   "reason": "",
+   "eq_distance": 0.8150059699057184,
+   "located_failures": [],
+   "coverage": {
+    "per_statistic": {
+     "gini_T|trade": 0.03548378265059284,
+     "gini_c1|trade": 0.0728133420411217,
+     "top10_T|trade": 0.025446614250451072,
+     "cv_T|trade": 0.028929695380330543,
+     "loghill_T|trade": 0.0,
+     "plateau_frac|trade": 0.027439775833986834,
+     "disp_late|trade": 0.10627755695711372,
+     "disp_decay|trade": 0.0647046630104316,
+     "price_level|trade": 0.020824777404403264,
+     "exch_rate|trade": 0.011213389253847746,
+     "drc_c1|trade": 0.002168873599739434,
+     "drc_T|trade": 0.017275778806328593,
+     "moran_T|trade": 0.01921131568756801,
+     "gini_T|notrade": 0.022204649572640588,
+     "gini_c1|notrade": 0.036170937471448256,
+     "top10_T|notrade": 0.04730920318385971,
+     "cv_T|notrade": 0.034755700090932186,
+     "loghill_T|notrade": 0.053443767135171204,
+     "plateau_frac|notrade": 0.04103146034041728,
+     "drc_c1|notrade": 0.03560767922219613,
+     "drc_T|notrade": 0.024159559112154953,
+     "moran_T|notrade": 0.025068270441134813
+    },
+    "worst": 0.10627755695711372,
+    "any_statistic_union": 0.7515407914458705
+   }
   }
  ],
- "generation": 65,
- "trajectory": 5,
- "trajectory_start_gen": 54,
+ "generation": 68,
+ "trajectory": 6,
+ "trajectory_start_gen": 68,
  " trajectory_started_at": "2026-11-08T20:28:46+00:00",
- "last_best_improvement_gen": 62,
- "attempts_since_improvement": 12,
- "trajectory_attempts": 40,
- "trajectory_started_at": "2026-12-04T07:05:51+00:00"
+ "last_best_improvement_gen": 68,
+ "attempts_since_improvement": 0,
+ "trajectory_attempts": 0,
+ "trajectory_started_at": "2026-12-10T22:28:59+00:00"
 }

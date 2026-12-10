@@ -339,5 +339,80 @@
         "desc": "```str_replace"
       }
     ]
+  },
+  {
+    "trajectory_id": 5,
+    "started_at": "2026-12-04T07:05:51+00:00",
+    "completed_at": "2026-12-10T22:28:58+00:00",
+    "start_generation": 55,
+    "end_generation": 68,
+    "generations_run": 14,
+    "attempts_evaluated": 52,
+    "variants_accepted": 4,
+    "origin_id": "af314acdce5789e2",
+    "origin_C": 6158,
+    "champion_id": "030c8657853b01dc",
+    "champion_C": 1197,
+    "champion_eq_distance": 0.7566964542494752,
+    "total_bytes_saved": 4961,
+    "compression_ratio": 0.1944,
+    "bytes_saved_refactor": 52.0,
+    "bytes_saved_mechanism": 4909.0,
+    "mechanisms_modified": {},
+    "mechanisms_kept": [
+      "growback",
+      "move_welfare",
+      "move_tiebreak",
+      "welfare",
+      "metabolism",
+      "death",
+      "vision",
+      "trade",
+      "mrs_stop",
+      "price_rule",
+      "heterogeneity",
+      "two_goods",
+      "random_activation",
+      "mesa_framework"
+    ],
+    "plateau_reason": "frontier_stagnation: 6 generations (24 attempts) without C_min improvement (95% upper bound on per-attempt improvement rate p < 0.117)",
+    "lineage": [
+      {
+        "id": "af314acdce5789e2",
+        "C": 6158,
+        "delta_C": 0,
+        "label": "origin",
+        "move": "",
+        "mechanism": "",
+        "desc": "canonical Sugarscape origin (trajectory 5)"
+      },
+      {
+        "id": "919eb286117d3865",
+        "C": 6114,
+        "delta_C": 44,
+        "label": "refactor",
+        "move": "refactor",
+        "mechanism": "none",
+        "desc": "Inline helper functions `get_distance` and `calculate_sell_spice_amount` to reduce call overhead and line count."
+      },
+      {
+        "id": "6c1cfca52d5c69f8",
+        "C": 6106,
+        "delta_C": 8,
+        "label": "refactor",
+        "move": "substitute_rule",
+        "mechanism": "move_tiebreak",
+        "desc": "Substitute Euclidean distance with squared Euclidean distance in the movement tie-breaker."
+      },
+      {
+        "id": "030c8657853b01dc",
+        "C": 1197,
+        "delta_C": 4909,
+        "label": "mechanism",
+        "move": "replace_library",
+        "mechanism": "mesa_framework",
+        "desc": "Replace Mesa framework with custom NumPy grid and agent loop."
+      }
+    ]
   }
 ]

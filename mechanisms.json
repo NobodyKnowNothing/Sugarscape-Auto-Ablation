@@ -16,7 +16,8 @@
         "T1": "kept",
         "T2": "kept",
         "T3": "kept",
-        "T4": "kept"
+        "T4": "kept",
+        "T5": "kept"
       }
     },
     "move_welfare": {
@@ -28,7 +29,8 @@
         "T1": "kept",
         "T2": "kept",
         "T3": "kept",
-        "T4": "kept"
+        "T4": "kept",
+        "T5": "kept"
       }
     },
     "move_tiebreak": {
@@ -92,7 +94,8 @@
         "T1": "kept",
         "T2": "kept",
         "T3": "replaced",
-        "T4": "replaced"
+        "T4": "replaced",
+        "T5": "kept"
       }
     },
     "welfare": {
@@ -122,7 +125,8 @@
         "T1": "kept",
         "T2": "kept",
         "T3": "kept",
-        "T4": "kept"
+        "T4": "kept",
+        "T5": "kept"
       }
     },
     "metabolism": {
@@ -134,7 +138,8 @@
         "T1": "kept",
         "T2": "kept",
         "T3": "kept",
-        "T4": "kept"
+        "T4": "kept",
+        "T5": "kept"
       }
     },
     "death": {
@@ -146,7 +151,8 @@
         "T1": "kept",
         "T2": "kept",
         "T3": "kept",
-        "T4": "kept"
+        "T4": "kept",
+        "T5": "kept"
       }
     },
     "vision": {
@@ -158,7 +164,8 @@
         "T1": "kept",
         "T2": "kept",
         "T3": "kept",
-        "T4": "kept"
+        "T4": "kept",
+        "T5": "kept"
       }
     },
     "trade": {
@@ -170,7 +177,8 @@
         "T1": "kept",
         "T2": "kept",
         "T3": "kept",
-        "T4": "kept"
+        "T4": "kept",
+        "T5": "kept"
       }
     },
     "mrs_stop": {
@@ -200,7 +208,8 @@
         "T1": "removed",
         "T2": "kept",
         "T3": "kept",
-        "T4": "kept"
+        "T4": "kept",
+        "T5": "kept"
       }
     },
     "price_rule": {
@@ -212,7 +221,8 @@
         "T1": "kept",
         "T2": "kept",
         "T3": "kept",
-        "T4": "kept"
+        "T4": "kept",
+        "T5": "kept"
       }
     },
     "heterogeneity": {
@@ -224,7 +234,8 @@
         "T1": "kept",
         "T2": "kept",
         "T3": "kept",
-        "T4": "kept"
+        "T4": "kept",
+        "T5": "kept"
       }
     },
     "two_goods": {
@@ -236,7 +247,8 @@
         "T1": "kept",
         "T2": "kept",
         "T3": "kept",
-        "T4": "kept"
+        "T4": "kept",
+        "T5": "kept"
       }
     },
     "random_activation": {
@@ -248,7 +260,8 @@
         "T1": "kept",
         "T2": "kept",
         "T3": "kept",
-        "T4": "kept"
+        "T4": "kept",
+        "T5": "kept"
       }
     },
     "mesa_framework": {
@@ -329,7 +342,8 @@
         "T1": "kept",
         "T2": "replaced",
         "T3": "replaced",
-        "T4": "kept"
+        "T4": "kept",
+        "T5": "kept"
       }
     }
   }
