@@ -783,6 +783,50 @@
    "generation": 68,
    "desc": "canonical Sugarscape origin (trajectory 6)",
    "audited": true
+  },
+  {
+   "id": "93c18eeb23a9426b",
+   "trajectory": 6,
+   "parent": "af314acdce5789e2",
+   "C": 6102,
+   "eq_distance": 0.8585048690467447,
+   "label": "mechanism",
+   "delta_C": 56,
+   "digests": [
+    "85d2fecd4da2ae24",
+    "28e2a7fb50eec29e",
+    "c8106c0eb2799b9a"
+   ],
+   "generation": 70,
+   "desc": "Merge trade helper functions to reduce method overhead.",
+   "move": "refactor",
+   "mechanism": "trade",
+   "action": "refactor",
+   "hypothesis": "Combining `maybe_sell_spice` and `sell_spice` into the main `trade` loop removes redundant function calls and reduces code size without altering the logic of bilateral trade.",
+   "ncd_canonical": 0.3308,
+   "audited": false
+  },
+  {
+   "id": "dfb802b2fff784b6",
+   "trajectory": 6,
+   "parent": "af314acdce5789e2",
+   "C": 6114,
+   "eq_distance": 0.7471390812324479,
+   "label": "refactor",
+   "delta_C": 44,
+   "digests": [
+    "6e61de32fd87a22b",
+    "71dbacda95640fe3",
+    "b1f2aaa5749d37ab"
+   ],
+   "generation": 71,
+   "desc": "Inline trade helper methods to reduce function call overhead and redundancy.",
+   "move": "refactor",
+   "mechanism": "trade",
+   "action": "merge",
+   "hypothesis": "The logic for calculating bundle sizes and executing the exchange is simple enough to be inlined into the decision method without changing the trade outcomes.",
+   "ncd_canonical": 0.2983,
+   "audited": false
   }
  ],
  "audits": [
@@ -1079,12 +1123,12 @@
    }
   }
  ],
- "generation": 68,
+ "generation": 71,
  "trajectory": 6,
  "trajectory_start_gen": 68,
  " trajectory_started_at": "2026-11-08T20:28:46+00:00",
- "last_best_improvement_gen": 68,
- "attempts_since_improvement": 0,
- "trajectory_attempts": 0,
+ "last_best_improvement_gen": 70,
+ "attempts_since_improvement": 7,
+ "trajectory_attempts": 12,
  "trajectory_started_at": "2026-12-10T22:28:59+00:00"
 }

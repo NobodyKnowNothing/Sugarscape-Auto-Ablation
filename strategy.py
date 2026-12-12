@@ -135,116 +135,35 @@ class Trader(CellAgent):
 
         return (spice / self.metabolism_spice) / (sugar / self.metabolism_sugar)
 
-    def calculate_sell_spice_amount(self, price):
-        """
-        helper function for self.maybe_sell_spice() which is called from
-        self.trade()
-        """
-
-        if price >= 1:
-            sugar = 1
-            spice = int(price)
-        else:
-            sugar = int(1 / price)
-            spice = 1
-        return sugar, spice
-
-    def sell_spice(self, other, sugar, spice):
-        """
-        used in self.maybe_sell_spice()
-
-        exchanges sugar and spice between traders
-        """
-
-        self.sugar += sugar
-        other.sugar -= sugar
-        self.spice -= spice
-        other.spice += spice
-        self.model.exchanges.append((self.unique_id, other.unique_id, (sugar, -spice)))
-
-    def maybe_sell_spice(self, other, price, welfare_self, welfare_other):
-        """
-        helper function for self.trade()
-        """
-
-        sugar_exchanged, spice_exchanged = self.calculate_sell_spice_amount(price)
-
-        # Assess new sugar and spice amount - what if change did occur
-        self_sugar = self.sugar + sugar_exchanged
-        other_sugar = other.sugar - sugar_exchanged
-        self_spice = self.spice - spice_exchanged
-        other_spice = other.spice + spice_exchanged
-
-        # double check to ensure agents have resources
-
-        if (
-            (self_sugar <= 0)
-            or (other_sugar <= 0)
-            or (self_spice <= 0)
-            or (other_spice <= 0)
-        ):
-            return False
-
-        # trade criteria #1 - are both agents better off?
-        both_agents_better_off = (
-            welfare_self < self.calculate_welfare(self_sugar, self_spice)
-        ) and (welfare_other < other.calculate_welfare(other_sugar, other_spice))
-
-        # trade criteria #2 is their mrs crossing with potential trade
-        mrs_not_crossing = self.calculate_MRS(
-            self_sugar, self_spice
-        ) > other.calculate_MRS(other_sugar, other_spice)
-
-        if not (both_agents_better_off and mrs_not_crossing):
-            return False
-
-        # criteria met, execute trade
-        self.sell_spice(other, sugar_exchanged, spice_exchanged)
-
-        return True
-
     def trade(self, other):
-        """
-        helper function used in trade_with_neighbors()
+        while True:
+            mrs_self = self.calculate_MRS(self.sugar, self.spice)
+            mrs_other = other.calculate_MRS(other.sugar, other.spice)
+            if math.isclose(mrs_self, mrs_other): break
 
-        other is a trader agent object
-        """
-
-        # sanity check to verify code is working as expected
-        assert self.sugar > 0
-        assert self.spice > 0
-        assert other.sugar > 0
-        assert other.spice > 0
-
-        # calculate marginal rate of substitution in Growing Artificial Societies p. 101
-        mrs_self = self.calculate_MRS(self.sugar, self.spice)
-        mrs_other = other.calculate_MRS(other.sugar, other.spice)
-
-        # calculate each agents welfare
-        welfare_self = self.calculate_welfare(self.sugar, self.spice)
-        welfare_other = other.calculate_welfare(other.sugar, other.spice)
-
-        if math.isclose(mrs_self, mrs_other):
-            return
-
-        # calculate price
-        price = math.sqrt(mrs_self * mrs_other)
-
-        if mrs_self > mrs_other:
-            # self is a sugar buyer, spice seller
-            sold = self.maybe_sell_spice(other, price, welfare_self, welfare_other)
-            # no trade - criteria not met
-            if not sold:
-                return
-        else:
-            # self is a spice buyer, sugar seller
-            sold = other.maybe_sell_spice(self, price, welfare_other, welfare_self)
-            # no trade - criteria not met
-            if not sold:
-                return
-
-        # continue trading
-        self.trade(other)
+            w_self, w_other = self.calculate_welfare(self.sugar, self.spice), other.calculate_welfare(other.sugar, other.spice)
+            price = math.sqrt(mrs_self * mrs_other)
+            
+            # Determine who sells spice (the one with higher MRS)
+            seller, buyer = (self, other) if mrs_self > mrs_other else (other, self)
+            
+            sq, sp = (1, int(price)) if price >= 1 else (int(1/price), 1)
+            
+            # Simulate trade
+            s_sugar, s_spice = seller.sugar + sq, seller.spice - sp
+            b_sugar, b_spice = buyer.sugar - sq, buyer.spice + sp
+            
+            if s_sugar <= 0 or b_sugar <= 0 or s_spice <= 0 or b_spice <= 0: break
+            
+            if (seller.calculate_welfare(s_sugar, s_spice) > w_self and 
+                buyer.calculate_welfare(b_sugar, b_spice) > w_other and 
+                seller.calculate_MRS(s_sugar, s_spice) > buyer.calculate_MRS(b_sugar, b_spice)):
+                
+                seller.sugar += sq; buyer.sugar -= sq
+                seller.spice -= sp; buyer.spice += sp
+                self.model.exchanges.append((seller.unique_id, buyer.unique_id, (sq, -sp)))
+            else:
+                break
 
     ######################################################################
     #                                                                    #

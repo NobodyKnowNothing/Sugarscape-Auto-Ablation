@@ -172,7 +172,25 @@
       "rule": "Bilateral trade with neighbours within vision, repeated while beneficial",
       "status": "kept",
       "canonical_knockout": "ko_no_trade",
-      "evidence": [],
+      "evidence": [
+        {
+          "trajectory": 6,
+          "generation": 70,
+          "candidate": "93c18eeb23a9426b",
+          "action": "refactor",
+          "description": "Merge trade helper functions to reduce method overhead.",
+          "hypothesis": "Combining `maybe_sell_spice` and `sell_spice` into the main `trade` loop removes redundant function calls and reduces code size without altering the logic of bilateral trade.",
+          "judge_hash": "7fb5260dd83ddfd8",
+          "features": {
+            "E1": "pass",
+            "E2": "pass",
+            "E3": "pass",
+            "E4": "pass",
+            "E5": "pass"
+          },
+          "eq_distance": 0.8585048690467447
+        }
+      ],
       "cross_trajectory_history": {
         "T1": "kept",
         "T2": "kept",
