@@ -414,5 +414,62 @@
         "desc": "Replace Mesa framework with custom NumPy grid and agent loop."
       }
     ]
+  },
+  {
+    "trajectory_id": 6,
+    "started_at": "2026-12-10T22:28:59+00:00",
+    "completed_at": "2026-12-13T21:27:24+00:00",
+    "start_generation": 69,
+    "end_generation": 76,
+    "generations_run": 8,
+    "attempts_evaluated": 33,
+    "variants_accepted": 3,
+    "origin_id": "af314acdce5789e2",
+    "origin_C": 6158,
+    "champion_id": "93c18eeb23a9426b",
+    "champion_C": 6102,
+    "champion_eq_distance": 0.8585048690467447,
+    "total_bytes_saved": 56,
+    "compression_ratio": 0.9909,
+    "bytes_saved_refactor": 0.0,
+    "bytes_saved_mechanism": 56.0,
+    "mechanisms_modified": {},
+    "mechanisms_kept": [
+      "growback",
+      "move_welfare",
+      "move_tiebreak",
+      "welfare",
+      "metabolism",
+      "death",
+      "vision",
+      "trade",
+      "mrs_stop",
+      "price_rule",
+      "heterogeneity",
+      "two_goods",
+      "random_activation",
+      "mesa_framework"
+    ],
+    "plateau_reason": "frontier_stagnation: 6 generations (28 attempts) without C_min improvement (95% upper bound on per-attempt improvement rate p < 0.101)",
+    "lineage": [
+      {
+        "id": "af314acdce5789e2",
+        "C": 6158,
+        "delta_C": 0,
+        "label": "origin",
+        "move": "",
+        "mechanism": "",
+        "desc": "canonical Sugarscape origin (trajectory 6)"
+      },
+      {
+        "id": "93c18eeb23a9426b",
+        "C": 6102,
+        "delta_C": 56,
+        "label": "mechanism",
+        "move": "refactor",
+        "mechanism": "trade",
+        "desc": "Merge trade helper functions to reduce method overhead."
+      }
+    ]
   }
 ]

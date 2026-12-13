@@ -804,7 +804,7 @@
    "action": "refactor",
    "hypothesis": "Combining `maybe_sell_spice` and `sell_spice` into the main `trade` loop removes redundant function calls and reduces code size without altering the logic of bilateral trade.",
    "ncd_canonical": 0.3308,
-   "audited": false
+   "audited": true
   },
   {
    "id": "dfb802b2fff784b6",
@@ -827,6 +827,45 @@
    "hypothesis": "The logic for calculating bundle sizes and executing the exchange is simple enough to be inlined into the decision method without changing the trade outcomes.",
    "ncd_canonical": 0.2983,
    "audited": false
+  },
+  {
+   "id": "9f0b7cd8b45a4a9d",
+   "trajectory": 6,
+   "parent": "af314acdce5789e2",
+   "C": 6114,
+   "eq_distance": 0.8472006285475352,
+   "label": "refactor",
+   "delta_C": 44,
+   "digests": [
+    "6e61de32fd87a22b",
+    "71dbacda95640fe3",
+    "b1f2aaa5749d37ab"
+   ],
+   "generation": 76,
+   "desc": "Remove the unused `get_trader` method and inline the `is_starved` check.",
+   "move": "refactor",
+   "mechanism": "none",
+   "action": "refactor",
+   "hypothesis": "Removing unused code and inlining simple checks reduces the number of function calls and the overall size of the model without altering its behavior.",
+   "ncd_canonical": 0.2866,
+   "audited": false
+  },
+  {
+   "id": "af314acdce5789e2",
+   "trajectory": 7,
+   "parent": null,
+   "C": 6158,
+   "eq_distance": 0.0,
+   "label": "origin",
+   "delta_C": 0,
+   "digests": [
+    "6e61de32fd87a22b",
+    "71dbacda95640fe3",
+    "b1f2aaa5749d37ab"
+   ],
+   "generation": 76,
+   "desc": "canonical Sugarscape origin (trajectory 7)",
+   "audited": true
   }
  ],
  "audits": [
@@ -1121,14 +1160,58 @@
     "worst": 0.10627755695711372,
     "any_statistic_union": 0.7515407914458705
    }
+  },
+  {
+   "trajectory": 6,
+   "model": "93c18eeb23a9426b",
+   "time": "2026-12-13T21:27:24+00:00",
+   "passed": true,
+   "features": {
+    "E1": "pass",
+    "E2": "pass",
+    "E3": "pass",
+    "E4": "pass",
+    "E5": "pass"
+   },
+   "reason": "",
+   "eq_distance": 0.8106630052832802,
+   "located_failures": [],
+   "coverage": {
+    "per_statistic": {
+     "gini_T|trade": 0.04926004207453673,
+     "gini_c1|trade": 0.03259376417923423,
+     "top10_T|trade": 0.0009907047444099532,
+     "cv_T|trade": 0.04195177302313709,
+     "loghill_T|trade": 0.056352243260707854,
+     "plateau_frac|trade": 0.012327843499476137,
+     "disp_late|trade": 0.10514792130158712,
+     "disp_decay|trade": 0.04473966418375532,
+     "price_level|trade": 0.014395311169242468,
+     "exch_rate|trade": 0.07159097744094987,
+     "drc_c1|trade": 0.017780825251597996,
+     "drc_T|trade": 0.03051772325780284,
+     "moran_T|trade": 0.02035918997530002,
+     "gini_T|notrade": 0.03113572290337093,
+     "gini_c1|notrade": 0.034056047395109514,
+     "top10_T|notrade": 0.10505352532845379,
+     "cv_T|notrade": 0.02821245379494157,
+     "loghill_T|notrade": 0.06648765632382553,
+     "plateau_frac|notrade": 0.08025273966025077,
+     "drc_c1|notrade": 0.06526748317305567,
+     "drc_T|notrade": 0.021533312818176144,
+     "moran_T|notrade": 0.03941877998026443
+    },
+    "worst": 0.10514792130158712,
+    "any_statistic_union": 0.969425704739186
+   }
   }
  ],
- "generation": 74,
- "trajectory": 6,
- "trajectory_start_gen": 68,
+ "generation": 77,
+ "trajectory": 7,
+ "trajectory_start_gen": 76,
  " trajectory_started_at": "2026-11-08T20:28:46+00:00",
- "last_best_improvement_gen": 70,
- "attempts_since_improvement": 19,
- "trajectory_attempts": 24,
- "trajectory_started_at": "2026-12-10T22:28:59+00:00"
+ "last_best_improvement_gen": 76,
+ "attempts_since_improvement": 4,
+ "trajectory_attempts": 4,
+ "trajectory_started_at": "2026-12-13T21:27:26+00:00"
 }
