@@ -866,6 +866,28 @@
    "generation": 76,
    "desc": "canonical Sugarscape origin (trajectory 7)",
    "audited": true
+  },
+  {
+   "id": "6bcb34abcfe2fdf2",
+   "trajectory": 7,
+   "parent": "af314acdce5789e2",
+   "C": 6142,
+   "eq_distance": 0.7677745654397886,
+   "label": "mechanism",
+   "delta_C": 16,
+   "digests": [
+    "e339667b0817b8d8",
+    "8a0e87d081cd118a",
+    "48ffcef36ca55fc6"
+   ],
+   "generation": 79,
+   "desc": "Remove the `mrs_not_crossing` check in `maybe_sell_spice`.",
+   "move": "remove_rule",
+   "mechanism": "mrs_stop",
+   "action": "remove",
+   "hypothesis": "The `both_agents_better_off` check (based on Cobb-Douglas welfare) already ensures that a trade is only executed if it increases utility for both parties. In a discrete bundle environment, this welfare check implicitly prevents trades that would \"overshoot\" the equilibrium MRS, making the explicit `mrs_not_crossing` check redundant for society-level emergent patterns.",
+   "ncd_canonical": 0.1733,
+   "audited": false
   }
  ],
  "audits": [
@@ -1206,12 +1228,12 @@
    }
   }
  ],
- "generation": 77,
+ "generation": 80,
  "trajectory": 7,
  "trajectory_start_gen": 76,
  " trajectory_started_at": "2026-11-08T20:28:46+00:00",
- "last_best_improvement_gen": 76,
+ "last_best_improvement_gen": 79,
  "attempts_since_improvement": 4,
- "trajectory_attempts": 4,
+ "trajectory_attempts": 16,
  "trajectory_started_at": "2026-12-13T21:27:26+00:00"
 }
