@@ -887,6 +887,45 @@
    "action": "remove",
    "hypothesis": "The `both_agents_better_off` check (based on Cobb-Douglas welfare) already ensures that a trade is only executed if it increases utility for both parties. In a discrete bundle environment, this welfare check implicitly prevents trades that would \"overshoot\" the equilibrium MRS, making the explicit `mrs_not_crossing` check redundant for society-level emergent patterns.",
    "ncd_canonical": 0.1733,
+   "audited": true
+  },
+  {
+   "id": "af314acdce5789e2",
+   "trajectory": 8,
+   "parent": null,
+   "C": 6158,
+   "eq_distance": 0.0,
+   "label": "origin",
+   "delta_C": 0,
+   "digests": [
+    "6e61de32fd87a22b",
+    "71dbacda95640fe3",
+    "b1f2aaa5749d37ab"
+   ],
+   "generation": 85,
+   "desc": "canonical Sugarscape origin (trajectory 8)",
+   "audited": true
+  },
+  {
+   "id": "97c51e703716c2e4",
+   "trajectory": 8,
+   "parent": "af314acdce5789e2",
+   "C": 5907,
+   "eq_distance": 0.8038967595406762,
+   "label": "mechanism",
+   "delta_C": 251,
+   "digests": [
+    "e99ae2713145a6a7",
+    "46ed5d7057d12f10",
+    "11ff261eafe99898"
+   ],
+   "generation": 86,
+   "desc": "Replace Trader.create_agents with a manual loop",
+   "move": "replace_library",
+   "mechanism": "mesa_framework",
+   "action": "replace",
+   "hypothesis": "Replacing the `Trader.create_agents` call with a standard Python loop avoids the overhead of the `CellAgent`'s potentially heavy `create_agents` class method.",
+   "ncd_canonical": 0.0777,
    "audited": false
   }
  ],
@@ -1226,14 +1265,58 @@
     "worst": 0.10514792130158712,
     "any_statistic_union": 0.969425704739186
    }
+  },
+  {
+   "trajectory": 7,
+   "model": "6bcb34abcfe2fdf2",
+   "time": "2026-12-17T12:50:40+00:00",
+   "passed": true,
+   "features": {
+    "E1": "pass",
+    "E2": "pass",
+    "E3": "pass",
+    "E4": "pass",
+    "E5": "pass"
+   },
+   "reason": "",
+   "eq_distance": 0.7752832551976011,
+   "located_failures": [],
+   "coverage": {
+    "per_statistic": {
+     "gini_T|trade": 0.06902119223585401,
+     "gini_c1|trade": 0.03361658972721808,
+     "top10_T|trade": 0.030084496415924335,
+     "cv_T|trade": 0.06787544166665344,
+     "loghill_T|trade": 0.058403198721767094,
+     "plateau_frac|trade": 0.04110474638909751,
+     "disp_late|trade": 0.059370732334614706,
+     "disp_decay|trade": 0.05334755325662435,
+     "price_level|trade": 0.019423248108614878,
+     "exch_rate|trade": 0.06972320946213899,
+     "drc_c1|trade": 0.050032187936884104,
+     "drc_T|trade": 0.02099618902664968,
+     "moran_T|trade": 0.01796210673844218,
+     "gini_T|notrade": 0.0,
+     "gini_c1|notrade": 0.05582202927362479,
+     "top10_T|notrade": 0.012864577856348735,
+     "cv_T|notrade": 0.008723186391656158,
+     "loghill_T|notrade": 0.03869440832858304,
+     "plateau_frac|notrade": 0.002962556954148871,
+     "drc_c1|notrade": 0.013848813963231782,
+     "drc_T|notrade": 0.010866836529178026,
+     "moran_T|notrade": 0.03290837024195883
+    },
+    "worst": 0.06972320946213899,
+    "any_statistic_union": 0.7676516715592135
+   }
   }
  ],
- "generation": 83,
- "trajectory": 7,
- "trajectory_start_gen": 76,
+ "generation": 86,
+ "trajectory": 8,
+ "trajectory_start_gen": 85,
  " trajectory_started_at": "2026-11-08T20:28:46+00:00",
- "last_best_improvement_gen": 79,
- "attempts_since_improvement": 13,
- "trajectory_attempts": 25,
- "trajectory_started_at": "2026-12-13T21:27:26+00:00"
+ "last_best_improvement_gen": 86,
+ "attempts_since_improvement": 1,
+ "trajectory_attempts": 4,
+ "trajectory_started_at": "2026-12-17T12:50:42+00:00"
 }

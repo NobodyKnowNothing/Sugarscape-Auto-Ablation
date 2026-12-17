@@ -190,7 +190,12 @@ class Trader(CellAgent):
             welfare_self < self.calculate_welfare(self_sugar, self_spice)
         ) and (welfare_other < other.calculate_welfare(other_sugar, other_spice))
 
-        if not both_agents_better_off:
+        # trade criteria #2 is their mrs crossing with potential trade
+        mrs_not_crossing = self.calculate_MRS(
+            self_sugar, self_spice
+        ) > other.calculate_MRS(other_sugar, other_spice)
+
+        if not (both_agents_better_off and mrs_not_crossing):
             return False
 
         # criteria met, execute trade
@@ -384,41 +389,16 @@ class SugarscapeG1mt(mesa.Model):
         self.grid.add_property_layer("spice", self.spice_distribution.copy())
 
         n = self.scenario.initial_population
-        Trader.create_agents(
-            self,
-            self.scenario.initial_population,
-            self.random.choices(self.grid.all_cells.cells, k=n),
-            sugar=self.rng.integers(
-                self.scenario.endowment_min,
-                self.scenario.endowment_max,
-                (n,),
-                endpoint=True,
-            ),
-            spice=self.rng.integers(
-                self.scenario.endowment_min,
-                self.scenario.endowment_max,
-                (n,),
-                endpoint=True,
-            ),
-            metabolism_sugar=self.rng.integers(
-                self.scenario.metabolism_min,
-                self.scenario.metabolism_max,
-                (n,),
-                endpoint=True,
-            ),
-            metabolism_spice=self.rng.integers(
-                self.scenario.metabolism_min,
-                self.scenario.metabolism_max,
-                (n,),
-                endpoint=True,
-            ),
-            vision=self.rng.integers(
-                self.scenario.vision_min,
-                self.scenario.vision_max,
-                (n,),
-                endpoint=True,
-            ),
-        )
+        for _ in range(n):
+            cell = self.random.choices(self.grid.all_cells.cells, k=1)[0]
+            Trader(
+                self, cell,
+                sugar=self.rng.integers(self.scenario.endowment_min, self.scenario.endowment_max, endpoint=True),
+                spice=self.rng.integers(self.scenario.endowment_min, self.scenario.endowment_max, endpoint=True),
+                metabolism_sugar=self.rng.integers(self.scenario.metabolism_min, self.scenario.metabolism_max, endpoint=True),
+                metabolism_spice=self.rng.integers(self.scenario.metabolism_min, self.scenario.metabolism_max, endpoint=True),
+                vision=self.rng.integers(self.scenario.vision_min, self.scenario.vision_max, endpoint=True),
+            )
 
     def step(self):
         """

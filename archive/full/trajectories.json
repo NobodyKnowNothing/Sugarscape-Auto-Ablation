@@ -471,5 +471,63 @@
         "desc": "Merge trade helper functions to reduce method overhead."
       }
     ]
+  },
+  {
+    "trajectory_id": 7,
+    "started_at": "2026-12-13T21:27:26+00:00",
+    "completed_at": "2026-12-17T12:50:40+00:00",
+    "start_generation": 77,
+    "end_generation": 85,
+    "generations_run": 9,
+    "attempts_evaluated": 33,
+    "variants_accepted": 1,
+    "origin_id": "af314acdce5789e2",
+    "origin_C": 6158,
+    "champion_id": "6bcb34abcfe2fdf2",
+    "champion_C": 6142,
+    "champion_eq_distance": 0.7677745654397886,
+    "total_bytes_saved": 16,
+    "compression_ratio": 0.9974,
+    "bytes_saved_refactor": 0.0,
+    "bytes_saved_mechanism": 16.0,
+    "mechanisms_modified": {
+      "mrs_stop": "removed"
+    },
+    "mechanisms_kept": [
+      "growback",
+      "move_welfare",
+      "move_tiebreak",
+      "welfare",
+      "metabolism",
+      "death",
+      "vision",
+      "trade",
+      "price_rule",
+      "heterogeneity",
+      "two_goods",
+      "random_activation",
+      "mesa_framework"
+    ],
+    "plateau_reason": "frontier_stagnation: 6 generations (21 attempts) without C_min improvement (95% upper bound on per-attempt improvement rate p < 0.133)",
+    "lineage": [
+      {
+        "id": "af314acdce5789e2",
+        "C": 6158,
+        "delta_C": 0,
+        "label": "origin",
+        "move": "",
+        "mechanism": "",
+        "desc": "canonical Sugarscape origin (trajectory 7)"
+      },
+      {
+        "id": "6bcb34abcfe2fdf2",
+        "C": 6142,
+        "delta_C": 16,
+        "label": "mechanism",
+        "move": "remove_rule",
+        "mechanism": "mrs_stop",
+        "desc": "Remove the `mrs_not_crossing` check in `maybe_sell_spice`."
+      }
+    ]
   }
 ]

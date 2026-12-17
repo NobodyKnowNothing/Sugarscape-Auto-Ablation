@@ -18,7 +18,8 @@
         "T3": "kept",
         "T4": "kept",
         "T5": "kept",
-        "T6": "kept"
+        "T6": "kept",
+        "T7": "kept"
       }
     },
     "move_welfare": {
@@ -32,7 +33,8 @@
         "T3": "kept",
         "T4": "kept",
         "T5": "kept",
-        "T6": "kept"
+        "T6": "kept",
+        "T7": "kept"
       }
     },
     "move_tiebreak": {
@@ -98,7 +100,8 @@
         "T3": "replaced",
         "T4": "replaced",
         "T5": "kept",
-        "T6": "kept"
+        "T6": "kept",
+        "T7": "kept"
       }
     },
     "welfare": {
@@ -130,7 +133,8 @@
         "T3": "kept",
         "T4": "kept",
         "T5": "kept",
-        "T6": "kept"
+        "T6": "kept",
+        "T7": "kept"
       }
     },
     "metabolism": {
@@ -144,7 +148,8 @@
         "T3": "kept",
         "T4": "kept",
         "T5": "kept",
-        "T6": "kept"
+        "T6": "kept",
+        "T7": "kept"
       }
     },
     "death": {
@@ -158,7 +163,8 @@
         "T3": "kept",
         "T4": "kept",
         "T5": "kept",
-        "T6": "kept"
+        "T6": "kept",
+        "T7": "kept"
       }
     },
     "vision": {
@@ -172,7 +178,8 @@
         "T3": "kept",
         "T4": "kept",
         "T5": "kept",
-        "T6": "kept"
+        "T6": "kept",
+        "T7": "kept"
       }
     },
     "trade": {
@@ -204,12 +211,13 @@
         "T3": "kept",
         "T4": "kept",
         "T5": "kept",
-        "T6": "kept"
+        "T6": "kept",
+        "T7": "kept"
       }
     },
     "mrs_stop": {
       "rule": "Trading stops when the post-trade MRSs would cross",
-      "status": "removed",
+      "status": "kept",
       "canonical_knockout": "ko_no_mrs_stop",
       "evidence": [
         {
@@ -253,7 +261,8 @@
         "T3": "kept",
         "T4": "kept",
         "T5": "kept",
-        "T6": "kept"
+        "T6": "kept",
+        "T7": "removed"
       }
     },
     "price_rule": {
@@ -267,7 +276,8 @@
         "T3": "kept",
         "T4": "kept",
         "T5": "kept",
-        "T6": "kept"
+        "T6": "kept",
+        "T7": "kept"
       }
     },
     "heterogeneity": {
@@ -281,7 +291,8 @@
         "T3": "kept",
         "T4": "kept",
         "T5": "kept",
-        "T6": "kept"
+        "T6": "kept",
+        "T7": "kept"
       }
     },
     "two_goods": {
@@ -295,7 +306,8 @@
         "T3": "kept",
         "T4": "kept",
         "T5": "kept",
-        "T6": "kept"
+        "T6": "kept",
+        "T7": "kept"
       }
     },
     "random_activation": {
@@ -309,7 +321,8 @@
         "T3": "kept",
         "T4": "kept",
         "T5": "kept",
-        "T6": "kept"
+        "T6": "kept",
+        "T7": "kept"
       }
     },
     "mesa_framework": {
@@ -384,6 +397,23 @@
             "E5": "pass"
           },
           "eq_distance": 0.7566964542494752
+        },
+        {
+          "trajectory": 8,
+          "generation": 86,
+          "candidate": "97c51e703716c2e4",
+          "action": "replace",
+          "description": "Replace Trader.create_agents with a manual loop",
+          "hypothesis": "Replacing the `Trader.create_agents` call with a standard Python loop avoids the overhead of the `CellAgent`'s potentially heavy `create_agents` class method.",
+          "judge_hash": "7fb5260dd83ddfd8",
+          "features": {
+            "E1": "pass",
+            "E2": "pass",
+            "E3": "pass",
+            "E4": "pass",
+            "E5": "pass"
+          },
+          "eq_distance": 0.8038967595406762
         }
       ],
       "cross_trajectory_history": {
@@ -392,7 +422,8 @@
         "T3": "replaced",
         "T4": "kept",
         "T5": "kept",
-        "T6": "kept"
+        "T6": "kept",
+        "T7": "kept"
       }
     }
   }
