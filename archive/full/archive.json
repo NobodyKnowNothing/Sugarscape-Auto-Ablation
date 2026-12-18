@@ -927,6 +927,50 @@
    "hypothesis": "Replacing the `Trader.create_agents` call with a standard Python loop avoids the overhead of the `CellAgent`'s potentially heavy `create_agents` class method.",
    "ncd_canonical": 0.0777,
    "audited": false
+  },
+  {
+   "id": "ee3664ff7b7c3e02",
+   "trajectory": 8,
+   "parent": "97c51e703716c2e4",
+   "C": 5886,
+   "eq_distance": 0.8413202589624679,
+   "label": "mechanism",
+   "delta_C": 21,
+   "digests": [
+    "94ed0927ae1eea64",
+    "1e54fdcf68cf1bd6",
+    "06fee9af554d47ec"
+   ],
+   "generation": 87,
+   "desc": "Simplify movement tie-breaking by using Manhattan distance instead of Euclidean distance.",
+   "move": "substitute_rule",
+   "mechanism": "move_tiebreak",
+   "action": "substitute",
+   "hypothesis": "The spatial clustering (E4) and carrying capacity (E2) are driven primarily by the welfare maximization and the vision radius; the specific distance metric for tie-breaking among equally optimal cells is unlikely to alter these emergent features significantly.",
+   "ncd_canonical": 0.3314,
+   "audited": false
+  },
+  {
+   "id": "5f4c35c02234fa11",
+   "trajectory": 8,
+   "parent": "ee3664ff7b7c3e02",
+   "C": 1286,
+   "eq_distance": 0.8364481821159528,
+   "label": "mechanism",
+   "delta_C": 4600,
+   "digests": [
+    "684155f568071251",
+    "0afb7e651182374e",
+    "69db5394517a9057"
+   ],
+   "generation": 88,
+   "desc": "Full NumPy rewrite to remove Mesa framework overhead and optimize representation.",
+   "move": "representation",
+   "mechanism": "mesa_framework",
+   "action": "substitute",
+   "hypothesis": "By replacing the Mesa Model, Agent, and Grid machinery with simple NumPy arrays and Python dictionaries, we drastically reduce the amount of executed library code (C) while maintaining identical agent logic for movement, metabolism, and trade.",
+   "ncd_canonical": 0.8538,
+   "audited": false
   }
  ],
  "audits": [
@@ -1311,12 +1355,12 @@
    }
   }
  ],
- "generation": 86,
+ "generation": 89,
  "trajectory": 8,
  "trajectory_start_gen": 85,
  " trajectory_started_at": "2026-11-08T20:28:46+00:00",
- "last_best_improvement_gen": 86,
- "attempts_since_improvement": 1,
- "trajectory_attempts": 4,
+ "last_best_improvement_gen": 88,
+ "attempts_since_improvement": 7,
+ "trajectory_attempts": 16,
  "trajectory_started_at": "2026-12-17T12:50:42+00:00"
 }

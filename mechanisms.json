@@ -39,7 +39,7 @@
     },
     "move_tiebreak": {
       "rule": "Among best cells prefer the nearest (euclidean, 1% tolerance), then random",
-      "status": "kept",
+      "status": "replaced",
       "canonical_knockout": null,
       "evidence": [
         {
@@ -92,6 +92,23 @@
             "E5": "pass"
           },
           "eq_distance": 0.7741352873463037
+        },
+        {
+          "trajectory": 8,
+          "generation": 87,
+          "candidate": "ee3664ff7b7c3e02",
+          "action": "substitute",
+          "description": "Simplify movement tie-breaking by using Manhattan distance instead of Euclidean distance.",
+          "hypothesis": "The spatial clustering (E4) and carrying capacity (E2) are driven primarily by the welfare maximization and the vision radius; the specific distance metric for tie-breaking among equally optimal cells is unlikely to alter these emergent features significantly.",
+          "judge_hash": "7fb5260dd83ddfd8",
+          "features": {
+            "E1": "pass",
+            "E2": "pass",
+            "E3": "pass",
+            "E4": "pass",
+            "E5": "pass"
+          },
+          "eq_distance": 0.8413202589624679
         }
       ],
       "cross_trajectory_history": {
@@ -327,7 +344,7 @@
     },
     "mesa_framework": {
       "rule": "Mesa Model/AgentSet/Cell/PropertyLayer machinery (counted in complexity via tracing)",
-      "status": "kept",
+      "status": "replaced",
       "canonical_knockout": null,
       "evidence": [
         {
@@ -414,6 +431,23 @@
             "E5": "pass"
           },
           "eq_distance": 0.8038967595406762
+        },
+        {
+          "trajectory": 8,
+          "generation": 88,
+          "candidate": "5f4c35c02234fa11",
+          "action": "substitute",
+          "description": "Full NumPy rewrite to remove Mesa framework overhead and optimize representation.",
+          "hypothesis": "By replacing the Mesa Model, Agent, and Grid machinery with simple NumPy arrays and Python dictionaries, we drastically reduce the amount of executed library code (C) while maintaining identical agent logic for movement, metabolism, and trade.",
+          "judge_hash": "7fb5260dd83ddfd8",
+          "features": {
+            "E1": "pass",
+            "E2": "pass",
+            "E3": "pass",
+            "E4": "pass",
+            "E5": "pass"
+          },
+          "eq_distance": 0.8364481821159528
         }
       ],
       "cross_trajectory_history": {
