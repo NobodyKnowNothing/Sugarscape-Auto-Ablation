@@ -971,6 +971,72 @@
    "hypothesis": "By replacing the Mesa Model, Agent, and Grid machinery with simple NumPy arrays and Python dictionaries, we drastically reduce the amount of executed library code (C) while maintaining identical agent logic for movement, metabolism, and trade.",
    "ncd_canonical": 0.8538,
    "audited": false
+  },
+  {
+   "id": "0536580965c1b054",
+   "trajectory": 8,
+   "parent": "5f4c35c02234fa11",
+   "C": 1274,
+   "eq_distance": 0.8511311170920964,
+   "label": "refactor",
+   "delta_C": 12,
+   "digests": [
+    "684155f568071251",
+    "0afb7e651182374e",
+    "69db5394517a9057"
+   ],
+   "generation": 90,
+   "desc": "Simplify movement tie-breaking by integrating distance check into the main search loop.",
+   "move": "substitute_rule",
+   "mechanism": "move_tiebreak",
+   "action": "substitute",
+   "hypothesis": "Reducing the tie-break to a single pass over candidates while maintaining the Manhattan distance preference should not affect spatial organization or carrying capacity.",
+   "ncd_canonical": 0.8538,
+   "audited": false
+  },
+  {
+   "id": "c3a3d79db4187300",
+   "trajectory": 8,
+   "parent": "5f4c35c02234fa11",
+   "C": 1194,
+   "eq_distance": 0.7019270582830964,
+   "label": "refactor",
+   "delta_C": 92,
+   "digests": [
+    "684155f568071251",
+    "0afb7e651182374e",
+    "69db5394517a9057"
+   ],
+   "generation": 90,
+   "desc": "Use NumPy arrays for agent traits instead of a list of dictionaries.",
+   "move": "representation",
+   "mechanism": "none",
+   "action": "substitute",
+   "hypothesis": "Flat arrays for positions, resources, and metabolisms reduce the overhead of dictionary lookups and object creation, while preserving the exact state transitions.",
+   "ncd_canonical": 0.8679,
+   "audited": false
+  },
+  {
+   "id": "2cb163a4c34ce0f6",
+   "trajectory": 8,
+   "parent": "5f4c35c02234fa11",
+   "C": 1272,
+   "eq_distance": 0.890969893425886,
+   "label": "refactor",
+   "delta_C": 14,
+   "digests": [
+    "684155f568071251",
+    "0afb7e651182374e",
+    "69db5394517a9057"
+   ],
+   "generation": 90,
+   "desc": "Replace manual shuffle with `rng.permutation`.",
+   "move": "replace_library",
+   "mechanism": "none",
+   "action": "substitute",
+   "hypothesis": "Using `rng.permutation` instead of `list(range(n))` followed by `rng.shuffle` reduces code size and leverages optimized NumPy routines without altering the stochastic properties of agent activation.",
+   "ncd_canonical": 0.855,
+   "audited": false
   }
  ],
  "audits": [
@@ -1355,12 +1421,12 @@
    }
   }
  ],
- "generation": 89,
+ "generation": 91,
  "trajectory": 8,
  "trajectory_start_gen": 85,
  " trajectory_started_at": "2026-11-08T20:28:46+00:00",
- "last_best_improvement_gen": 88,
- "attempts_since_improvement": 7,
- "trajectory_attempts": 16,
+ "last_best_improvement_gen": 90,
+ "attempts_since_improvement": 6,
+ "trajectory_attempts": 24,
  "trajectory_started_at": "2026-12-17T12:50:42+00:00"
 }
