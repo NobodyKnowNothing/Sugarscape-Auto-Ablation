@@ -1,8 +1,8 @@
 # Sugarscape Auto-Ablation: Behavioral Clustering & Attractor Report (`full`)
 
-- **Updated**: `2026-12-19T14:05:51+00:00`
+- **Updated**: `2026-12-20T12:15:12+00:00`
 - **Active Trajectory**: `Trajectory #8` (`7` plateau resets completed)
-- **Total Attempts Logged**: `343` (`232` with full behavioral vectors)
+- **Total Attempts Logged**: `355` (`237` with full behavioral vectors)
 
 ![Behavioral Attractor Map](./attractor_map.svg)
 
@@ -44,9 +44,9 @@ Rejected attempts are clustered in standardized behavioral response space and ma
 
 | Cluster | Archetype | Count | Trajectories Hit | Cross-Trajectory? | Failed Features | Top Failing Statistics | Nearest Control | Targeted Mechanisms |
 | :---: | :--- | :---: | :---: | :---: | :---: | :--- | :--- | :--- |
-| **`F1`** | E3+E2 Breakdown (~ko_no_mrs_stop) | `29` | T1, T2, T3, T4, T5, T6, T7, T8 | 🔥 **YES** | `E3, E2, E5, E1, E4` | `pop_traj(l2), plateau_frac(l2), disp_traj(l2)` | `ko_no_mrs_stop` | move_tiebreak (14), mesa_framework (6), two_goods (3) |
-| **`F2`** | E1+E2 Breakdown (~ko_ignore_regrowth) | `12` | T1, T2, T3, T4, T5, T6 | 🔥 **YES** | `E1, E2, E3, E4, E5` | `disp_late(slope), exch_rate(slope), loghill_T(slope)` | `ko_ignore_regrowth` | mesa_framework (3), none (2), move_tiebreak (2) |
-| **`G0`** | Stage 0 Gate Rejection (Complexity / Guard / Smoke) | `146` | T1, T2, T3, T4, T5, T6, T7, T8 | 🔥 **YES** | `Stage 0/1` | `—` | `stage_0_gate` | mesa_framework (43), none (27), two_goods (26) |
+| **`F1`** | E3+E2 Breakdown (~ko_no_mrs_stop) | `30` | T1, T2, T3, T4, T5, T6, T7, T8 | 🔥 **YES** | `E3, E2, E5, E1, E4` | `pop_traj(l2), plateau_frac(l2), disp_traj(l2)` | `ko_no_mrs_stop` | move_tiebreak (14), mesa_framework (6), two_goods (3) |
+| **`F2`** | E1+E2 Breakdown (~ko_ignore_regrowth) | `14` | T1, T2, T3, T4, T5, T6, T8 | 🔥 **YES** | `E1, E2, E3, E4, E5` | `exch_rate(slope), disp_late(slope), loghill_T(slope)` | `ko_ignore_regrowth` | mesa_framework (3), trade (3), none (2) |
+| **`G0`** | Stage 0 Gate Rejection (Complexity / Guard / Smoke) | `147` | T1, T2, T3, T4, T5, T6, T7, T8 | 🔥 **YES** | `Stage 0/1` | `—` | `stage_0_gate` | mesa_framework (43), none (28), two_goods (26) |
 | **`G1`** | Stage 1 Gate Rejection (Complexity / Guard / Smoke) | `4` | T2, T3, T6 | 🔥 **YES** | `Stage 0/1` | `—` | `stage_1_gate` | none (2), mesa_framework (2) |
 
 ---
@@ -59,12 +59,12 @@ Worst-case feature discrepancy ratio ($\text{ratio} < 1.0$ passes equivalence; $
 | :--- | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | **`growback`** | compressible | `5` (`1` / `4`) | — | `1.99` | `1.61` | `1.81` | `1.58` | `3.13` | `G0` |
 | **`move_welfare`** | untested/under-explored | `0` (`0` / `0`) | — | `0.00` | `0.00` | `0.00` | `0.00` | `0.00` | `none` |
-| **`move_tiebreak`** | compressible | `36` (`9` / `27`) | T3, T4, T8 | `2.18` | `3.22` | `2.27` | `3.60` | `6.36` | `F1` |
-| **`welfare`** | compressible | `2` (`1` / `1`) | — | `0.75` | `0.80` | `0.63` | `0.63` | `0.63` | `G0` |
+| **`move_tiebreak`** | compressible | `37` (`10` / `27`) | T3, T4, T8 | `2.18` | `3.22` | `2.27` | `3.60` | `6.36` | `F1` |
+| **`welfare`** | compressible | `3` (`1` / `2`) | — | `2.48` | `1.72` | `20.44` | `1.60` | `23.61` | `G0` |
 | **`metabolism`** | untested/under-explored | `1` (`0` / `1`) | — | `0.00` | `0.00` | `0.00` | `0.00` | `0.00` | `G0` |
 | **`death`** | untested/under-explored | `0` (`0` / `0`) | — | `0.00` | `0.00` | `0.00` | `0.00` | `0.00` | `none` |
 | **`vision`** | untested/under-explored | `0` (`0` / `0`) | — | `0.00` | `0.00` | `0.00` | `0.00` | `0.00` | `none` |
-| **`trade`** | compressible | `14` (`4` / `10`) | — | `1.57` | `1.65` | `26.57` | `1.67` | `33.43` | `G0` |
+| **`trade`** | compressible | `15` (`4` / `11`) | — | `1.57` | `2.32` | `26.57` | `1.67` | `33.43` | `G0` |
 | **`mrs_stop`** | compressible | `9` (`4` / `5`) | T1, T7 | `0.79` | `0.68` | `1.03` | `0.56` | `0.78` | `G0` |
 | **`price_rule`** | compressible | `9` (`1` / `8`) | — | `2.26` | `1.32` | `3.12` | `1.35` | `4.16` | `G0` |
 | **`heterogeneity`** | load-bearing (candidate) | `5` (`0` / `5`) | — | `2.98` | `9.85` | `4.36` | `4.94` | `14.59` | `G0` |

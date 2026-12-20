@@ -1037,6 +1037,28 @@
    "hypothesis": "Using `rng.permutation` instead of `list(range(n))` followed by `rng.shuffle` reduces code size and leverages optimized NumPy routines without altering the stochastic properties of agent activation.",
    "ncd_canonical": 0.855,
    "audited": false
+  },
+  {
+   "id": "223ec250ba8a7cd1",
+   "trajectory": 8,
+   "parent": "af314acdce5789e2",
+   "C": 6126,
+   "eq_distance": 0.6081691637122504,
+   "label": "refactor",
+   "delta_C": 32,
+   "digests": [
+    "6e61de32fd87a22b",
+    "71dbacda95640fe3",
+    "b1f2aaa5749d37ab"
+   ],
+   "generation": 93,
+   "desc": "Substitute the manual Euclidean distance calculation with `math.dist`.",
+   "move": "substitute_rule",
+   "mechanism": "move_tiebreak",
+   "action": "substitute",
+   "hypothesis": "Replacing the custom Euclidean distance math with the built-in `math.dist` function is a simpler, more direct way to compute the same values, reducing logic complexity.",
+   "ncd_canonical": 0.3862,
+   "audited": false
   }
  ],
  "audits": [
@@ -1421,12 +1443,12 @@
    }
   }
  ],
- "generation": 91,
+ "generation": 94,
  "trajectory": 8,
  "trajectory_start_gen": 85,
  " trajectory_started_at": "2026-11-08T20:28:46+00:00",
  "last_best_improvement_gen": 90,
- "attempts_since_improvement": 6,
- "trajectory_attempts": 24,
+ "attempts_since_improvement": 18,
+ "trajectory_attempts": 36,
  "trajectory_started_at": "2026-12-17T12:50:42+00:00"
 }
