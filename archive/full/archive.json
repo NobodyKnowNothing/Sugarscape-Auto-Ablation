@@ -1059,6 +1059,28 @@
    "hypothesis": "Replacing the custom Euclidean distance math with the built-in `math.dist` function is a simpler, more direct way to compute the same values, reducing logic complexity.",
    "ncd_canonical": 0.3862,
    "audited": false
+  },
+  {
+   "id": "e72cde6d9490a584",
+   "trajectory": 8,
+   "parent": "c3a3d79db4187300",
+   "C": 1136,
+   "eq_distance": 0.7368720334905119,
+   "label": "refactor",
+   "delta_C": 58,
+   "digests": [
+    "684155f568071251",
+    "0afb7e651182374e",
+    "69db5394517a9057"
+   ],
+   "generation": 95,
+   "desc": "Merge resource grids",
+   "move": "representation",
+   "mechanism": "none",
+   "action": "merge",
+   "hypothesis": "Combining the two resource grids (sugar and spice) and their respective capacity grids into single 3D NumPy arrays (2, 50, 50) reduces the number of state variables without changing the model's behavior.",
+   "ncd_canonical": 0.8785,
+   "audited": false
   }
  ],
  "audits": [
@@ -1443,12 +1465,12 @@
    }
   }
  ],
- "generation": 94,
+ "generation": 95,
  "trajectory": 8,
  "trajectory_start_gen": 85,
  " trajectory_started_at": "2026-11-08T20:28:46+00:00",
- "last_best_improvement_gen": 90,
- "attempts_since_improvement": 18,
- "trajectory_attempts": 36,
+ "last_best_improvement_gen": 95,
+ "attempts_since_improvement": 0,
+ "trajectory_attempts": 42,
  "trajectory_started_at": "2026-12-17T12:50:42+00:00"
 }

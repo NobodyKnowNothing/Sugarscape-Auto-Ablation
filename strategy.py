@@ -4,10 +4,8 @@ import numpy as np
 def init(env, rng):
     pop = env["initial_population"]
     state = {
-        "sugar_grid": np.array(env["landscape"][0], dtype=float),
-        "spice_grid": np.array(env["landscape"][1], dtype=float),
-        "cap_sugar": np.array(env["landscape"][0], dtype=float),
-        "cap_spice": np.array(env["landscape"][1], dtype=float),
+        "grids": np.array(env["landscape"], dtype=float),
+        "caps": np.array(env["landscape"], dtype=float),
         "pos": np.zeros((pop, 2), dtype=int),
         "res": np.zeros((pop, 2), dtype=float),
         "met": np.zeros((pop, 2), dtype=float),
@@ -34,21 +32,18 @@ def init(env, rng):
     return state
 
 def get_welfare(res, met):
-    tm = sum(met)
-    return (res[0] ** (met[0] / tm)) * (res[1] ** (met[1] / tm))
+    return (res[0] ** (met[0] / (met[0] + met[1]))) * (res[1] ** (met[1] / (met[0] + met[1])))
 
 def get_mrs(res, met):
     return (res[1] / met[1]) / (res[0] / met[0])
 
 def step(state, rng):
-    env, sugar_grid, spice_grid = state["env"], state["sugar_grid"], state["spice_grid"]
-    cap_s, cap_p, occ = state["cap_sugar"], state["cap_spice"], state["occ"]
+    env, grids, caps, occ = state["env"], state["grids"], state["caps"], state["occ"]
     res, met, vis, alive, pos = state["res"], state["met"], state["vis"], state["alive"], state["pos"]
     
     state["exchanges"] = []
     reg = env["regrowth_rate"]
-    sugar_grid[:] = np.minimum(sugar_grid + reg, cap_s)
-    spice_grid[:] = np.minimum(spice_grid + reg, cap_p)
+    grids[:] = np.minimum(grids + reg, caps)
     
     for i in rng.permutation(len(res)):
         if not alive[i]: continue
@@ -59,7 +54,7 @@ def step(state, rng):
             for dy in range(-(v - abs(dx)), (v - abs(dx)) + 1):
                 nx, ny = x + dx, y + dy
                 if 0 <= nx < 50 and 0 <= ny < 50 and occ[nx, ny] == -1:
-                    w = get_welfare(res[i] + [sugar_grid[nx, ny], spice_grid[nx, ny]], met[i])
+                    w = get_welfare(res[i] + [grids[0, nx, ny], grids[1, nx, ny]], met[i])
                     d = abs(nx-x) + abs(ny-y)
                     if w > best_w + 1e-9:
                         best_w, best_d, candidates = w, d, [(nx, ny)]
@@ -72,12 +67,12 @@ def step(state, rng):
             nx, ny = rng.choice(candidates)
             occ[x, y], occ[nx, ny], pos[i] = -1, i, [nx, ny]
             x, y = nx, ny
-        res[i] += [sugar_grid[x, y], spice_grid[x, y]]
-        sugar_grid[x, y] = spice_grid[x, y] = 0
+        res[i] += [grids[0, x, y], grids[1, x, y]]
+        grids[0, x, y] = grids[1, x, y] = 0
         res[i] -= met[i]
         if np.any(res[i] <= 0):
             occ[x, y], alive[i] = -1, False
-
+ 
     if env["enable_trade"]:
         for i in rng.permutation(len(res)):
             if not alive[i]: continue
@@ -97,12 +92,12 @@ def step(state, rng):
                                 s_res, b_res = res[s_id], res[b_id]
                                 if any(r <= 0 for r in [s_res[0]+ds, s_res[1]-dp, b_res[0]-ds, b_res[1]+dp]): break
                                 if not (get_welfare(s_res + [ds, -dp], met[s_id]) > get_welfare(s_res, met[s_id]) and 
-                                        get_welfare(b_res + [-ds, dp], met[b_id]) > get_welfare(b_res, met[b_id])): break
+                                         get_welfare(b_res + [-ds, dp], met[b_id]) > get_welfare(b_res, met[b_id])): break
                                 if not (get_mrs(s_res + [ds, -dp], met[s_id]) > get_mrs(b_res + [-ds, dp], met[b_id])): break
                                 res[s_id] += [ds, -dp]
                                 res[b_id] += [-ds, dp]
                                 state["exchanges"].append((s_id, b_id, (ds, -dp)))
-
+ 
 def observe(state):
     alive = state["alive"]
     return {
@@ -110,5 +105,5 @@ def observe(state):
         "positions": state["pos"][alive].tolist(),
         "holdings": state["res"][alive].tolist(),
         "exchanges": state["exchanges"],
-        "resources": np.stack([state["sugar_grid"], state["spice_grid"]]),
+        "resources": state["grids"],
     }
