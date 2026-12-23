@@ -1,6 +1,6 @@
 # Sugarscape Auto-Ablation: Behavioral Clustering & Attractor Report (`full`)
 
-- **Updated**: `2026-12-22T18:04:53+00:00`
+- **Updated**: `2026-12-23T12:49:36+00:00`
 - **Active Trajectory**: `Trajectory #8` (`7` plateau resets completed)
 - **Total Attempts Logged**: `365` (`242` with full behavioral vectors)
 
