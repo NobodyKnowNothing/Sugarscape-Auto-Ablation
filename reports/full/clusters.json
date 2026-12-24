@@ -1,13 +1,13 @@
 {
   "profile": "full",
-  "updated_at": "2026-12-23T12:49:36+00:00",
+  "updated_at": "2026-12-24T13:12:45+00:00",
   "current_trajectory": 8,
   "completed_trajectories": 7,
-  "total_attempts_logged": 365,
-  "evaluated_attempts_clustered": 242,
+  "total_attempts_logged": 377,
+  "evaluated_attempts_clustered": 249,
   "pca_explained_variance": [
-    0.8446,
-    0.0585
+    0.8458,
+    0.0581
   ],
   "failure_attractors": [
     {
@@ -209,7 +209,7 @@
     {
       "cluster_id": "G0",
       "archetype": "Stage 0 Gate Rejection (Complexity / Guard / Smoke)",
-      "count": 148,
+      "count": 155,
       "trajectories_hit": [
         1,
         2,
@@ -226,14 +226,14 @@
       "nearest_control": "stage_0_gate",
       "mechanisms_targeted": [
         "mesa_framework (43)",
-        "none (28)",
+        "none (31)",
         "two_goods (26)",
-        "move_tiebreak (11)"
+        "move_tiebreak (12)"
       ],
       "moves_used": [
-        "replace_library (37)",
-        "collapse_parameters (32)",
-        "representation (28)"
+        "replace_library (38)",
+        "collapse_parameters (34)",
+        "representation (29)"
       ],
       "sample_reasons": [
         "guard: missing module-level contract function observe()",
@@ -939,9 +939,9 @@
     "growback": {
       "rule": "Resources regrow by regrowth_rate per step up to cell capacity",
       "current_status": "kept",
-      "attempts": 5,
+      "attempts": 6,
       "accepted": 1,
-      "rejected": 4,
+      "rejected": 5,
       "trajectories_modified": [],
       "max_feature_ratios": {
         "E1": 1.99,
@@ -973,9 +973,9 @@
     "move_tiebreak": {
       "rule": "Among best cells prefer the nearest (euclidean, 1% tolerance), then random",
       "current_status": "replaced",
-      "attempts": 39,
+      "attempts": 40,
       "accepted": 10,
-      "rejected": 29,
+      "rejected": 30,
       "trajectories_modified": [
         3,
         4,
@@ -1099,9 +1099,9 @@
     "price_rule": {
       "rule": "Price is the geometric mean of the two MRSs; integer bundle sizes",
       "current_status": "kept",
-      "attempts": 9,
+      "attempts": 10,
       "accepted": 1,
-      "rejected": 8,
+      "rejected": 9,
       "trajectories_modified": [],
       "max_feature_ratios": {
         "E1": 2.26,
@@ -1150,9 +1150,9 @@
     "random_activation": {
       "rule": "Agents act in a freshly shuffled order each phase",
       "current_status": "kept",
-      "attempts": 11,
+      "attempts": 12,
       "accepted": 1,
-      "rejected": 10,
+      "rejected": 11,
       "trajectories_modified": [],
       "max_feature_ratios": {
         "E1": 1.36,
@@ -1209,8 +1209,8 @@
         "doc": ""
       },
       "ncd_canonical": 0.9192,
-      "pca_x": -1.8069,
-      "pca_y": -0.2681,
+      "pca_x": -1.7598,
+      "pca_y": -0.2582,
       "desc": "Replace Mesa framework with a lightweight NumPy-based implementation to eliminate library overhead.",
       "reason": "guard: missing module-level contract function observe()"
     },
@@ -1236,8 +1236,8 @@
         "doc": ""
       },
       "ncd_canonical": 0.1601,
-      "pca_x": -1.8069,
-      "pca_y": -0.2681,
+      "pca_x": -1.7598,
+      "pca_y": -0.2582,
       "desc": "Collapse sugar and spice into a resource array to merge parallel logic.",
       "reason": "not simpler: C 6198 vs parent 6158 (need a drop of >= 8 bytes)"
     },
@@ -1263,8 +1263,8 @@
         "doc": ""
       },
       "ncd_canonical": 0.6887,
-      "pca_x": -1.8069,
-      "pca_y": -0.2681,
+      "pca_x": -1.7598,
+      "pca_y": -0.2582,
       "desc": "Remove the Mesa compatibility bridge and the Scenario class to streamline initialization.",
       "reason": "complexity trace crashed: TypeError: HasPropertyLayers.add_property_layer() takes 2 positional arguments but 3 were given"
     },
@@ -1290,8 +1290,8 @@
         "doc": "MRS-crossing stop removed from the trade rule"
       },
       "ncd_canonical": 0.1733,
-      "pca_x": 0.6359,
-      "pca_y": 0.3632,
+      "pca_x": 0.6843,
+      "pca_y": 0.3698,
       "desc": "Remove the MRS crossing condition from the trade rule.",
       "reason": ""
     },
@@ -1317,8 +1317,8 @@
         "doc": "endowments always drawn from Mesa's default 25-50 whatever the endowment inputs say"
       },
       "ncd_canonical": 0.2146,
-      "pca_x": 3.2663,
-      "pca_y": 0.8448,
+      "pca_x": 3.3152,
+      "pca_y": 0.8461,
       "desc": "Simplify movement tie-breaking by removing the Euclidean distance check.",
       "reason": "differs: E1 (wealth inequality), E2 (carrying capacity), E3 (price discovery), E4 (spatial self-organization), E5 (trait responses)"
     },
@@ -1344,8 +1344,8 @@
         "doc": ""
       },
       "ncd_canonical": 0.2754,
-      "pca_x": -1.8069,
-      "pca_y": -0.2681,
+      "pca_x": -1.7598,
+      "pca_y": -0.2582,
       "desc": "Use arrays for agent holdings and metabolisms to merge parallel resource logic.",
       "reason": "complexity trace crashed: AttributeError: 'Trader' object has no attribute 'sugar'"
     },
@@ -1371,8 +1371,8 @@
         "doc": "resources always regrow 1 unit per step whatever regrowth_rate says"
       },
       "ncd_canonical": 0.8644,
-      "pca_x": 5.7683,
-      "pca_y": -0.3144,
+      "pca_x": 5.8153,
+      "pca_y": -0.3175,
       "desc": "Replace the entire Mesa framework with a purpose-built NumPy implementation.",
       "reason": "run failed at s202240-0078|trade (seed 1386605031483928336): TimeoutError: run exceeded 300s at step 124"
     },
@@ -1398,8 +1398,8 @@
         "doc": ""
       },
       "ncd_canonical": 0.194,
-      "pca_x": -1.8069,
-      "pca_y": -0.2681,
+      "pca_x": -1.7598,
+      "pca_y": -0.2582,
       "desc": "Collapse the two property layers into a single 3D NumPy array for the landscape.",
       "reason": "complexity trace crashed: ValueError: Dimensions of property layer do not match the dimensions of the grid"
     },
@@ -1425,8 +1425,8 @@
         "doc": ""
       },
       "ncd_canonical": 0.8432,
-      "pca_x": -1.8069,
-      "pca_y": -0.2681,
+      "pca_x": -1.7598,
+      "pca_y": -0.2582,
       "desc": "Replace Mesa machinery with a purpose-built NumPy-based engine.",
       "reason": "complexity trace crashed: KeyError: 'population'"
     },
@@ -1452,8 +1452,8 @@
         "doc": ""
       },
       "ncd_canonical": 0.8573,
-      "pca_x": -1.8069,
-      "pca_y": -0.2681,
+      "pca_x": -1.7598,
+      "pca_y": -0.2582,
       "desc": "Replace Mesa framework with a minimal NumPy-based engine to eliminate library overhead and optimize performance.",
       "reason": "complexity trace crashed: ContractError: exchange quantity vector must have 2 finite entries"
     },
@@ -1479,8 +1479,8 @@
         "doc": ""
       },
       "ncd_canonical": 0.2571,
-      "pca_x": -1.8069,
-      "pca_y": -0.2681,
+      "pca_x": -1.7598,
+      "pca_y": -0.2582,
       "desc": "Use NumPy arrays for agent properties instead of individual object attributes.",
       "reason": "not simpler: C 6174 vs parent 6142 (need a drop of >= 8 bytes)"
     },
@@ -1506,8 +1506,8 @@
         "doc": ""
       },
       "ncd_canonical": 0.875,
-      "pca_x": -1.8069,
-      "pca_y": -0.2681,
+      "pca_x": -1.7598,
+      "pca_y": -0.2582,
       "desc": "Replace Mesa framework with a minimal purpose-built NumPy engine.",
       "reason": "guard: line 52: global numpy RNG 'np.random.permutation' is not allowed; line 100: global numpy RNG 'np.random.permutation' is not allowed"
     },
@@ -1533,8 +1533,8 @@
         "doc": ""
       },
       "ncd_canonical": 0.2165,
-      "pca_x": -1.8069,
-      "pca_y": -0.2681,
+      "pca_x": -1.7598,
+      "pca_y": -0.2582,
       "desc": "Simplify movement logic into a single pass loop",
       "reason": "not simpler: C 6178 vs parent 6158 (need a drop of >= 8 bytes)"
     },
@@ -1560,8 +1560,8 @@
         "doc": ""
       },
       "ncd_canonical": 0.7105,
-      "pca_x": -1.8069,
-      "pca_y": -0.2681,
+      "pca_x": -1.7598,
+      "pca_y": -0.2582,
       "desc": "Remove Scenario class and compatibility bridge",
       "reason": "complexity trace crashed: NameError: name 'SugarScapeScenario' is not defined"
     },
@@ -1587,8 +1587,8 @@
         "doc": ""
       },
       "ncd_canonical": 0.1932,
-      "pca_x": -1.8069,
-      "pca_y": -0.2681,
+      "pca_x": -1.7598,
+      "pca_y": -0.2582,
       "desc": "Replace PropertyLayer with direct NumPy array access",
       "reason": "complexity trace crashed: TypeError: 'SugarScapeScenario' object is not subscriptable"
     },
@@ -1614,8 +1614,8 @@
         "doc": ""
       },
       "ncd_canonical": 0.8007,
-      "pca_x": -1.8069,
-      "pca_y": -0.2681,
+      "pca_x": -1.7598,
+      "pca_y": -0.2582,
       "desc": "Vectorize agent holdings and metabolisms",
       "reason": "complexity trace crashed: AttributeError: 'dict' object has no attribute 'model'"
     },
@@ -1641,8 +1641,8 @@
         "doc": ""
       },
       "ncd_canonical": 0.7453,
-      "pca_x": -1.8069,
-      "pca_y": -0.2681,
+      "pca_x": -1.7598,
+      "pca_y": -0.2582,
       "desc": "Remove the `Scenario` class and the Mesa compatibility bridge to eliminate boilerplate and library overhead.",
       "reason": "complexity trace crashed: TypeError: HasPropertyLayers.add_property_layer() takes 2 positional arguments but 3 were given"
     },
@@ -1668,8 +1668,8 @@
         "doc": "MRS-crossing stop removed from the trade rule"
       },
       "ncd_canonical": 0.2907,
-      "pca_x": 0.6208,
-      "pca_y": 0.3466,
+      "pca_x": 0.6691,
+      "pca_y": 0.353,
       "desc": "Merge bundle calculation and exchange execution into a single trade verification method.",
       "reason": ""
     },
@@ -1695,8 +1695,8 @@
         "doc": ""
       },
       "ncd_canonical": 0.214,
-      "pca_x": -1.8069,
-      "pca_y": -0.2681,
+      "pca_x": -1.7598,
+      "pca_y": -0.2582,
       "desc": "Remove the `Scenario` wrapper class to reduce boilerplate and executed library code.",
       "reason": "non-deterministic: the same seed produced different trajectories"
     },
@@ -1722,8 +1722,8 @@
         "doc": "MRS-crossing stop removed from the trade rule"
       },
       "ncd_canonical": 0.171,
-      "pca_x": 1.4833,
-      "pca_y": 0.9382,
+      "pca_x": 1.5326,
+      "pca_y": 0.9429,
       "desc": "Remove the distance tie-break rule in agent movement.",
       "reason": "differs: E2 (carrying capacity), E3 (price discovery)"
     },
@@ -1749,8 +1749,8 @@
         "doc": ""
       },
       "ncd_canonical": 0.0283,
-      "pca_x": -1.8069,
-      "pca_y": -0.2681,
+      "pca_x": -1.7598,
+      "pca_y": -0.2582,
       "desc": "Limit trade sessions to a single exchange per partner per step.",
       "reason": "not simpler: C 6162 vs parent 6158 (need a drop of >= 8 bytes)"
     },
@@ -1776,8 +1776,8 @@
         "doc": ""
       },
       "ncd_canonical": 0.5967,
-      "pca_x": -1.8069,
-      "pca_y": -0.2681,
+      "pca_x": -1.7598,
+      "pca_y": -0.2582,
       "desc": "Merge parallel sugar and spice attributes into resource and metabolism arrays.",
       "reason": "guard: line 127: access to '__dict__' is not allowed"
     },
@@ -1803,8 +1803,8 @@
         "doc": "MRS-crossing stop removed from the trade rule"
       },
       "ncd_canonical": 0.4611,
-      "pca_x": 0.7791,
-      "pca_y": 0.4433,
+      "pca_x": 0.8275,
+      "pca_y": 0.4493,
       "desc": "Replace manual Euclidean distance calculation with `math.dist`.",
       "reason": ""
     },
@@ -1830,8 +1830,8 @@
         "doc": "MRS-crossing stop removed from the trade rule"
       },
       "ncd_canonical": 0.3031,
-      "pca_x": 0.8727,
-      "pca_y": 0.4521,
+      "pca_x": 0.9213,
+      "pca_y": 0.4582,
       "desc": "Remove the `mrs_stop` safety check in the `trade` method.",
       "reason": ""
     },
@@ -1857,8 +1857,8 @@
         "doc": ""
       },
       "ncd_canonical": 0.2966,
-      "pca_x": -1.8069,
-      "pca_y": -0.2681,
+      "pca_x": -1.7598,
+      "pca_y": -0.2582,
       "desc": "Substitute the geometric mean price rule with an arithmetic mean.",
       "reason": "not simpler: C 6114 vs parent 6114 (need a drop of >= 8 bytes)"
     },
@@ -1884,8 +1884,8 @@
         "doc": ""
       },
       "ncd_canonical": 0.7429,
-      "pca_x": -1.8069,
-      "pca_y": -0.2681,
+      "pca_x": -1.7598,
+      "pca_y": -0.2582,
       "desc": "Remove the `Scenario` class and the Mesa compatibility bridge.",
       "reason": "complexity trace crashed: TypeError: HasPropertyLayers.add_property_layer() takes 2 positional arguments but 3 were given"
     },
@@ -1911,8 +1911,8 @@
         "doc": ""
       },
       "ncd_canonical": 0.4575,
-      "pca_x": -1.8069,
-      "pca_y": -0.2681,
+      "pca_x": -1.7598,
+      "pca_y": -0.2582,
       "desc": "Replace the recursive `trade` call with a `while` loop.",
       "reason": "not simpler: C 6118 vs parent 6098 (need a drop of >= 8 bytes)"
     },
@@ -1938,8 +1938,8 @@
         "doc": ""
       },
       "ncd_canonical": 0.4823,
-      "pca_x": -1.8069,
-      "pca_y": -0.2681,
+      "pca_x": -1.7598,
+      "pca_y": -0.2582,
       "desc": "Store agent holdings in a NumPy array.",
       "reason": "not simpler: C 6106 vs parent 6098 (need a drop of >= 8 bytes)"
     },
@@ -1965,8 +1965,8 @@
         "doc": ""
       },
       "ncd_canonical": 0.4717,
-      "pca_x": -1.8069,
-      "pca_y": -0.2681,
+      "pca_x": -1.7598,
+      "pca_y": -0.2582,
       "desc": "Replace `shuffle_do` with a manual shuffle.",
       "reason": "complexity trace crashed: AttributeError: 'NoneType' object has no attribute 'get_neighborhood'"
     },
@@ -1992,8 +1992,8 @@
         "doc": ""
       },
       "ncd_canonical": 0.8856,
-      "pca_x": -1.8069,
-      "pca_y": -0.2681,
+      "pca_x": -1.7598,
+      "pca_y": -0.2582,
       "desc": "Replace Mesa's heavy `CellAgent` and `OrthogonalVonNeumannGrid` with a custom, minimal implementation.",
       "reason": "guard: missing module-level contract function init(); missing module-level contract function step(); missing module-level contract function observe()"
     },
@@ -2019,8 +2019,8 @@
         "doc": ""
       },
       "ncd_canonical": 0.9169,
-      "pca_x": -1.8069,
-      "pca_y": -0.2681,
+      "pca_x": -1.7598,
+      "pca_y": -0.2582,
       "desc": "Replace `CellAgent` and `OrthogonalVonNeumannGrid` with a custom minimal `Agent` and `Grid` implementation.",
       "reason": "guard: missing module-level contract function init(); missing module-level contract function step(); missing module-level contract function observe()"
     },
@@ -2046,8 +2046,8 @@
         "doc": "MRS-crossing stop removed from the trade rule"
       },
       "ncd_canonical": 0.3467,
-      "pca_x": 0.4885,
-      "pca_y": 0.4744,
+      "pca_x": 0.537,
+      "pca_y": 0.481,
       "desc": "Remove the unused `get_trader` method.",
       "reason": ""
     },
@@ -2073,8 +2073,8 @@
         "doc": ""
       },
       "ncd_canonical": 0.3532,
-      "pca_x": -1.8069,
-      "pca_y": -0.2681,
+      "pca_x": -1.7598,
+      "pca_y": -0.2582,
       "desc": "Replace recursive trade calls with a while loop",
       "reason": "not simpler: C 6130 vs parent 6098 (need a drop of >= 8 bytes)"
     },
@@ -2100,8 +2100,8 @@
         "doc": "MRS-crossing stop removed from the trade rule"
       },
       "ncd_canonical": 0.8473,
-      "pca_x": 0.819,
-      "pca_y": 0.5477,
+      "pca_x": 0.8675,
+      "pca_y": 0.5535,
       "desc": "Replace Mesa machinery with a minimal NumPy-based state",
       "reason": ""
     },
@@ -2127,8 +2127,8 @@
         "doc": "MRS-crossing stop removed from the trade rule"
       },
       "ncd_canonical": 0.8544,
-      "pca_x": 0.938,
-      "pca_y": 0.3006,
+      "pca_x": 0.9862,
+      "pca_y": 0.3063,
       "desc": "Use `rng.permutation` instead of `np.arange` + `rng.shuffle`",
       "reason": ""
     },
@@ -2154,8 +2154,8 @@
         "doc": "endowments always drawn from Mesa's default 25-50 whatever the endowment inputs say"
       },
       "ncd_canonical": 0.8785,
-      "pca_x": 3.1326,
-      "pca_y": 0.8196,
+      "pca_x": 3.1815,
+      "pca_y": 0.821,
       "desc": "Merge sugar and spice into unified resource and holding arrays",
       "reason": "run failed at s202240-0369|trade (seed 5350937663277927585): TimeoutError: run exceeded 300s at step 191"
     },
@@ -2181,8 +2181,8 @@
         "doc": ""
       },
       "ncd_canonical": 0.8603,
-      "pca_x": -1.8069,
-      "pca_y": -0.2681,
+      "pca_x": -1.7598,
+      "pca_y": -0.2582,
       "desc": "Inline welfare and MRS calculations",
       "reason": "complexity trace crashed: NameError: name 'get_welfare' is not defined"
     },
@@ -2208,8 +2208,8 @@
         "doc": "MRS-crossing stop removed from the trade rule"
       },
       "ncd_canonical": 0.8561,
-      "pca_x": 1.5455,
-      "pca_y": 0.9241,
+      "pca_x": 1.5947,
+      "pca_y": 0.9285,
       "desc": "Remove the distance-based tie-breaker in movement",
       "reason": "differs: E2 (carrying capacity), E3 (price discovery)"
     },
@@ -2235,8 +2235,8 @@
         "doc": ""
       },
       "ncd_canonical": 0.8461,
-      "pca_x": -1.8069,
-      "pca_y": -0.2681,
+      "pca_x": -1.7598,
+      "pca_y": -0.2582,
       "desc": "Remove the second shuffle of agents before the trading phase.",
       "reason": "not simpler: C 1219 vs parent 1213 (need a drop of >= 8 bytes)"
     },
@@ -2262,8 +2262,8 @@
         "doc": "MRS-crossing stop removed from the trade rule"
       },
       "ncd_canonical": 0.8555,
-      "pca_x": 0.6727,
-      "pca_y": 0.5331,
+      "pca_x": 0.7212,
+      "pca_y": 0.5392,
       "desc": "Simplify the movement tie-breaking logic by removing floating-point tolerances.",
       "reason": ""
     },
@@ -2289,8 +2289,8 @@
         "doc": ""
       },
       "ncd_canonical": 0.8526,
-      "pca_x": -1.8069,
-      "pca_y": -0.2681,
+      "pca_x": -1.7598,
+      "pca_y": -0.2582,
       "desc": "Replace the `math.isclose` call with a simple absolute difference check.",
       "reason": "not simpler: C 1216 vs parent 1213 (need a drop of >= 8 bytes)"
     },
@@ -2316,8 +2316,8 @@
         "doc": "MRS-crossing stop removed from the trade rule"
       },
       "ncd_canonical": 0.8579,
-      "pca_x": 0.6821,
-      "pca_y": 0.506,
+      "pca_x": 0.7305,
+      "pca_y": 0.5118,
       "desc": "Simplify movement tie-breaking using tuple comparison",
       "reason": ""
     },
@@ -2343,8 +2343,8 @@
         "doc": "resources always regrow 1 unit per step whatever regrowth_rate says"
       },
       "ncd_canonical": 0.8709,
-      "pca_x": 10.6286,
-      "pca_y": 0.3144,
+      "pca_x": 10.6758,
+      "pca_y": 0.3011,
       "desc": "Merge sugar and spice holdings into a single NumPy array",
       "reason": "differs: E1 (wealth inequality), E2 (carrying capacity), E3 (price discovery), E4 (spatial self-organization), E5 (trait responses)"
     },
@@ -2370,8 +2370,8 @@
         "doc": ""
       },
       "ncd_canonical": 0.8685,
-      "pca_x": -1.8069,
-      "pca_y": -0.2681,
+      "pca_x": -1.7598,
+      "pca_y": -0.2582,
       "desc": "Replace the State class with a simple dictionary",
       "reason": "not simpler: C 1201 vs parent 1191 (need a drop of >= 8 bytes)"
     },
@@ -2397,8 +2397,8 @@
         "doc": "endowments always drawn from Mesa's default 25-50 whatever the endowment inputs say"
       },
       "ncd_canonical": 0.8703,
-      "pca_x": 3.311,
-      "pca_y": 5.7976,
+      "pca_x": 3.3678,
+      "pca_y": 5.7983,
       "desc": "Merge metabolism traits into a single NumPy array",
       "reason": "presence: E1 population went extinct in some runs; E2 population went extinct in some runs; E3 population went extinct in some runs; E4 population went extinct in some runs"
     },
@@ -2424,8 +2424,8 @@
         "doc": "resources always regrow 1 unit per step whatever regrowth_rate says"
       },
       "ncd_canonical": 0.8561,
-      "pca_x": 5.3061,
-      "pca_y": -0.0262,
+      "pca_x": 5.3537,
+      "pca_y": -0.0279,
       "desc": "Merge sugar and spice landscapes into a single resource array.",
       "reason": "run failed at s202240-0369|trade (seed 2109249008492684635): TimeoutError: run exceeded 300s at step 186"
     },
@@ -2451,8 +2451,8 @@
         "doc": ""
       },
       "ncd_canonical": 0.8532,
-      "pca_x": -1.8069,
-      "pca_y": -0.2681,
+      "pca_x": -1.7598,
+      "pca_y": -0.2582,
       "desc": "Remove the redundant second shuffle of agents before the trading phase.",
       "reason": "not simpler: C 1175 vs parent 1175 (need a drop of >= 8 bytes)"
     },
@@ -2478,8 +2478,8 @@
         "doc": ""
       },
       "ncd_canonical": 0.8473,
-      "pca_x": -1.8069,
-      "pca_y": -0.2681,
+      "pca_x": -1.7598,
+      "pca_y": -0.2582,
       "desc": "Represent all agent attributes in a single $N \\times 8$ NumPy array.",
       "reason": "not simpler: C 1189 vs parent 1175 (need a drop of >= 8 bytes)"
     },
@@ -2505,8 +2505,8 @@
         "doc": "endowments always drawn from Mesa's default 25-50 whatever the endowment inputs say"
       },
       "ncd_canonical": 0.8449,
-      "pca_x": 12.0959,
-      "pca_y": 1.681,
+      "pca_x": 12.1451,
+      "pca_y": 1.6642,
       "desc": "Use NumPy advanced indexing to initialize the occupied map.",
       "reason": "differs: E1 (wealth inequality), E2 (carrying capacity), E3 (price discovery), E4 (spatial self-organization), E5 (trait responses)"
     },
@@ -2532,8 +2532,8 @@
         "doc": "MRS-crossing stop removed from the trade rule"
       },
       "ncd_canonical": 0.8638,
-      "pca_x": 0.7826,
-      "pca_y": 0.6381,
+      "pca_x": 0.8313,
+      "pca_y": 0.644,
       "desc": "Merge sugar and spice landscapes into a single 3D array and vectorize regrowth.",
       "reason": ""
     },
@@ -2559,8 +2559,8 @@
         "doc": "MRS-crossing stop removed from the trade rule"
       },
       "ncd_canonical": 0.8467,
-      "pca_x": 1.0402,
-      "pca_y": 0.7359,
+      "pca_x": 1.0891,
+      "pca_y": 0.7413,
       "desc": "Remove unused `best_cell` variable and simplify movement tie-break assignment.",
       "reason": ""
     },
@@ -2586,8 +2586,8 @@
         "doc": "MRS-crossing stop removed from the trade rule"
       },
       "ncd_canonical": 0.8544,
-      "pca_x": 1.6128,
-      "pca_y": 1.011,
+      "pca_x": 1.662,
+      "pca_y": 1.015,
       "desc": "Remove the distance tie-breaker in movement.",
       "reason": "differs: E2 (carrying capacity), E3 (price discovery)"
     },
@@ -2613,8 +2613,8 @@
         "doc": ""
       },
       "ncd_canonical": 0.8608,
-      "pca_x": -1.8069,
-      "pca_y": -0.2681,
+      "pca_x": -1.7598,
+      "pca_y": -0.2582,
       "desc": "Remove the explicit MRS convergence check in the trade loop.",
       "reason": "not simpler: C 1178 vs parent 1185 (need a drop of >= 8 bytes)"
     },
@@ -2640,8 +2640,8 @@
         "doc": ""
       },
       "ncd_canonical": 0.8626,
-      "pca_x": -1.8069,
-      "pca_y": -0.2681,
+      "pca_x": -1.7598,
+      "pca_y": -0.2582,
       "desc": "Simplify the MRS calculation formula.",
       "reason": "not simpler: C 1187 vs parent 1185 (need a drop of >= 8 bytes)"
     },
@@ -2667,8 +2667,8 @@
         "doc": ""
       },
       "ncd_canonical": 0.8644,
-      "pca_x": -1.8069,
-      "pca_y": -0.2681,
+      "pca_x": -1.7598,
+      "pca_y": -0.2582,
       "desc": "Combine metabolism traits into a single 2D NumPy array.",
       "reason": "not simpler: C 1192 vs parent 1185 (need a drop of >= 8 bytes)"
     },
@@ -2694,8 +2694,8 @@
         "doc": "MRS-crossing stop removed from the trade rule"
       },
       "ncd_canonical": 0.3662,
-      "pca_x": 0.7573,
-      "pca_y": 0.6147,
+      "pca_x": 0.8059,
+      "pca_y": 0.6206,
       "desc": "Refactor the trade and welfare logic to reduce redundancy and function call overhead.",
       "reason": ""
     },
@@ -2721,8 +2721,8 @@
         "doc": "MRS-crossing stop removed from the trade rule"
       },
       "ncd_canonical": 0.3508,
-      "pca_x": 0.8379,
-      "pca_y": 0.4086,
+      "pca_x": 0.8862,
+      "pca_y": 0.4144,
       "desc": "Remove the explicit MRS convergence check at the start of the trade loop.",
       "reason": ""
     },
@@ -2748,8 +2748,8 @@
         "doc": ""
       },
       "ncd_canonical": 0.4475,
-      "pca_x": -1.8069,
-      "pca_y": -0.2681,
+      "pca_x": -1.7598,
+      "pca_y": -0.2582,
       "desc": "Substitute Euclidean distance with squared Euclidean distance for tie-breaking in movement.",
       "reason": "not simpler: C 6094 vs parent 6098 (need a drop of >= 8 bytes)"
     },
@@ -2775,8 +2775,8 @@
         "doc": ""
       },
       "ncd_canonical": 0.8555,
-      "pca_x": -1.8069,
-      "pca_y": -0.2681,
+      "pca_x": -1.7598,
+      "pca_y": -0.2582,
       "desc": "Replace the Mesa-based object representation with raw NumPy arrays for agent state and landscape.",
       "reason": "guard: line 47: global numpy RNG 'np.random' is only allowed as <numpy>.random.default_rng/Generator/SeedSequence/...; line 96: global numpy RNG 'np.random' is only allowed as <numpy>.random.default_rng/Generator/SeedSequence/..."
     },
@@ -2802,8 +2802,8 @@
         "doc": "MRS-crossing stop removed from the trade rule"
       },
       "ncd_canonical": 0.875,
-      "pca_x": -0.3803,
-      "pca_y": 0.9451,
+      "pca_x": -0.3311,
+      "pca_y": 0.9529,
       "desc": "Merge sugar and spice into parallel NumPy arrays to reduce redundant logic for each resource.",
       "reason": "run failed at s202240-0049|trade (seed 6280016687816986816): TimeoutError: run exceeded 300s at step 200"
     },
@@ -2829,8 +2829,8 @@
         "doc": ""
       },
       "ncd_canonical": 0.8532,
-      "pca_x": -1.8069,
-      "pca_y": -0.2681,
+      "pca_x": -1.7598,
+      "pca_y": -0.2582,
       "desc": "Remove the second random shuffle of agent indices before the trade phase.",
       "reason": "not simpler: C 1175 vs parent 1175 (need a drop of >= 8 bytes)"
     },
@@ -2856,8 +2856,8 @@
         "doc": "agents trade even when enable_trade is false (the trade switch is ignored)"
       },
       "ncd_canonical": 0.8526,
-      "pca_x": 4.371,
-      "pca_y": -0.0305,
+      "pca_x": 4.4186,
+      "pca_y": -0.0306,
       "desc": "Replace the Mesa framework with a NumPy-centric agent-based model.",
       "reason": "run failed at s202240-0369|trade (seed 5735714328631810342): TimeoutError: run exceeded 300s at step 131"
     },
@@ -2883,8 +2883,8 @@
         "doc": ""
       },
       "ncd_canonical": 0.2282,
-      "pca_x": -1.8069,
-      "pca_y": -0.2681,
+      "pca_x": -1.7598,
+      "pca_y": -0.2582,
       "desc": "Replace Mesa's `CellAgent` with a lightweight custom agent class.",
       "reason": "complexity trace crashed: AttributeError: type object 'Trader' has no attribute 'create_agents'"
     },
@@ -2910,8 +2910,8 @@
         "doc": ""
       },
       "ncd_canonical": 0.8396,
-      "pca_x": -1.8069,
-      "pca_y": -0.2681,
+      "pca_x": -1.7598,
+      "pca_y": -0.2582,
       "desc": "Replace `OrthogonalVonNeumannGrid` with a simple custom grid implementation.",
       "reason": "non-deterministic: the same seed produced different trajectories"
     },
@@ -2937,8 +2937,8 @@
         "doc": ""
       },
       "ncd_canonical": 0.26,
-      "pca_x": -1.8069,
-      "pca_y": -0.2681,
+      "pca_x": -1.7598,
+      "pca_y": -0.2582,
       "desc": "Merge sugar and spice into resource arrays to collapse parallel logic.",
       "reason": "complexity trace crashed: AttributeError: 'Trader' object has no attribute 'sugar'"
     },
@@ -2964,8 +2964,8 @@
         "doc": ""
       },
       "ncd_canonical": 0.1014,
-      "pca_x": -1.8069,
-      "pca_y": -0.2681,
+      "pca_x": -1.7598,
+      "pca_y": -0.2582,
       "desc": "Refactor the trade logic to remove redundancy and helper function overhead.",
       "reason": "complexity trace crashed: AttributeError: 'Trader' object has no attribute 'calculate_sell_spice_amount'"
     },
@@ -2991,8 +2991,8 @@
         "doc": "MRS-crossing stop removed from the trade rule"
       },
       "ncd_canonical": 0.171,
-      "pca_x": 1.7561,
-      "pca_y": 1.141,
+      "pca_x": 1.8056,
+      "pca_y": 1.145,
       "desc": "Remove the distance tie-break in movement",
       "reason": "differs: E2 (carrying capacity), E3 (price discovery)"
     },
@@ -3018,8 +3018,8 @@
         "doc": "MRS-crossing stop removed from the trade rule"
       },
       "ncd_canonical": 0.865,
-      "pca_x": -0.2731,
-      "pca_y": 1.0076,
+      "pca_x": -0.2238,
+      "pca_y": 1.0155,
       "desc": "Full NumPy-centric representation",
       "reason": "run failed at s202240-0369|trade (seed 1509993252070873993): TimeoutError: run exceeded 300s at step 101"
     },
@@ -3045,8 +3045,8 @@
         "doc": ""
       },
       "ncd_canonical": 0.3461,
-      "pca_x": -1.8069,
-      "pca_y": -0.2681,
+      "pca_x": -1.7598,
+      "pca_y": -0.2582,
       "desc": "Replace Euclidean distance with squared distance for movement tie-breaking.",
       "reason": "not simpler: C 6154 vs parent 6158 (need a drop of >= 8 bytes)"
     },
@@ -3072,8 +3072,8 @@
         "doc": ""
       },
       "ncd_canonical": 0.1946,
-      "pca_x": -1.8069,
-      "pca_y": -0.2681,
+      "pca_x": -1.7598,
+      "pca_y": -0.2582,
       "desc": "Replace the `Scenario` class with the `env` dictionary.",
       "reason": "non-deterministic: the same seed produced different trajectories"
     },
@@ -3099,8 +3099,8 @@
         "doc": ""
       },
       "ncd_canonical": 0.1575,
-      "pca_x": -1.8069,
-      "pca_y": -0.2681,
+      "pca_x": -1.7598,
+      "pca_y": -0.2582,
       "desc": "Remove `PropertyLayer` and use raw NumPy arrays for the landscapes.",
       "reason": "complexity trace crashed: AttributeError: 'GridCell' object has no attribute 'sugar'"
     },
@@ -3126,8 +3126,8 @@
         "doc": ""
       },
       "ncd_canonical": 0.816,
-      "pca_x": -1.8069,
-      "pca_y": -0.2681,
+      "pca_x": -1.7598,
+      "pca_y": -0.2582,
       "desc": "Merge sugar and spice into arrays to collapse parallel logic.",
       "reason": "complexity trace crashed: TypeError: HasPropertyLayers.add_property_layer() takes 2 positional arguments but 3 were given"
     },
@@ -3153,8 +3153,8 @@
         "doc": ""
       },
       "ncd_canonical": 0.2282,
-      "pca_x": -1.8069,
-      "pca_y": -0.2681,
+      "pca_x": -1.7598,
+      "pca_y": -0.2582,
       "desc": "Change agent representation from Mesa `CellAgent` to a lightweight custom class.",
       "reason": "complexity trace crashed: AttributeError: type object 'Trader' has no attribute 'create_agents'"
     },
@@ -3180,8 +3180,8 @@
         "doc": ""
       },
       "ncd_canonical": 0.26,
-      "pca_x": -1.8069,
-      "pca_y": -0.2681,
+      "pca_x": -1.7598,
+      "pca_y": -0.2582,
       "desc": "Merge sugar and spice into resource arrays.",
       "reason": "complexity trace crashed: AttributeError: 'Trader' object has no attribute 'sugar'"
     },
@@ -3207,8 +3207,8 @@
         "doc": "MRS-crossing stop removed from the trade rule"
       },
       "ncd_canonical": 0.2565,
-      "pca_x": 0.7135,
-      "pca_y": 0.36,
+      "pca_x": 0.7618,
+      "pca_y": 0.3662,
       "desc": "Inline helper functions to reduce call overhead.",
       "reason": ""
     },
@@ -3234,8 +3234,8 @@
         "doc": ""
       },
       "ncd_canonical": 0.7553,
-      "pca_x": -1.8069,
-      "pca_y": -0.2681,
+      "pca_x": -1.7598,
+      "pca_y": -0.2582,
       "desc": "Merge sugar and spice into parallel resource arrays to collapse duplicate logic.",
       "reason": "complexity trace crashed: TypeError: HasPropertyLayers.add_property_layer() takes 2 positional arguments but 3 were given"
     },
@@ -3261,8 +3261,8 @@
         "doc": "MRS-crossing stop removed from the trade rule"
       },
       "ncd_canonical": 0.2653,
-      "pca_x": 0.8406,
-      "pca_y": 0.4822,
+      "pca_x": 0.8891,
+      "pca_y": 0.4882,
       "desc": "Remove the explicit MRS equality check in the trade loop.",
       "reason": ""
     },
@@ -3288,8 +3288,8 @@
         "doc": "MRS-crossing stop removed from the trade rule"
       },
       "ncd_canonical": 0.3249,
-      "pca_x": 0.7979,
-      "pca_y": 0.5463,
+      "pca_x": 0.8467,
+      "pca_y": 0.5528,
       "desc": "Substitute the multi-step movement selection with a single-pass sorted key.",
       "reason": ""
     },
@@ -3315,8 +3315,8 @@
         "doc": ""
       },
       "ncd_canonical": 0.8461,
-      "pca_x": -1.8069,
-      "pca_y": -0.2681,
+      "pca_x": -1.7598,
+      "pca_y": -0.2582,
       "desc": "Replace the object-oriented Mesa Agent/Grid structure with a vectorized NumPy-based state.",
       "reason": "complexity trace crashed: KeyError: 'population'"
     },
@@ -3342,8 +3342,8 @@
         "doc": "MRS-crossing stop removed from the trade rule"
       },
       "ncd_canonical": 0.4404,
-      "pca_x": 0.7173,
-      "pca_y": 0.5536,
+      "pca_x": 0.7659,
+      "pca_y": 0.5597,
       "desc": "Substitute Euclidean distance with Manhattan distance for tie-breaking",
       "reason": ""
     },
@@ -3369,8 +3369,8 @@
         "doc": "MRS-crossing stop removed from the trade rule"
       },
       "ncd_canonical": 0.8644,
-      "pca_x": 0.8267,
-      "pca_y": 0.5056,
+      "pca_x": 0.8752,
+      "pca_y": 0.5112,
       "desc": "Replace Mesa framework with lightweight NumPy/Object representation",
       "reason": ""
     },
@@ -3396,8 +3396,8 @@
         "doc": "MRS-crossing stop removed from the trade rule"
       },
       "ncd_canonical": 0.8667,
-      "pca_x": 0.9789,
-      "pca_y": 0.5595,
+      "pca_x": 1.0275,
+      "pca_y": 0.565,
       "desc": "Collapse sugar and spice into parallel arrays/lists",
       "reason": ""
     },
@@ -3423,8 +3423,8 @@
         "doc": ""
       },
       "ncd_canonical": 0.8561,
-      "pca_x": -1.8069,
-      "pca_y": -0.2681,
+      "pca_x": -1.7598,
+      "pca_y": -0.2582,
       "desc": "Remove early exit on equal MRS",
       "reason": "not simpler: C 1138 vs parent 1132 (need a drop of >= 8 bytes)"
     },
@@ -3450,8 +3450,8 @@
         "doc": "MRS-crossing stop removed from the trade rule"
       },
       "ncd_canonical": 0.8715,
-      "pca_x": 0.5212,
-      "pca_y": 0.4704,
+      "pca_x": 0.5695,
+      "pca_y": 0.4765,
       "desc": "remove the MRS equality check in trade",
       "reason": ""
     },
@@ -3477,8 +3477,8 @@
         "doc": "resources always regrow 1 unit per step whatever regrowth_rate says"
       },
       "ncd_canonical": 0.8679,
-      "pca_x": 5.8208,
-      "pca_y": -0.2264,
+      "pca_x": 5.8682,
+      "pca_y": -0.2288,
       "desc": "simplify bundle selection in trade",
       "reason": "differs: E1 (wealth inequality), E2 (carrying capacity), E3 (price discovery), E4 (spatial self-organization), E5 (trait responses)"
     },
@@ -3504,8 +3504,8 @@
         "doc": ""
       },
       "ncd_canonical": 0.8579,
-      "pca_x": -1.8069,
-      "pca_y": -0.2681,
+      "pca_x": -1.7598,
+      "pca_y": -0.2582,
       "desc": "reduce agent memory footprint using slots",
       "reason": "not simpler: C 1117 vs parent 1105 (need a drop of >= 8 bytes)"
     },
@@ -3531,8 +3531,8 @@
         "doc": "MRS-crossing stop removed from the trade rule"
       },
       "ncd_canonical": 0.8697,
-      "pca_x": 0.8237,
-      "pca_y": 0.471,
+      "pca_x": 0.8721,
+      "pca_y": 0.4765,
       "desc": "remove math library dependency",
       "reason": ""
     },
@@ -3558,8 +3558,8 @@
         "doc": "MRS-crossing stop removed from the trade rule"
       },
       "ncd_canonical": 0.8697,
-      "pca_x": 0.8564,
-      "pca_y": 0.5847,
+      "pca_x": 0.9051,
+      "pca_y": 0.5906,
       "desc": "Simplify welfare and MRS expressions",
       "reason": ""
     },
@@ -3585,8 +3585,8 @@
         "doc": "MRS-crossing stop removed from the trade rule"
       },
       "ncd_canonical": 0.875,
-      "pca_x": 0.9322,
-      "pca_y": 0.519,
+      "pca_x": 0.9807,
+      "pca_y": 0.5246,
       "desc": "Replace Agent objects with NumPy arrays",
       "reason": ""
     },
@@ -3612,8 +3612,8 @@
         "doc": ""
       },
       "ncd_canonical": 0.8738,
-      "pca_x": -1.8069,
-      "pca_y": -0.2681,
+      "pca_x": -1.7598,
+      "pca_y": -0.2582,
       "desc": "Use 1D arrays for grid, position, and landscapes to simplify indexing.",
       "reason": "complexity trace crashed: AttributeError: 'list' object has no attribute 'tolist'"
     },
@@ -3639,8 +3639,8 @@
         "doc": ""
       },
       "ncd_canonical": 0.8685,
-      "pca_x": -1.8069,
-      "pca_y": -0.2681,
+      "pca_x": -1.7598,
+      "pca_y": -0.2582,
       "desc": "Replace Agent objects with NumPy arrays to reduce object overhead and method call complexity.",
       "reason": "not simpler: C 1137 vs parent 1092 (need a drop of >= 8 bytes)"
     },
@@ -3666,8 +3666,8 @@
         "doc": "MRS-crossing stop removed from the trade rule"
       },
       "ncd_canonical": 0.8673,
-      "pca_x": 1.4713,
-      "pca_y": 0.945,
+      "pca_x": 1.5204,
+      "pca_y": 0.9492,
       "desc": "Simplify movement tie-breaking by removing the distance check.",
       "reason": "differs: E2 (carrying capacity), E3 (price discovery)"
     },
@@ -3693,8 +3693,8 @@
         "doc": "MRS-crossing stop removed from the trade rule"
       },
       "ncd_canonical": 0.8744,
-      "pca_x": 1.9171,
-      "pca_y": 0.8028,
+      "pca_x": 1.9661,
+      "pca_y": 0.8069,
       "desc": "Remove the shuffle step before trade to simplify the step function.",
       "reason": "equivalence not demonstrated: E1 (wealth inequality), E5 (trait responses)"
     },
@@ -3720,8 +3720,8 @@
         "doc": ""
       },
       "ncd_canonical": 0.8762,
-      "pca_x": -1.8069,
-      "pca_y": -0.2681,
+      "pca_x": -1.7598,
+      "pca_y": -0.2582,
       "desc": "Consolidate position and vision into a single array.",
       "reason": "not simpler: C 1092 vs parent 1074 (need a drop of >= 8 bytes)"
     },
@@ -3747,8 +3747,8 @@
         "doc": ""
       },
       "ncd_canonical": 0.8768,
-      "pca_x": -1.8069,
-      "pca_y": -0.2681,
+      "pca_x": -1.7598,
+      "pca_y": -0.2582,
       "desc": "Replace `np.any` with a manual logical check for agent death.",
       "reason": "not simpler: C 1079 vs parent 1074 (need a drop of >= 8 bytes)"
     },
@@ -3774,8 +3774,8 @@
         "doc": ""
       },
       "ncd_canonical": 0.8756,
-      "pca_x": -1.8069,
-      "pca_y": -0.2681,
+      "pca_x": -1.7598,
+      "pca_y": -0.2582,
       "desc": "Merge holdings and metabolism into a single array.",
       "reason": "not simpler: C 1077 vs parent 1074 (need a drop of >= 8 bytes)"
     },
@@ -3801,8 +3801,8 @@
         "doc": ""
       },
       "ncd_canonical": 0.8774,
-      "pca_x": -1.8069,
-      "pca_y": -0.2681,
+      "pca_x": -1.7598,
+      "pca_y": -0.2582,
       "desc": "Use Manhattan distance for movement tie-breaking",
       "reason": "not simpler: C 1070 vs parent 1074 (need a drop of >= 8 bytes)"
     },
@@ -3828,8 +3828,8 @@
         "doc": ""
       },
       "ncd_canonical": 0.875,
-      "pca_x": -1.8069,
-      "pca_y": -0.2681,
+      "pca_x": -1.7598,
+      "pca_y": -0.2582,
       "desc": "Replace range-shuffle with numpy permutation",
       "reason": "not simpler: C 1074 vs parent 1074 (need a drop of >= 8 bytes)"
     },
@@ -3855,8 +3855,8 @@
         "doc": "resources always regrow 1 unit per step whatever regrowth_rate says"
       },
       "ncd_canonical": 0.8779,
-      "pca_x": 5.9205,
-      "pca_y": -0.4628,
+      "pca_x": 5.9674,
+      "pca_y": -0.4653,
       "desc": "Refactor the `init` function to use NumPy's vectorized initialization and simplify the grid/position setup.",
       "reason": "run failed at s202240-0369|trade (seed 2842961287024907683): TimeoutError: run exceeded 300s at step 169"
     },
@@ -3882,8 +3882,8 @@
         "doc": ""
       },
       "ncd_canonical": 0.8744,
-      "pca_x": -1.8069,
-      "pca_y": -0.2681,
+      "pca_x": -1.7598,
+      "pca_y": -0.2582,
       "desc": "Merge holdings and metabolism into a single array to reduce state size.",
       "reason": "not simpler: C 1079 vs parent 1074 (need a drop of >= 8 bytes)"
     },
@@ -3909,8 +3909,8 @@
         "doc": ""
       },
       "ncd_canonical": 0.8756,
-      "pca_x": -1.8069,
-      "pca_y": -0.2681,
+      "pca_x": -1.7598,
+      "pca_y": -0.2582,
       "desc": "Vectorize initialization and use `np.prod` to simplify code.",
       "reason": "not simpler: C 1073 vs parent 1074 (need a drop of >= 8 bytes)"
     },
@@ -3936,8 +3936,8 @@
         "doc": ""
       },
       "ncd_canonical": 0.8768,
-      "pca_x": -1.8069,
-      "pca_y": -0.2681,
+      "pca_x": -1.7598,
+      "pca_y": -0.2582,
       "desc": "Remove the random component from movement tie-breaking.",
       "reason": "not simpler: C 1071 vs parent 1074 (need a drop of >= 8 bytes)"
     },
@@ -3963,8 +3963,8 @@
         "doc": ""
       },
       "ncd_canonical": 0.954,
-      "pca_x": -1.8069,
-      "pca_y": -0.2681,
+      "pca_x": -1.7598,
+      "pca_y": -0.2582,
       "desc": "Replace Mesa machinery with a minimal NumPy-based implementation.",
       "reason": "guard: missing module-level contract function init(); missing module-level contract function step(); missing module-level contract function observe()"
     },
@@ -3990,8 +3990,8 @@
         "doc": ""
       },
       "ncd_canonical": 0.8396,
-      "pca_x": -1.8069,
-      "pca_y": -0.2681,
+      "pca_x": -1.7598,
+      "pca_y": -0.2582,
       "desc": "Replace Mesa machinery with a minimal NumPy-based implementation.",
       "reason": "not simpler: C 19666 vs parent 6158 (need a drop of >= 8 bytes)"
     },
@@ -4017,8 +4017,8 @@
         "doc": ""
       },
       "ncd_canonical": 0.9033,
-      "pca_x": -1.8069,
-      "pca_y": -0.2681,
+      "pca_x": -1.7598,
+      "pca_y": -0.2582,
       "desc": "Replace the entire Mesa framework with a minimal NumPy-based implementation.",
       "reason": "guard: line 44: global numpy RNG 'np.random' is only allowed as <numpy>.random.default_rng/Generator/SeedSequence/...; line 96: global numpy RNG 'np.random' is only allowed as <numpy>.random.default_rng/Generator/SeedSequence/...; missing module-level contract function init(); missing module-level contract function step(); missing module-level contract function observe()"
     },
@@ -4044,8 +4044,8 @@
         "doc": "MRS-crossing stop removed from the trade rule"
       },
       "ncd_canonical": 0.2866,
-      "pca_x": 0.8877,
-      "pca_y": 0.4042,
+      "pca_x": 0.9361,
+      "pca_y": 0.4102,
       "desc": "Inline `get_trader` and `is_starved` to reduce function call overhead and code size.",
       "reason": ""
     },
@@ -4071,8 +4071,8 @@
         "doc": ""
       },
       "ncd_canonical": 0.7388,
-      "pca_x": -1.8069,
-      "pca_y": -0.2681,
+      "pca_x": -1.7598,
+      "pca_y": -0.2582,
       "desc": "Merge sugar and spice attributes into resource and metabolism arrays.",
       "reason": "complexity trace crashed: TypeError: HasPropertyLayers.add_property_layer() takes 2 positional arguments but 3 were given"
     },
@@ -4098,8 +4098,8 @@
         "doc": "MRS-crossing stop removed from the trade rule"
       },
       "ncd_canonical": 0.4422,
-      "pca_x": 0.585,
-      "pca_y": 0.5358,
+      "pca_x": 0.6335,
+      "pca_y": 0.5418,
       "desc": "Use `math.dist` and simplify the initialization.",
       "reason": ""
     },
@@ -4125,8 +4125,8 @@
         "doc": "MRS-crossing stop removed from the trade rule"
       },
       "ncd_canonical": 0.3013,
-      "pca_x": 2.0328,
-      "pca_y": 0.7427,
+      "pca_x": 2.0814,
+      "pca_y": 0.7453,
       "desc": "Remove the cell occupancy constraint in movement.",
       "reason": "equivalence not demonstrated: E2 (carrying capacity), E4 (spatial self-organization), E5 (trait responses)"
     },
@@ -4152,8 +4152,8 @@
         "doc": ""
       },
       "ncd_canonical": 0.2907,
-      "pca_x": -1.8069,
-      "pca_y": -0.2681,
+      "pca_x": -1.7598,
+      "pca_y": -0.2582,
       "desc": "Substitute the geometric mean price with an arithmetic mean.",
       "reason": "not simpler: C 6130 vs parent 6126 (need a drop of >= 8 bytes)"
     },
@@ -4179,8 +4179,8 @@
         "doc": ""
       },
       "ncd_canonical": 0.454,
-      "pca_x": -1.8069,
-      "pca_y": -0.2681,
+      "pca_x": -1.7598,
+      "pca_y": -0.2582,
       "desc": "Simplify movement tie-break logic to reduce verbosity while preserving randomness.",
       "reason": "not simpler: C 6090 vs parent 6090 (need a drop of >= 8 bytes)"
     },
@@ -4206,8 +4206,8 @@
         "doc": ""
       },
       "ncd_canonical": 0.4693,
-      "pca_x": -1.8069,
-      "pca_y": -0.2681,
+      "pca_x": -1.7598,
+      "pca_y": -0.2582,
       "desc": "Move resource storage from Mesa PropertyLayers to a standard NumPy array.",
       "reason": "complexity trace crashed: AttributeError: 'OrthogonalVonNeumannGrid' object has no property layer called 'sugar'"
     },
@@ -4233,8 +4233,8 @@
         "doc": ""
       },
       "ncd_canonical": 0.8697,
-      "pca_x": -1.8069,
-      "pca_y": -0.2681,
+      "pca_x": -1.7598,
+      "pca_y": -0.2582,
       "desc": "Replace Mesa machinery with a minimal NumPy-based implementation.",
       "reason": "complexity trace crashed: KeyError: 'exchanges'"
     },
@@ -4260,8 +4260,8 @@
         "doc": ""
       },
       "ncd_canonical": 0.4452,
-      "pca_x": -1.8069,
-      "pca_y": -0.2681,
+      "pca_x": -1.7598,
+      "pca_y": -0.2582,
       "desc": "Merge sugar and spice resources into arrays to collapse parallel logic.",
       "reason": "complexity trace crashed: TypeError: Trader.calculate_welfare() takes 2 positional arguments but 3 were given"
     },
@@ -4287,8 +4287,8 @@
         "doc": "MRS-crossing stop removed from the trade rule"
       },
       "ncd_canonical": 0.171,
-      "pca_x": 1.7561,
-      "pca_y": 1.141,
+      "pca_x": 1.8056,
+      "pca_y": 1.145,
       "desc": "Remove distance-based tie-breaking in movement",
       "reason": "differs: E2 (carrying capacity), E3 (price discovery)"
     },
@@ -4314,8 +4314,8 @@
         "doc": "MRS-crossing stop removed from the trade rule"
       },
       "ncd_canonical": 0.3231,
-      "pca_x": 0.7404,
-      "pca_y": 0.3783,
+      "pca_x": 0.7888,
+      "pca_y": 0.3846,
       "desc": "Substitute Euclidean distance with Manhattan distance for tie-breaking",
       "reason": ""
     },
@@ -4341,8 +4341,8 @@
         "doc": ""
       },
       "ncd_canonical": 0.0784,
-      "pca_x": -1.8069,
-      "pca_y": -0.2681,
+      "pca_x": -1.7598,
+      "pca_y": -0.2582,
       "desc": "Combine separate resource maps into a single 3D array",
       "reason": "complexity trace crashed: ValueError: Dimensions of property layer do not match the dimensions of the grid"
     },
@@ -4368,8 +4368,8 @@
         "doc": ""
       },
       "ncd_canonical": 0.8544,
-      "pca_x": -1.8069,
-      "pca_y": -0.2681,
+      "pca_x": -1.7598,
+      "pca_y": -0.2582,
       "desc": "Replace Mesa framework with a minimal NumPy-based implementation",
       "reason": "complexity trace crashed: TypeError: unhashable type: 'numpy.ndarray'"
     },
@@ -4395,8 +4395,8 @@
         "doc": "MRS-crossing stop removed from the trade rule"
       },
       "ncd_canonical": 0.4499,
-      "pca_x": 1.0294,
-      "pca_y": 0.7677,
+      "pca_x": 1.0783,
+      "pca_y": 0.7729,
       "desc": "```str_replace",
       "reason": ""
     },
@@ -4422,8 +4422,8 @@
         "doc": ""
       },
       "ncd_canonical": 0.4735,
-      "pca_x": -1.8069,
-      "pca_y": -0.2681,
+      "pca_x": -1.7598,
+      "pca_y": -0.2582,
       "desc": "```str_replace",
       "reason": "complexity trace crashed: TypeError: unsupported operand type(s) for +: 'SimpleLayer' and 'float'"
     },
@@ -4449,8 +4449,8 @@
         "doc": ""
       },
       "ncd_canonical": 0.4758,
-      "pca_x": -1.8069,
-      "pca_y": -0.2681,
+      "pca_x": -1.7598,
+      "pca_y": -0.2582,
       "desc": "Replace `CellAgent` inheritance with a simple class and store position as coordinates.",
       "reason": "complexity trace crashed: AttributeError: type object 'Trader' has no attribute 'create_agents'"
     },
@@ -4476,8 +4476,8 @@
         "doc": ""
       },
       "ncd_canonical": 0.8331,
-      "pca_x": -1.8069,
-      "pca_y": -0.2681,
+      "pca_x": -1.7598,
+      "pca_y": -0.2582,
       "desc": "Replace `OrthogonalVonNeumannGrid` with a simple NumPy-based coordinate system.",
       "reason": "guard: line 129: global numpy RNG 'np.random' is only allowed as <numpy>.random.default_rng/Generator/SeedSequence/...; line 138: global numpy RNG 'np.random' is only allowed as <numpy>.random.default_rng/Generator/SeedSequence/...; line 155: access to '__dict__' is not allowed"
     },
@@ -4503,8 +4503,8 @@
         "doc": ""
       },
       "ncd_canonical": 0.4363,
-      "pca_x": -1.8069,
-      "pca_y": -0.2681,
+      "pca_x": -1.7598,
+      "pca_y": -0.2582,
       "desc": "Merge sugar and spice resources/metabolism into small NumPy arrays.",
       "reason": "complexity trace crashed: AttributeError: 'Trader' object has no attribute 'sugar'"
     },
@@ -4530,8 +4530,8 @@
         "doc": ""
       },
       "ncd_canonical": 0.4721,
-      "pca_x": -1.8069,
-      "pca_y": -0.2681,
+      "pca_x": -1.7598,
+      "pca_y": -0.2582,
       "desc": "Replace recursive `trade` calls with a `while` loop and inline the trade evaluation.",
       "reason": "not simpler: C 6186 vs parent 6078 (need a drop of >= 8 bytes)"
     },
@@ -4557,8 +4557,8 @@
         "doc": "resources always regrow 1 unit per step whatever regrowth_rate says"
       },
       "ncd_canonical": 0.4788,
-      "pca_x": 7.2947,
-      "pca_y": 0.3191,
+      "pca_x": 7.3425,
+      "pca_y": 0.3128,
       "desc": "Replace the complex distance-based tie-breaker in `move` with a simpler `min` call.",
       "reason": "differs: E1 (wealth inequality), E2 (carrying capacity), E3 (price discovery), E4 (spatial self-organization), E5 (trait responses)"
     },
@@ -4584,8 +4584,8 @@
         "doc": ""
       },
       "ncd_canonical": 0.9057,
-      "pca_x": -1.8069,
-      "pca_y": -0.2681,
+      "pca_x": -1.7598,
+      "pca_y": -0.2582,
       "desc": "Replace `CellAgent` with a simple custom class to avoid Mesa's heavy inheritance.",
       "reason": "complexity trace crashed: ContractError: observe() must return a dict, got NoneType"
     },
@@ -4611,8 +4611,8 @@
         "doc": ""
       },
       "ncd_canonical": 0.8367,
-      "pca_x": -1.8069,
-      "pca_y": -0.2681,
+      "pca_x": -1.7598,
+      "pca_y": -0.2582,
       "desc": "Replace Mesa machinery with a lightweight NumPy-based coordinate system and custom agent management to eliminate library overhead.",
       "reason": "complexity trace crashed: ValueError: a must be a sequence or an integer, not <class 'numpy.ndindex'>"
     },
@@ -4638,8 +4638,8 @@
         "doc": ""
       },
       "ncd_canonical": 0.4499,
-      "pca_x": -1.8069,
-      "pca_y": -0.2681,
+      "pca_x": -1.7598,
+      "pca_y": -0.2582,
       "desc": "Merge sugar and spice resource/metabolism variables into small NumPy arrays to reduce redundant logic.",
       "reason": "not simpler: C 6078 vs parent 6078 (need a drop of >= 8 bytes)"
     },
@@ -4665,8 +4665,8 @@
         "doc": ""
       },
       "ncd_canonical": 0.4782,
-      "pca_x": -1.8069,
-      "pca_y": -0.2681,
+      "pca_x": -1.7598,
+      "pca_y": -0.2582,
       "desc": "Refactor the recursive `trade` method into a `while` loop to reduce call stack overhead and simplify the control flow.",
       "reason": "not simpler: C 6078 vs parent 6078 (need a drop of >= 8 bytes)"
     },
@@ -4692,8 +4692,8 @@
         "doc": "MRS-crossing stop removed from the trade rule"
       },
       "ncd_canonical": 0.48,
-      "pca_x": 1.4799,
-      "pca_y": 0.9867,
+      "pca_x": 1.5291,
+      "pca_y": 0.991,
       "desc": "Remove the distance-based tie-breaking rule in the movement phase, picking randomly among all cells that provide the maximum welfare.",
       "reason": "differs: E2 (carrying capacity), E3 (price discovery)"
     },
@@ -4719,8 +4719,8 @@
         "doc": ""
       },
       "ncd_canonical": 0.9287,
-      "pca_x": -1.8069,
-      "pca_y": -0.2681,
+      "pca_x": -1.7598,
+      "pca_y": -0.2582,
       "desc": "Replace Mesa machinery with a custom NumPy-based implementation to eliminate the heavy overhead of `CellAgent` and `OrthogonalVonNeumannGrid`.",
       "reason": "guard: missing module-level contract function init(); missing module-level contract function step(); missing module-level contract function observe()"
     },
@@ -4746,8 +4746,8 @@
         "doc": "agents never move (no foraging)"
       },
       "ncd_canonical": 0.1781,
-      "pca_x": 10.8399,
-      "pca_y": -3.1767,
+      "pca_x": 10.8816,
+      "pca_y": -3.191,
       "desc": "Remove the explicit welfare check in the trade logic, relying solely on the MRS condition.",
       "reason": "differs: E1 (wealth inequality), E2 (carrying capacity), E3 (price discovery), E4 (spatial self-organization), E5 (trait responses)"
     },
@@ -4773,8 +4773,8 @@
         "doc": ""
       },
       "ncd_canonical": 0.8614,
-      "pca_x": -1.8069,
-      "pca_y": -0.2681,
+      "pca_x": -1.7598,
+      "pca_y": -0.2582,
       "desc": "Replace Mesa machinery with a lightweight custom grid and agent management.",
       "reason": "complexity trace crashed: TypeError: unhashable type: 'numpy.ndarray'"
     },
@@ -4800,8 +4800,8 @@
         "doc": ""
       },
       "ncd_canonical": 0.4357,
-      "pca_x": -1.8069,
-      "pca_y": -0.2681,
+      "pca_x": -1.7598,
+      "pca_y": -0.2582,
       "desc": "Collapse separate sugar and spice variables into NumPy arrays.",
       "reason": "complexity trace crashed: AttributeError: 'Trader' object has no attribute 'sugar'"
     },
@@ -4827,8 +4827,8 @@
         "doc": ""
       },
       "ncd_canonical": 0.4906,
-      "pca_x": -1.8069,
-      "pca_y": -0.2681,
+      "pca_x": -1.7598,
+      "pca_y": -0.2582,
       "desc": "Convert the recursive `trade` method into a `while` loop.",
       "reason": "not simpler: C 6074 vs parent 6078 (need a drop of >= 8 bytes)"
     },
@@ -4854,8 +4854,8 @@
         "doc": ""
       },
       "ncd_canonical": 0.7883,
-      "pca_x": -1.8069,
-      "pca_y": -0.2681,
+      "pca_x": -1.7598,
+      "pca_y": -0.2582,
       "desc": "Collapse resource and metabolism variables into arrays to reduce redundant logic and attribute lookups.",
       "reason": "guard: line 64: getattr() needs a literal attribute name; line 65: setattr() needs a literal attribute name; line 108: setattr() needs a literal attribute name"
     },
@@ -4881,8 +4881,8 @@
         "doc": ""
       },
       "ncd_canonical": 0.4699,
-      "pca_x": -1.8069,
-      "pca_y": -0.2681,
+      "pca_x": -1.7598,
+      "pca_y": -0.2582,
       "desc": "Remove the redundant agent type check in the neighbor trading loop.",
       "reason": "not simpler: C 6074 vs parent 6078 (need a drop of >= 8 bytes)"
     },
@@ -4908,8 +4908,8 @@
         "doc": ""
       },
       "ncd_canonical": 0.4735,
-      "pca_x": -1.8069,
-      "pca_y": -0.2681,
+      "pca_x": -1.7598,
+      "pca_y": -0.2582,
       "desc": "Substitute the geometric mean price discovery rule with an arithmetic mean.",
       "reason": "not simpler: C 6078 vs parent 6078 (need a drop of >= 8 bytes)"
     },
@@ -4935,8 +4935,8 @@
         "doc": ""
       },
       "ncd_canonical": 0.8402,
-      "pca_x": -1.8069,
-      "pca_y": -0.2681,
+      "pca_x": -1.7598,
+      "pca_y": -0.2582,
       "desc": "Collapse resource holdings into a single array.",
       "reason": "guard: line 111: setattr() needs a literal attribute name"
     },
@@ -4962,8 +4962,8 @@
         "doc": ""
       },
       "ncd_canonical": 0.8756,
-      "pca_x": -1.8069,
-      "pca_y": -0.2681,
+      "pca_x": -1.7598,
+      "pca_y": -0.2582,
       "desc": "Full NumPy-based implementation.",
       "reason": "complexity trace crashed: KeyError: 'population'"
     },
@@ -4989,8 +4989,8 @@
         "doc": ""
       },
       "ncd_canonical": 0.0398,
-      "pca_x": -1.8069,
-      "pca_y": -0.2681,
+      "pca_x": -1.7598,
+      "pca_y": -0.2582,
       "desc": "Merge resource endowment and metabolism draws into 2D arrays to reduce redundancy.",
       "reason": "not simpler: C 6174 vs parent 6158 (need a drop of >= 8 bytes)"
     },
@@ -5016,8 +5016,8 @@
         "doc": "MRS-crossing stop removed from the trade rule"
       },
       "ncd_canonical": 0.5436,
-      "pca_x": 0.6776,
-      "pca_y": 0.4207,
+      "pca_x": 0.7261,
+      "pca_y": 0.4274,
       "desc": "Inline helper functions `get_distance` and `calculate_sell_spice_amount` to reduce call overhead and line count.",
       "reason": ""
     },
@@ -5043,8 +5043,8 @@
         "doc": "MRS-crossing stop removed from the trade rule"
       },
       "ncd_canonical": 0.171,
-      "pca_x": 1.7136,
-      "pca_y": 0.9908,
+      "pca_x": 1.7628,
+      "pca_y": 0.9948,
       "desc": "Remove the Euclidean distance tie-breaking rule in movement.",
       "reason": "differs: E2 (carrying capacity), E3 (price discovery)"
     },
@@ -5070,8 +5070,8 @@
         "doc": ""
       },
       "ncd_canonical": 0.0306,
-      "pca_x": -1.8069,
-      "pca_y": -0.2681,
+      "pca_x": -1.7598,
+      "pca_y": -0.2582,
       "desc": "Substitute the geometric mean price discovery rule with an arithmetic mean.",
       "reason": "not simpler: C 6162 vs parent 6158 (need a drop of >= 8 bytes)"
     },
@@ -5097,8 +5097,8 @@
         "doc": ""
       },
       "ncd_canonical": 0.5554,
-      "pca_x": -1.8069,
-      "pca_y": -0.2681,
+      "pca_x": -1.7598,
+      "pca_y": -0.2582,
       "desc": "Remove the random shuffling of agent activation in each step.",
       "reason": "complexity trace crashed: RuntimeError: dictionary changed size during iteration"
     },
@@ -5124,8 +5124,8 @@
         "doc": "MRS-crossing stop removed from the trade rule"
       },
       "ncd_canonical": 0.5442,
-      "pca_x": 0.622,
-      "pca_y": 0.3547,
+      "pca_x": 0.6703,
+      "pca_y": 0.3608,
       "desc": "Substitute Euclidean distance with squared Euclidean distance in the movement tie-breaker.",
       "reason": ""
     },
@@ -5151,8 +5151,8 @@
         "doc": ""
       },
       "ncd_canonical": 0.8096,
-      "pca_x": -1.8069,
-      "pca_y": -0.2681,
+      "pca_x": -1.7598,
+      "pca_y": -0.2582,
       "desc": "Replace Mesa's `OrthogonalVonNeumannGrid` and `PropertyLayer` with raw NumPy arrays and a simple agent list to minimize library overhead.",
       "reason": "guard: line 149: access to '__dict__' is not allowed"
     },
@@ -5178,8 +5178,8 @@
         "doc": ""
       },
       "ncd_canonical": 0.8538,
-      "pca_x": -1.8069,
-      "pca_y": -0.2681,
+      "pca_x": -1.7598,
+      "pca_y": -0.2582,
       "desc": "Replace `OrthogonalVonNeumannGrid` and `PropertyLayer` with a simpler NumPy-based grid while maintaining the `mesa.Model` structure.",
       "reason": "complexity trace crashed: ValueError: Cannot change scenario parameter 'model' during model run."
     },
@@ -5205,8 +5205,8 @@
         "doc": ""
       },
       "ncd_canonical": 0.0627,
-      "pca_x": -1.8069,
-      "pca_y": -0.2681,
+      "pca_x": -1.7598,
+      "pca_y": -0.2582,
       "desc": "Merge the sugar and spice regrowth logic into a single loop over resource indices.",
       "reason": "guard: line 437: setattr() needs a literal attribute name; line 437: getattr() needs a literal attribute name"
     },
@@ -5232,8 +5232,8 @@
         "doc": "MRS-crossing stop removed from the trade rule"
       },
       "ncd_canonical": 0.2164,
-      "pca_x": 0.8341,
-      "pca_y": 0.5089,
+      "pca_x": 0.8825,
+      "pca_y": 0.5145,
       "desc": "Inline the small helper methods `is_starved`, `calculate_MRS`, and `calculate_welfare` to reduce function call overhead.",
       "reason": ""
     },
@@ -5259,8 +5259,8 @@
         "doc": ""
       },
       "ncd_canonical": 0.8414,
-      "pca_x": -1.8069,
-      "pca_y": -0.2681,
+      "pca_x": -1.7598,
+      "pca_y": -0.2582,
       "desc": "Use a lightweight custom agent class with a NumPy array for state instead of the heavy `CellAgent` and `Cell` objects.",
       "reason": "guard: line 170: setattr() needs a literal attribute name"
     },
@@ -5286,8 +5286,8 @@
         "doc": "resources always regrow 1 unit per step whatever regrowth_rate says"
       },
       "ncd_canonical": 0.8603,
-      "pca_x": 7.6782,
-      "pca_y": -1.2349,
+      "pca_x": 7.7237,
+      "pca_y": -1.2413,
       "desc": "Replace Mesa machinery with custom NumPy grid and agent loop",
       "reason": "differs: E1 (wealth inequality), E2 (carrying capacity), E3 (price discovery), E4 (spatial self-organization), E5 (trait responses)"
     },
@@ -5313,8 +5313,8 @@
         "doc": ""
       },
       "ncd_canonical": 0.5413,
-      "pca_x": -1.8069,
-      "pca_y": -0.2681,
+      "pca_x": -1.7598,
+      "pca_y": -0.2582,
       "desc": "Merge sugar and spice regrowth logic into a loop",
       "reason": "guard: line 410: getattr() needs a literal attribute name; line 411: getattr() needs a literal attribute name"
     },
@@ -5340,8 +5340,8 @@
         "doc": "MRS-crossing stop removed from the trade rule"
       },
       "ncd_canonical": 0.5525,
-      "pca_x": 1.6449,
-      "pca_y": 1.1422,
+      "pca_x": 1.6944,
+      "pca_y": 1.1462,
       "desc": "Remove Euclidean distance tie-breaking in movement.",
       "reason": "differs: E2 (carrying capacity), E3 (price discovery)"
     },
@@ -5367,8 +5367,8 @@
         "doc": ""
       },
       "ncd_canonical": 0.5478,
-      "pca_x": -1.8069,
-      "pca_y": -0.2681,
+      "pca_x": -1.7598,
+      "pca_y": -0.2582,
       "desc": "Substitute geometric mean price with arithmetic mean price.",
       "reason": "not simpler: C 6110 vs parent 6106 (need a drop of >= 8 bytes)"
     },
@@ -5394,8 +5394,8 @@
         "doc": ""
       },
       "ncd_canonical": 0.7742,
-      "pca_x": -1.8069,
-      "pca_y": -0.2681,
+      "pca_x": -1.7598,
+      "pca_y": -0.2582,
       "desc": "Use NumPy arrays for agent holdings and metabolism.",
       "reason": "complexity trace crashed: AttributeError: 'Scenario' object has no attribute 'rng'"
     },
@@ -5421,8 +5421,8 @@
         "doc": "MRS-crossing stop removed from the trade rule"
       },
       "ncd_canonical": 0.852,
-      "pca_x": 0.8202,
-      "pca_y": 0.5392,
+      "pca_x": 0.8688,
+      "pca_y": 0.5451,
       "desc": "Replace Mesa framework with custom NumPy grid and agent loop.",
       "reason": ""
     },
@@ -5448,8 +5448,8 @@
         "doc": ""
       },
       "ncd_canonical": 0.5478,
-      "pca_x": -1.8069,
-      "pca_y": -0.2681,
+      "pca_x": -1.7598,
+      "pca_y": -0.2582,
       "desc": "Merge mirrored landscapes into a single distribution array.",
       "reason": "not simpler: C 6106 vs parent 6106 (need a drop of >= 8 bytes)"
     },
@@ -5475,8 +5475,8 @@
         "doc": ""
       },
       "ncd_canonical": 0.7807,
-      "pca_x": -1.8069,
-      "pca_y": -0.2681,
+      "pca_x": -1.7598,
+      "pca_y": -0.2582,
       "desc": "Remove the `Scenario` dataclass and the Mesa Compatibility Bridge.",
       "reason": "complexity trace crashed: TypeError: HasPropertyLayers.add_property_layer() takes 2 positional arguments but 3 were given"
     },
@@ -5502,8 +5502,8 @@
         "doc": "MRS-crossing stop removed from the trade rule"
       },
       "ncd_canonical": 0.5495,
-      "pca_x": 0.8007,
-      "pca_y": 0.5227,
+      "pca_x": 0.8492,
+      "pca_y": 0.5282,
       "desc": "Remove the MRS crossing check in trade negotiations.",
       "reason": "equivalence not demonstrated: E3 (price discovery)"
     },
@@ -5529,8 +5529,8 @@
         "doc": ""
       },
       "ncd_canonical": 0.5383,
-      "pca_x": -1.8069,
-      "pca_y": -0.2681,
+      "pca_x": -1.7598,
+      "pca_y": -0.2582,
       "desc": "Substitute Euclidean distance squared with Manhattan distance for movement tie-breaking.",
       "reason": "not simpler: C 6110 vs parent 6106 (need a drop of >= 8 bytes)"
     },
@@ -5556,8 +5556,8 @@
         "doc": ""
       },
       "ncd_canonical": 0.8544,
-      "pca_x": -1.8069,
-      "pca_y": -0.2681,
+      "pca_x": -1.7598,
+      "pca_y": -0.2582,
       "desc": "Use separate NumPy arrays for agent properties.",
       "reason": "not simpler: C 1193 vs parent 1197 (need a drop of >= 8 bytes)"
     },
@@ -5583,8 +5583,8 @@
         "doc": ""
       },
       "ncd_canonical": 0.8532,
-      "pca_x": -1.8069,
-      "pca_y": -0.2681,
+      "pca_x": -1.7598,
+      "pca_y": -0.2582,
       "desc": "Replace `math.isclose` with absolute difference checks.",
       "reason": "not simpler: C 1199 vs parent 1197 (need a drop of >= 8 bytes)"
     },
@@ -5610,8 +5610,8 @@
         "doc": ""
       },
       "ncd_canonical": 0.7117,
-      "pca_x": -1.8069,
-      "pca_y": -0.2681,
+      "pca_x": -1.7598,
+      "pca_y": -0.2582,
       "desc": "Remove redundant Mesa compatibility bridge and Scenario dataclass.",
       "reason": "complexity trace crashed: TypeError: HasPropertyLayers.add_property_layer() takes 2 positional arguments but 3 were given"
     },
@@ -5637,8 +5637,8 @@
         "doc": "agents never move (no foraging)"
       },
       "ncd_canonical": 0.5572,
-      "pca_x": 10.0713,
-      "pca_y": -2.6132,
+      "pca_x": 10.1139,
+      "pca_y": -2.6262,
       "desc": "Remove the explicit welfare check in trade negotiations.",
       "reason": "differs: E1 (wealth inequality), E2 (carrying capacity), E3 (price discovery), E4 (spatial self-organization), E5 (trait responses)"
     },
@@ -5664,8 +5664,8 @@
         "doc": ""
       },
       "ncd_canonical": 0.5454,
-      "pca_x": -1.8069,
-      "pca_y": -0.2681,
+      "pca_x": -1.7598,
+      "pca_y": -0.2582,
       "desc": "Substitute `math.isclose` with a simple absolute difference check.",
       "reason": "not simpler: C 6118 vs parent 6106 (need a drop of >= 8 bytes)"
     },
@@ -5691,8 +5691,8 @@
         "doc": "MRS-crossing stop removed from the trade rule"
       },
       "ncd_canonical": 0.8579,
-      "pca_x": -0.7308,
-      "pca_y": 0.4674,
+      "pca_x": -0.6823,
+      "pca_y": 0.4761,
       "desc": "Replace the entire Mesa-based agent/grid system with a NumPy-based state.",
       "reason": "run failed at s202240-0065|trade (seed 7694028823157916129): TimeoutError: run exceeded 300s at step 24"
     },
@@ -5718,8 +5718,8 @@
         "doc": "MRS-crossing stop removed from the trade rule"
       },
       "ncd_canonical": 0.8561,
-      "pca_x": -0.5741,
-      "pca_y": 0.7343,
+      "pca_x": -0.5253,
+      "pca_y": 0.7425,
       "desc": "Remove the Euclidean distance tie-break for movement.",
       "reason": "run failed at s202240-0369|trade (seed 3796895484922778570): TimeoutError: run exceeded 300s at step 190"
     },
@@ -5745,8 +5745,8 @@
         "doc": ""
       },
       "ncd_canonical": 0.852,
-      "pca_x": -1.8069,
-      "pca_y": -0.2681,
+      "pca_x": -1.7598,
+      "pca_y": -0.2582,
       "desc": "Refactor the `observe` function to reduce redundancy.",
       "reason": "not simpler: C 1201 vs parent 1197 (need a drop of >= 8 bytes)"
     },
@@ -5772,8 +5772,8 @@
         "doc": ""
       },
       "ncd_canonical": 0.8532,
-      "pca_x": -1.8069,
-      "pca_y": -0.2681,
+      "pca_x": -1.7598,
+      "pca_y": -0.2582,
       "desc": "Change the occupancy grid from a 2D array to a 1D array.",
       "reason": "not simpler: C 1203 vs parent 1197 (need a drop of >= 8 bytes)"
     },
@@ -5799,8 +5799,8 @@
         "doc": ""
       },
       "ncd_canonical": 0.8532,
-      "pca_x": -1.8069,
-      "pca_y": -0.2681,
+      "pca_x": -1.7598,
+      "pca_y": -0.2582,
       "desc": "Replace Mesa machinery with a lightweight custom state and agent implementation to reduce overhead.",
       "reason": "complexity trace crashed: ValueError: a must be a sequence or an integer, not <class 'numpy.ndindex'>"
     },
@@ -5826,8 +5826,8 @@
         "doc": ""
       },
       "ncd_canonical": 0.0561,
-      "pca_x": -1.8069,
-      "pca_y": -0.2681,
+      "pca_x": -1.7598,
+      "pca_y": -0.2582,
       "desc": "Collapse the sugar and spice regrowth update into a single loop.",
       "reason": "guard: line 436: getattr() needs a literal attribute name; line 436: getattr() needs a literal attribute name"
     },
@@ -5853,8 +5853,8 @@
         "doc": ""
       },
       "ncd_canonical": 0.059,
-      "pca_x": -1.8069,
-      "pca_y": -0.2681,
+      "pca_x": -1.7598,
+      "pca_y": -0.2582,
       "desc": "Remove the `math.isclose` MRS pre-check in the trade function.",
       "reason": "not simpler: C 6154 vs parent 6158 (need a drop of >= 8 bytes)"
     },
@@ -5880,8 +5880,8 @@
         "doc": "MRS-crossing stop removed from the trade rule"
       },
       "ncd_canonical": 0.3308,
-      "pca_x": 0.7781,
-      "pca_y": 0.5858,
+      "pca_x": 0.8268,
+      "pca_y": 0.5919,
       "desc": "Merge trade helper functions to reduce method overhead.",
       "reason": ""
     },
@@ -5907,8 +5907,8 @@
         "doc": "resources always regrow 1 unit per step whatever regrowth_rate says"
       },
       "ncd_canonical": 0.171,
-      "pca_x": 5.9133,
-      "pca_y": -0.0801,
+      "pca_x": 5.9605,
+      "pca_y": -0.0837,
       "desc": "Simplify movement tie-breaking.",
       "reason": "differs: E1 (wealth inequality), E2 (carrying capacity), E3 (price discovery), E4 (spatial self-organization), E5 (trait responses)"
     },
@@ -5934,8 +5934,8 @@
         "doc": "MRS-crossing stop removed from the trade rule"
       },
       "ncd_canonical": 0.8555,
-      "pca_x": 1.9649,
-      "pca_y": 0.8438,
+      "pca_x": 2.014,
+      "pca_y": 0.8476,
       "desc": "Replace Mesa framework with NumPy representation.",
       "reason": "equivalence not demonstrated: E2 (carrying capacity), E3 (price discovery), E5 (trait responses)"
     },
@@ -5961,8 +5961,8 @@
         "doc": "MRS-crossing stop removed from the trade rule"
       },
       "ncd_canonical": 0.2983,
-      "pca_x": 0.53,
-      "pca_y": 0.4411,
+      "pca_x": 0.5785,
+      "pca_y": 0.4477,
       "desc": "Inline trade helper methods to reduce function call overhead and redundancy.",
       "reason": ""
     },
@@ -5988,8 +5988,8 @@
         "doc": ""
       },
       "ncd_canonical": 0.1993,
-      "pca_x": -1.8069,
-      "pca_y": -0.2681,
+      "pca_x": -1.7598,
+      "pca_y": -0.2582,
       "desc": "Remove the `Scenario` class representation and pass parameters as a dictionary.",
       "reason": "non-deterministic: the same seed produced different trajectories"
     },
@@ -6015,8 +6015,8 @@
         "doc": ""
       },
       "ncd_canonical": 0.352,
-      "pca_x": -1.8069,
-      "pca_y": -0.2681,
+      "pca_x": -1.7598,
+      "pca_y": -0.2582,
       "desc": "Combine sugar and spice into resource and metabolism arrays for agents.",
       "reason": "complexity trace crashed: AttributeError: 'Trader' object has no attribute 'sugar'"
     },
@@ -6042,8 +6042,8 @@
         "doc": ""
       },
       "ncd_canonical": 0.3709,
-      "pca_x": -1.8069,
-      "pca_y": -0.2681,
+      "pca_x": -1.7598,
+      "pca_y": -0.2582,
       "desc": "Replace the `Scenario` class with a dictionary and pass the `rng` directly to the model.",
       "reason": "complexity trace crashed: AttributeError: 'dict' object has no attribute 'model'"
     },
@@ -6069,8 +6069,8 @@
         "doc": ""
       },
       "ncd_canonical": 0.3131,
-      "pca_x": -1.8069,
-      "pca_y": -0.2681,
+      "pca_x": -1.7598,
+      "pca_y": -0.2582,
       "desc": "Replace Mesa's `shuffle_do` with a manual shuffle and loop.",
       "reason": "complexity trace crashed: AttributeError: 'NoneType' object has no attribute 'get_neighborhood'"
     },
@@ -6096,8 +6096,8 @@
         "doc": ""
       },
       "ncd_canonical": 0.7364,
-      "pca_x": -1.8069,
-      "pca_y": -0.2681,
+      "pca_x": -1.7598,
+      "pca_y": -0.2582,
       "desc": "Collapse sugar and spice into resource and metabolism arrays.",
       "reason": "complexity trace crashed: TypeError: HasPropertyLayers.add_property_layer() takes 2 positional arguments but 3 were given"
     },
@@ -6123,8 +6123,8 @@
         "doc": ""
       },
       "ncd_canonical": 0.8679,
-      "pca_x": -1.8069,
-      "pca_y": -0.2681,
+      "pca_x": -1.7598,
+      "pca_y": -0.2582,
       "desc": "Replace Mesa Grid and Agent machinery with a lean custom implementation.",
       "reason": "complexity trace crashed: TypeError: unhashable type: 'numpy.ndarray'"
     },
@@ -6150,8 +6150,8 @@
         "doc": ""
       },
       "ncd_canonical": 0.3779,
-      "pca_x": -1.8069,
-      "pca_y": -0.2681,
+      "pca_x": -1.7598,
+      "pca_y": -0.2582,
       "desc": "Collapse sugar and spice into indexed arrays for holdings and metabolism.",
       "reason": "complexity trace crashed: AttributeError: 'Trader' object has no attribute 'sugar'"
     },
@@ -6177,8 +6177,8 @@
         "doc": ""
       },
       "ncd_canonical": 0.7046,
-      "pca_x": -1.8069,
-      "pca_y": -0.2681,
+      "pca_x": -1.7598,
+      "pca_y": -0.2582,
       "desc": "Remove the `Scenario` class and the Mesa Compatibility Bridge.",
       "reason": "complexity trace crashed: TypeError: HasPropertyLayers.add_property_layer() takes 2 positional arguments but 3 were given"
     },
@@ -6204,8 +6204,8 @@
         "doc": "MRS-crossing stop removed from the trade rule"
       },
       "ncd_canonical": 0.3526,
-      "pca_x": 1.6197,
-      "pca_y": 1.1345,
+      "pca_x": 1.6691,
+      "pca_y": 1.1386,
       "desc": "Remove the Euclidean distance tie-break in movement.",
       "reason": "differs: E2 (carrying capacity), E3 (price discovery)"
     },
@@ -6231,8 +6231,8 @@
         "doc": ""
       },
       "ncd_canonical": 0.7294,
-      "pca_x": -1.8069,
-      "pca_y": -0.2681,
+      "pca_x": -1.7598,
+      "pca_y": -0.2582,
       "desc": "Replace the `Scenario` class and `Mesa Compatibility Bridge` with a simple dictionary to reduce object overhead.",
       "reason": "complexity trace crashed: AttributeError: 'dict' object has no attribute 'model'"
     },
@@ -6258,8 +6258,8 @@
         "doc": ""
       },
       "ncd_canonical": 0.3078,
-      "pca_x": -1.8069,
-      "pca_y": -0.2681,
+      "pca_x": -1.7598,
+      "pca_y": -0.2582,
       "desc": "Remove the agent shuffling during the `trade_with_neighbors` phase.",
       "reason": "not simpler: C 6118 vs parent 6114 (need a drop of >= 8 bytes)"
     },
@@ -6285,8 +6285,8 @@
         "doc": ""
       },
       "ncd_canonical": 0.605,
-      "pca_x": -1.8069,
-      "pca_y": -0.2681,
+      "pca_x": -1.7598,
+      "pca_y": -0.2582,
       "desc": "Merge parallel sugar and spice attributes into indexed arrays for holdings and metabolism.",
       "reason": "guard: missing module-level contract function init(); missing module-level contract function step(); missing module-level contract function observe()"
     },
@@ -6312,8 +6312,8 @@
         "doc": ""
       },
       "ncd_canonical": 0.6051,
-      "pca_x": -1.8069,
-      "pca_y": -0.2681,
+      "pca_x": -1.7598,
+      "pca_y": -0.2582,
       "desc": "Merge parallel sugar and spice attributes into indexed arrays for holdings and metabolism.",
       "reason": "complexity trace crashed: AttributeError: 'SugarScapeScenario' object has no attribute 'rng'"
     },
@@ -6339,8 +6339,8 @@
         "doc": "MRS-crossing stop removed from the trade rule"
       },
       "ncd_canonical": 0.2866,
-      "pca_x": 0.7682,
-      "pca_y": 0.5702,
+      "pca_x": 0.8168,
+      "pca_y": 0.576,
       "desc": "Remove the unused `get_trader` method and inline the `is_starved` check.",
       "reason": ""
     },
@@ -6366,8 +6366,8 @@
         "doc": ""
       },
       "ncd_canonical": 0.566,
-      "pca_x": -1.8069,
-      "pca_y": -0.2681,
+      "pca_x": -1.7598,
+      "pca_y": -0.2582,
       "desc": "Remove the `Scenario` class and pass the `env` dictionary directly to the model.",
       "reason": "complexity trace crashed: AttributeError: 'dict' object has no attribute 'rng'"
     },
@@ -6393,8 +6393,8 @@
         "doc": ""
       },
       "ncd_canonical": 0.8567,
-      "pca_x": -1.8069,
-      "pca_y": -0.2681,
+      "pca_x": -1.7598,
+      "pca_y": -0.2582,
       "desc": "Replace Mesa framework with a minimal NumPy-based engine.",
       "reason": "complexity trace crashed: KeyError: (np.int64(12), np.int64(8))"
     },
@@ -6420,8 +6420,8 @@
         "doc": "endowments always drawn from Mesa's default 25-50 whatever the endowment inputs say"
       },
       "ncd_canonical": 0.171,
-      "pca_x": 3.2137,
-      "pca_y": 0.7852,
+      "pca_x": 3.2627,
+      "pca_y": 0.7867,
       "desc": "Remove the distance-based tie-breaking rule in `move()`.",
       "reason": "differs: E1 (wealth inequality), E2 (carrying capacity), E3 (price discovery), E4 (spatial self-organization), E5 (trait responses)"
     },
@@ -6447,8 +6447,8 @@
         "doc": ""
       },
       "ncd_canonical": 0.5023,
-      "pca_x": -1.8069,
-      "pca_y": -0.2681,
+      "pca_x": -1.7598,
+      "pca_y": -0.2582,
       "desc": "Remove Mesa Model/Agent inheritance and replace `shuffle_do` with manual shuffling.",
       "reason": "complexity trace crashed: AttributeError: 'OrthogonalVonNeumannGrid' object has no property layer called 'place_agent'"
     },
@@ -6474,8 +6474,8 @@
         "doc": ""
       },
       "ncd_canonical": 0.3097,
-      "pca_x": -1.8069,
-      "pca_y": -0.2681,
+      "pca_x": -1.7598,
+      "pca_y": -0.2582,
       "desc": "Merge sugar and spice attributes into indexed arrays.",
       "reason": "complexity trace crashed: AttributeError: 'Trader' object has no attribute 'sugar'"
     },
@@ -6501,8 +6501,8 @@
         "doc": "MRS-crossing stop removed from the trade rule"
       },
       "ncd_canonical": 0.2164,
-      "pca_x": 0.8704,
-      "pca_y": 0.4603,
+      "pca_x": 0.9189,
+      "pca_y": 0.4661,
       "desc": "Inline `get_distance` and `is_starved`.",
       "reason": "equivalence not demonstrated: E3 (price discovery)"
     },
@@ -6528,8 +6528,8 @@
         "doc": "MRS-crossing stop removed from the trade rule"
       },
       "ncd_canonical": 0.1733,
-      "pca_x": 0.6359,
-      "pca_y": 0.3632,
+      "pca_x": 0.6843,
+      "pca_y": 0.3698,
       "desc": "Remove the `mrs_not_crossing` check in `maybe_sell_spice`.",
       "reason": ""
     },
@@ -6555,8 +6555,8 @@
         "doc": ""
       },
       "ncd_canonical": 0.5601,
-      "pca_x": -1.8069,
-      "pca_y": -0.2681,
+      "pca_x": -1.7598,
+      "pca_y": -0.2582,
       "desc": "Inline utility methods in `Trader` to reduce function call overhead and code verbosity.",
       "reason": "complexity trace crashed: AttributeError: 'Trader' object has no attribute 'calculate_welfare'"
     },
@@ -6582,8 +6582,8 @@
         "doc": ""
       },
       "ncd_canonical": 0.1904,
-      "pca_x": -1.8069,
-      "pca_y": -0.2681,
+      "pca_x": -1.7598,
+      "pca_y": -0.2582,
       "desc": "Remove the random tie-break for equidistant best-welfare cells.",
       "reason": "not simpler: C 6142 vs parent 6142 (need a drop of >= 8 bytes)"
     },
@@ -6609,8 +6609,8 @@
         "doc": ""
       },
       "ncd_canonical": 0.2424,
-      "pca_x": -1.8069,
-      "pca_y": -0.2681,
+      "pca_x": -1.7598,
+      "pca_y": -0.2582,
       "desc": "Substitute Euclidean distance with Manhattan distance in movement tie-breaking.",
       "reason": "not simpler: C 6214 vs parent 6142 (need a drop of >= 8 bytes)"
     },
@@ -6636,8 +6636,8 @@
         "doc": ""
       },
       "ncd_canonical": 0.2706,
-      "pca_x": -1.8069,
-      "pca_y": -0.2681,
+      "pca_x": -1.7598,
+      "pca_y": -0.2582,
       "desc": "Remove the `Scenario` class to flatten the parameter structure.",
       "reason": "complexity trace crashed: AttributeError: 'Scenario' object has no attribute 'regrowth_rate'"
     },
@@ -6663,8 +6663,8 @@
         "doc": ""
       },
       "ncd_canonical": 0.6409,
-      "pca_x": -1.8069,
-      "pca_y": -0.2681,
+      "pca_x": -1.7598,
+      "pca_y": -0.2582,
       "desc": "Replace Mesa Scenario class with a simple dictionary",
       "reason": "complexity trace crashed: AttributeError: 'dict' object has no attribute 'model'"
     },
@@ -6690,8 +6690,8 @@
         "doc": "random price unrelated to MRS, but trades still need both parties better off (zero-intelligence traders with a budget constraint, Gode & Sunder 1993)"
       },
       "ncd_canonical": 0.8255,
-      "pca_x": 1.0414,
-      "pca_y": 2.3926,
+      "pca_x": 1.0929,
+      "pca_y": 2.396,
       "desc": "Replace object-oriented agents and Mesa grid with a NumPy-based array representation.",
       "reason": "presence: E3 price dispersion does not decrease over time"
     },
@@ -6717,8 +6717,8 @@
         "doc": ""
       },
       "ncd_canonical": 0.8526,
-      "pca_x": -1.8069,
-      "pca_y": -0.2681,
+      "pca_x": -1.7598,
+      "pca_y": -0.2582,
       "desc": "Replace Mesa framework with a minimal custom agent-based engine.",
       "reason": "complexity trace crashed: ValueError: a must be a sequence or an integer, not <class 'numpy.ndindex'>"
     },
@@ -6744,8 +6744,8 @@
         "doc": "MRS-crossing stop removed from the trade rule"
       },
       "ncd_canonical": 0.237,
-      "pca_x": 0.821,
-      "pca_y": 0.5212,
+      "pca_x": 0.8696,
+      "pca_y": 0.5272,
       "desc": "Inline simple helper methods in `Trader`.",
       "reason": "equivalence not demonstrated: E3 (price discovery)"
     },
@@ -6771,8 +6771,8 @@
         "doc": "MRS-crossing stop removed from the trade rule"
       },
       "ncd_canonical": 0.2146,
-      "pca_x": 1.6919,
-      "pca_y": 1.0076,
+      "pca_x": 1.7411,
+      "pca_y": 1.0118,
       "desc": "Remove the random tie-break for equidistant best-welfare cells.",
       "reason": "differs: E2 (carrying capacity), E3 (price discovery)"
     },
@@ -6798,8 +6798,8 @@
         "doc": ""
       },
       "ncd_canonical": 0.8667,
-      "pca_x": -1.8069,
-      "pca_y": -0.2681,
+      "pca_x": -1.7598,
+      "pca_y": -0.2582,
       "desc": "Replace Mesa framework with a minimal custom engine to reduce executed library code.",
       "reason": "complexity trace crashed: TypeError: unhashable type: 'numpy.ndarray'"
     },
@@ -6825,8 +6825,8 @@
         "doc": ""
       },
       "ncd_canonical": 0.26,
-      "pca_x": -1.8069,
-      "pca_y": -0.2681,
+      "pca_x": -1.7598,
+      "pca_y": -0.2582,
       "desc": "Merge sugar and spice holdings and metabolism into arrays to collapse parallel logic.",
       "reason": "complexity trace crashed: AttributeError: 'Trader' object has no attribute 'sugar'"
     },
@@ -6852,8 +6852,8 @@
         "doc": ""
       },
       "ncd_canonical": 0.2305,
-      "pca_x": -1.8069,
-      "pca_y": -0.2681,
+      "pca_x": -1.7598,
+      "pca_y": -0.2582,
       "desc": "Inline small helper methods in `Trader` to reduce function call overhead and code length.",
       "reason": "complexity trace crashed: AttributeError: 'Trader' object has no attribute 'is_starved'"
     },
@@ -6879,8 +6879,8 @@
         "doc": ""
       },
       "ncd_canonical": 0.1822,
-      "pca_x": -1.8069,
-      "pca_y": -0.2681,
+      "pca_x": -1.7598,
+      "pca_y": -0.2582,
       "desc": "Remove the MRS equality check in the trade loop.",
       "reason": "not simpler: C 6138 vs parent 6142 (need a drop of >= 8 bytes)"
     },
@@ -6906,8 +6906,8 @@
         "doc": "MRS-crossing stop removed from the trade rule"
       },
       "ncd_canonical": 0.2146,
-      "pca_x": 0.7321,
-      "pca_y": 0.377,
+      "pca_x": 0.7805,
+      "pca_y": 0.383,
       "desc": "Remove `PropertyLayer` and store resources in simple NumPy arrays on the model.",
       "reason": "equivalence not demonstrated: E3 (price discovery)"
     },
@@ -6933,8 +6933,8 @@
         "doc": ""
       },
       "ncd_canonical": 0.783,
-      "pca_x": -1.8069,
-      "pca_y": -0.2681,
+      "pca_x": -1.7598,
+      "pca_y": -0.2582,
       "desc": "Merge sugar and spice attributes into vectors (`res` and `met`).",
       "reason": "guard: line 114: setattr() needs a literal attribute name"
     },
@@ -6960,8 +6960,8 @@
         "doc": ""
       },
       "ncd_canonical": 0.2162,
-      "pca_x": -1.8069,
-      "pca_y": -0.2681,
+      "pca_x": -1.7598,
+      "pca_y": -0.2582,
       "desc": "Simplify movement tie-breaking logic",
       "reason": "not simpler: C 6202 vs parent 6158 (need a drop of >= 8 bytes)"
     },
@@ -6987,8 +6987,8 @@
         "doc": ""
       },
       "ncd_canonical": 0.0489,
-      "pca_x": -1.8069,
-      "pca_y": -0.2681,
+      "pca_x": -1.7598,
+      "pca_y": -0.2582,
       "desc": "Replace PropertyLayer with NumPy arrays",
       "reason": "complexity trace crashed: AttributeError: 'GridCell' object has no attribute 'sugar'"
     },
@@ -7014,8 +7014,8 @@
         "doc": "MRS-crossing stop removed from the trade rule"
       },
       "ncd_canonical": 0.0777,
-      "pca_x": 0.8251,
-      "pca_y": 0.5151,
+      "pca_x": 0.8737,
+      "pca_y": 0.5213,
       "desc": "Replace Trader.create_agents with a manual loop",
       "reason": ""
     },
@@ -7041,8 +7041,8 @@
         "doc": ""
       },
       "ncd_canonical": 0.7677,
-      "pca_x": -1.8069,
-      "pca_y": -0.2681,
+      "pca_x": -1.7598,
+      "pca_y": -0.2582,
       "desc": "Merge sugar and spice into resource arrays",
       "reason": "guard: line 136: access to '__dict__' is not allowed"
     },
@@ -7068,8 +7068,8 @@
         "doc": "MRS-crossing stop removed from the trade rule"
       },
       "ncd_canonical": 0.3314,
-      "pca_x": 0.7975,
-      "pca_y": 0.6897,
+      "pca_x": 0.8462,
+      "pca_y": 0.6953,
       "desc": "Simplify movement tie-breaking by using Manhattan distance instead of Euclidean distance.",
       "reason": ""
     },
@@ -7095,8 +7095,8 @@
         "doc": ""
       },
       "ncd_canonical": 0.9092,
-      "pca_x": -1.8069,
-      "pca_y": -0.2681,
+      "pca_x": -1.7598,
+      "pca_y": -0.2582,
       "desc": "Full rewrite to remove the Mesa framework in favor of NumPy and simple Python objects to reduce executed library code.",
       "reason": "guard: missing module-level contract function observe()"
     },
@@ -7122,8 +7122,8 @@
         "doc": ""
       },
       "ncd_canonical": 0.1657,
-      "pca_x": -1.8069,
-      "pca_y": -0.2681,
+      "pca_x": -1.7598,
+      "pca_y": -0.2582,
       "desc": "Replace the `Scenario` class with a simple dictionary to reduce Mesa overhead.",
       "reason": "complexity trace crashed: NameError: name 'SugarScapeScenario' is not defined"
     },
@@ -7149,8 +7149,8 @@
         "doc": ""
       },
       "ncd_canonical": 0.2759,
-      "pca_x": -1.8069,
-      "pca_y": -0.2681,
+      "pca_x": -1.7598,
+      "pca_y": -0.2582,
       "desc": "Merge sugar and spice attributes into arrays to collapse parallel logic.",
       "reason": "complexity trace crashed: AttributeError: 'Trader' object has no attribute 'sugar'"
     },
@@ -7176,8 +7176,8 @@
         "doc": "MRS-crossing stop removed from the trade rule"
       },
       "ncd_canonical": 0.8538,
-      "pca_x": 0.8319,
-      "pca_y": 0.4237,
+      "pca_x": 0.8803,
+      "pca_y": 0.4298,
       "desc": "Full NumPy rewrite to remove Mesa framework overhead and optimize representation.",
       "reason": ""
     },
@@ -7203,8 +7203,8 @@
         "doc": ""
       },
       "ncd_canonical": 0.3709,
-      "pca_x": -1.8069,
-      "pca_y": -0.2681,
+      "pca_x": -1.7598,
+      "pca_y": -0.2582,
       "desc": "Collapse parallel sugar/spice attributes into resource and metabolism vectors.",
       "reason": "complexity trace crashed: TypeError: Trader.calculate_welfare() takes 2 positional arguments but 3 were given"
     },
@@ -7230,8 +7230,8 @@
         "doc": ""
       },
       "ncd_canonical": 0.3467,
-      "pca_x": -1.8069,
-      "pca_y": -0.2681,
+      "pca_x": -1.7598,
+      "pca_y": -0.2582,
       "desc": "Inline small helper methods into the main logic loops.",
       "reason": "complexity trace crashed: AttributeError: 'Trader' object has no attribute 'is_starved'"
     },
@@ -7257,8 +7257,8 @@
         "doc": "MRS-crossing stop removed from the trade rule"
       },
       "ncd_canonical": 0.8538,
-      "pca_x": 0.7208,
-      "pca_y": 0.3971,
+      "pca_x": 0.7692,
+      "pca_y": 0.4033,
       "desc": "Simplify movement tie-breaking by integrating distance check into the main search loop.",
       "reason": ""
     },
@@ -7284,8 +7284,8 @@
         "doc": "MRS-crossing stop removed from the trade rule"
       },
       "ncd_canonical": 0.8679,
-      "pca_x": 0.5345,
-      "pca_y": 0.3747,
+      "pca_x": 0.5827,
+      "pca_y": 0.3809,
       "desc": "Use NumPy arrays for agent traits instead of a list of dictionaries.",
       "reason": ""
     },
@@ -7311,8 +7311,8 @@
         "doc": "MRS-crossing stop removed from the trade rule"
       },
       "ncd_canonical": 0.855,
-      "pca_x": 0.9378,
-      "pca_y": 0.5729,
+      "pca_x": 0.9865,
+      "pca_y": 0.579,
       "desc": "Replace manual shuffle with `rng.permutation`.",
       "reason": ""
     },
@@ -7338,8 +7338,8 @@
         "doc": "MRS-crossing stop removed from the trade rule"
       },
       "ncd_canonical": 0.8738,
-      "pca_x": 2.2211,
-      "pca_y": 0.2314,
+      "pca_x": 2.2692,
+      "pca_y": 0.235,
       "desc": "Collapse parallel sugar and spice resources into a single 3D array.",
       "reason": "run failed at s202240-0369|trade (seed 7387201613846841136): TimeoutError: run exceeded 300s at step 155"
     },
@@ -7365,8 +7365,8 @@
         "doc": ""
       },
       "ncd_canonical": 0.0501,
-      "pca_x": -1.8069,
-      "pca_y": -0.2681,
+      "pca_x": -1.7598,
+      "pca_y": -0.2582,
       "desc": "Remove agent shuffling to reduce random number generation and loop overhead.",
       "reason": "complexity trace crashed: RuntimeError: dictionary changed size during iteration"
     },
@@ -7392,8 +7392,8 @@
         "doc": ""
       },
       "ncd_canonical": 0.0306,
-      "pca_x": -1.8069,
-      "pca_y": -0.2681,
+      "pca_x": -1.7598,
+      "pca_y": -0.2582,
       "desc": "Substitute the geometric mean price with the arithmetic mean.",
       "reason": "not simpler: C 6162 vs parent 6158 (need a drop of >= 8 bytes)"
     },
@@ -7419,8 +7419,8 @@
         "doc": ""
       },
       "ncd_canonical": 0.26,
-      "pca_x": -1.8069,
-      "pca_y": -0.2681,
+      "pca_x": -1.7598,
+      "pca_y": -0.2582,
       "desc": "Store resource holdings and metabolism as small NumPy arrays within the agent.",
       "reason": "complexity trace crashed: AttributeError: 'Trader' object has no attribute 'sugar'"
     },
@@ -7446,8 +7446,8 @@
         "doc": "trade rule T removed (agents never exchange)"
       },
       "ncd_canonical": 0.8691,
-      "pca_x": 1.7051,
-      "pca_y": 3.3499,
+      "pca_x": 1.7583,
+      "pca_y": 3.3527,
       "desc": "Complete removal of Mesa framework in favor of a pure NumPy implementation.",
       "reason": "presence: E3 no exchanges take place"
     },
@@ -7473,8 +7473,8 @@
         "doc": "MRS-crossing stop removed from the trade rule"
       },
       "ncd_canonical": 0.2677,
-      "pca_x": 1.1995,
-      "pca_y": 0.8197,
+      "pca_x": 1.2486,
+      "pca_y": 0.8252,
       "desc": "Remove the unused `get_trader` method.",
       "reason": "equivalence not demonstrated: E3 (price discovery)"
     },
@@ -7500,8 +7500,8 @@
         "doc": "MRS-crossing stop removed from the trade rule"
       },
       "ncd_canonical": 0.3862,
-      "pca_x": 0.3814,
-      "pca_y": 0.4095,
+      "pca_x": 0.4297,
+      "pca_y": 0.4161,
       "desc": "Substitute the manual Euclidean distance calculation with `math.dist`.",
       "reason": ""
     },
@@ -7527,8 +7527,8 @@
         "doc": "vision always drawn from Mesa's default 1-5 whatever the vision inputs say"
       },
       "ncd_canonical": 0.8679,
-      "pca_x": 10.5353,
-      "pca_y": -2.5883,
+      "pca_x": 10.5779,
+      "pca_y": -2.6025,
       "desc": "Remove redundant welfare checks in trade",
       "reason": "differs: E1 (wealth inequality), E2 (carrying capacity), E3 (price discovery), E4 (spatial self-organization), E5 (trait responses)"
     },
@@ -7554,8 +7554,8 @@
         "doc": "agents never move (no foraging)"
       },
       "ncd_canonical": 0.8732,
-      "pca_x": 10.788,
-      "pca_y": -2.5327,
+      "pca_x": 10.831,
+      "pca_y": -2.5458,
       "desc": "Pre-calculate relative metabolism exponents",
       "reason": "differs: E1 (wealth inequality), E2 (carrying capacity), E3 (price discovery), E4 (spatial self-organization), E5 (trait responses)"
     },
@@ -7581,8 +7581,8 @@
         "doc": ""
       },
       "ncd_canonical": 0.8638,
-      "pca_x": -1.8069,
-      "pca_y": -0.2681,
+      "pca_x": -1.7598,
+      "pca_y": -0.2582,
       "desc": "Replace `rng.choice` with `rng.integers`",
       "reason": "not simpler: C 1205 vs parent 1194 (need a drop of >= 8 bytes)"
     },
@@ -7608,8 +7608,8 @@
         "doc": "MRS-crossing stop removed from the trade rule"
       },
       "ncd_canonical": 0.865,
-      "pca_x": 2.862,
-      "pca_y": 0.8992,
+      "pca_x": 2.9111,
+      "pca_y": 0.9014,
       "desc": "Remove distance tie-break",
       "reason": "run failed at s202240-0369|trade (seed 6281148714056868255): TimeoutError: run exceeded 300s at step 133"
     },
@@ -7635,8 +7635,8 @@
         "doc": "resources always regrow 1 unit per step whatever regrowth_rate says"
       },
       "ncd_canonical": 0.8709,
-      "pca_x": 4.7004,
-      "pca_y": -0.1515,
+      "pca_x": 4.7478,
+      "pca_y": -0.1523,
       "desc": "Monotonic welfare substitution",
       "reason": "run failed at s202240-0369|trade (seed 3853616194740083155): TimeoutError: run exceeded 300s at step 194"
     },
@@ -7662,8 +7662,8 @@
         "doc": "MRS-crossing stop removed from the trade rule"
       },
       "ncd_canonical": 0.8785,
-      "pca_x": 0.662,
-      "pca_y": 0.4412,
+      "pca_x": 0.7105,
+      "pca_y": 0.4476,
       "desc": "Merge resource grids",
       "reason": ""
     },
@@ -7689,8 +7689,8 @@
         "doc": "MRS-crossing stop removed from the trade rule"
       },
       "ncd_canonical": 0.8797,
-      "pca_x": 1.6136,
-      "pca_y": 1.0095,
+      "pca_x": 1.6628,
+      "pca_y": 1.0139,
       "desc": "Remove the distance-based tie-breaker in movement.",
       "reason": "differs: E2 (carrying capacity), E3 (price discovery)"
     },
@@ -7716,10 +7716,199 @@
         "doc": ""
       },
       "ncd_canonical": 0.8797,
-      "pca_x": -1.8069,
-      "pca_y": -0.2681,
+      "pca_x": -1.7598,
+      "pca_y": -0.2582,
       "desc": "Simplify the MRS calculation.",
       "reason": "not simpler: C 1134 vs parent 1136 (need a drop of >= 8 bytes)"
+    },
+    {
+      "trajectory": 8,
+      "generation": 98,
+      "variant": 2,
+      "candidate": "8da4b519bad7634a",
+      "parent": "e72cde6d9490a584",
+      "outcome": "rejected_static",
+      "stage": 0,
+      "move": "replace_library",
+      "mechanism": "move_tiebreak",
+      "action": "substitute",
+      "C": 1142,
+      "delta_C": -6,
+      "eq_distance": NaN,
+      "cluster_id": "G0",
+      "nearest_control": {
+        "name": "stage_0_gate",
+        "similarity": 0.0,
+        "role": "gate",
+        "doc": ""
+      },
+      "ncd_canonical": 0.8797,
+      "pca_x": -1.7598,
+      "pca_y": -0.2582,
+      "desc": "Replace `rng.choice` with `rng.integers` for picking a candidate cell.",
+      "reason": "not simpler: C 1142 vs parent 1136 (need a drop of >= 8 bytes)"
+    },
+    {
+      "trajectory": 8,
+      "generation": 98,
+      "variant": 3,
+      "candidate": "d65beb17451f5cde",
+      "parent": "e72cde6d9490a584",
+      "outcome": "rejected_static",
+      "stage": 0,
+      "move": "collapse_parameters",
+      "mechanism": "growback",
+      "action": "merge",
+      "C": null,
+      "delta_C": 0.0,
+      "eq_distance": NaN,
+      "cluster_id": "G0",
+      "nearest_control": {
+        "name": "stage_0_gate",
+        "similarity": 0.0,
+        "role": "gate",
+        "doc": ""
+      },
+      "ncd_canonical": 0.8779,
+      "pca_x": -1.7598,
+      "pca_y": -0.2582,
+      "desc": "Merge the resource and capacity grids into a single landscape array.",
+      "reason": "complexity trace crashed: KeyError: 'grids'"
+    },
+    {
+      "trajectory": 8,
+      "generation": 99,
+      "variant": 2,
+      "candidate": "a84f749593fe8d4b",
+      "parent": "e72cde6d9490a584",
+      "outcome": "rejected_static",
+      "stage": 0,
+      "move": "collapse_parameters",
+      "mechanism": "none",
+      "action": "merge",
+      "C": 1243,
+      "delta_C": -107,
+      "eq_distance": NaN,
+      "cluster_id": "G0",
+      "nearest_control": {
+        "name": "stage_0_gate",
+        "similarity": 0.0,
+        "role": "gate",
+        "doc": ""
+      },
+      "ncd_canonical": 0.865,
+      "pca_x": -1.7598,
+      "pca_y": -0.2582,
+      "desc": "Merge `res` and `met` into a single `agent_data` array.",
+      "reason": "not simpler: C 1243 vs parent 1136 (need a drop of >= 8 bytes)"
+    },
+    {
+      "trajectory": 8,
+      "generation": 99,
+      "variant": 3,
+      "candidate": "872466a95dec2377",
+      "parent": "e72cde6d9490a584",
+      "outcome": "rejected_static",
+      "stage": 0,
+      "move": "refactor",
+      "mechanism": "none",
+      "action": "refactor",
+      "C": 1180,
+      "delta_C": -44,
+      "eq_distance": NaN,
+      "cluster_id": "G0",
+      "nearest_control": {
+        "name": "stage_0_gate",
+        "similarity": 0.0,
+        "role": "gate",
+        "doc": ""
+      },
+      "ncd_canonical": 0.8738,
+      "pca_x": -1.7598,
+      "pca_y": -0.2582,
+      "desc": "`refactor`",
+      "reason": "not simpler: C 1180 vs parent 1136 (need a drop of >= 8 bytes)"
+    },
+    {
+      "trajectory": 8,
+      "generation": 100,
+      "variant": 2,
+      "candidate": "e766075363fe2309",
+      "parent": "e72cde6d9490a584",
+      "outcome": "rejected_static",
+      "stage": 0,
+      "move": "remove_rule",
+      "mechanism": "random_activation",
+      "action": "remove",
+      "C": 1134,
+      "delta_C": 2,
+      "eq_distance": NaN,
+      "cluster_id": "G0",
+      "nearest_control": {
+        "name": "stage_0_gate",
+        "similarity": 0.0,
+        "role": "gate",
+        "doc": ""
+      },
+      "ncd_canonical": 0.8797,
+      "pca_x": -1.7598,
+      "pca_y": -0.2582,
+      "desc": "Remove the random activation rule for the movement phase.",
+      "reason": "not simpler: C 1134 vs parent 1136 (need a drop of >= 8 bytes)"
+    },
+    {
+      "trajectory": 8,
+      "generation": 100,
+      "variant": 3,
+      "candidate": "8822dba085198a96",
+      "parent": "e72cde6d9490a584",
+      "outcome": "rejected_static",
+      "stage": 0,
+      "move": "substitute_rule",
+      "mechanism": "price_rule",
+      "action": "substitute",
+      "C": 1135,
+      "delta_C": 1,
+      "eq_distance": NaN,
+      "cluster_id": "G0",
+      "nearest_control": {
+        "name": "stage_0_gate",
+        "similarity": 0.0,
+        "role": "gate",
+        "doc": ""
+      },
+      "ncd_canonical": 0.8791,
+      "pca_x": -1.7598,
+      "pca_y": -0.2582,
+      "desc": "Substitute the geometric mean price rule with the arithmetic mean.",
+      "reason": "not simpler: C 1135 vs parent 1136 (need a drop of >= 8 bytes)"
+    },
+    {
+      "trajectory": 8,
+      "generation": 100,
+      "variant": 4,
+      "candidate": "d8520e1f7925bf12",
+      "parent": "e72cde6d9490a584",
+      "outcome": "rejected_static",
+      "stage": 0,
+      "move": "representation",
+      "mechanism": "none",
+      "action": "merge",
+      "C": 1184,
+      "delta_C": -48,
+      "eq_distance": NaN,
+      "cluster_id": "G0",
+      "nearest_control": {
+        "name": "stage_0_gate",
+        "similarity": 0.0,
+        "role": "gate",
+        "doc": ""
+      },
+      "ncd_canonical": 0.8667,
+      "pca_x": -1.7598,
+      "pca_y": -0.2582,
+      "desc": "Use a single numpy array to store all agent-specific data (position, resources, metabolism, vision).",
+      "reason": "not simpler: C 1184 vs parent 1136 (need a drop of >= 8 bytes)"
     }
   ],
   "control_landmarks": [
@@ -7727,120 +7916,120 @@
       "name": "numpy_reimplementation",
       "role": "positive",
       "doc": "independent plain-numpy implementation of the same rules (no Mesa)",
-      "pca_x": 0.2362,
-      "pca_y": 0.2258
+      "pca_x": 0.2842,
+      "pca_y": 0.2327
     },
     {
       "name": "rng_reorder",
       "role": "positive",
       "doc": "same rules, different dice: trait draws reordered and model seed remixed",
-      "pca_x": 0.2362,
-      "pca_y": 0.2258
+      "pca_x": 0.2842,
+      "pca_y": 0.2327
     },
     {
       "name": "ko_no_trade",
       "role": "negative",
       "doc": "trade rule T removed (agents never exchange)",
-      "pca_x": 4.3293,
-      "pca_y": 0.7215
+      "pca_x": 4.3783,
+      "pca_y": 0.7217
     },
     {
       "name": "ko_no_growback",
       "role": "negative",
       "doc": "resources never regrow",
-      "pca_x": 6.1596,
-      "pca_y": -1.3381
+      "pca_x": 6.2057,
+      "pca_y": -1.338
     },
     {
       "name": "ko_random_move",
       "role": "negative",
       "doc": "movement rule M replaced by a random empty cell within vision",
-      "pca_x": 5.7205,
-      "pca_y": -0.5756
+      "pca_x": 5.7681,
+      "pca_y": -0.5739
     },
     {
       "name": "ko_uniform_vision",
       "role": "negative",
       "doc": "vision fixed at 1 regardless of the vision inputs",
-      "pca_x": 5.0451,
-      "pca_y": -0.3898
+      "pca_x": 5.0929,
+      "pca_y": -0.3876
     },
     {
       "name": "ko_ignore_population",
       "role": "negative",
       "doc": "always starts 200 agents whatever initial_population says",
-      "pca_x": 8.1131,
-      "pca_y": -1.1139
+      "pca_x": 8.1581,
+      "pca_y": -1.1219
     },
     {
       "name": "ko_ignore_regrowth",
       "role": "negative",
       "doc": "resources always regrow 1 unit per step whatever regrowth_rate says",
-      "pca_x": 4.9234,
-      "pca_y": 0.1516
+      "pca_x": 4.9713,
+      "pca_y": 0.1512
     },
     {
       "name": "ko_ignore_vision",
       "role": "negative",
       "doc": "vision always drawn from Mesa's default 1-5 whatever the vision inputs say",
-      "pca_x": 5.2725,
-      "pca_y": 0.2686
+      "pca_x": 5.3205,
+      "pca_y": 0.2669
     },
     {
       "name": "ko_ignore_metabolism",
       "role": "negative",
       "doc": "metabolisms always drawn from Mesa's default 1-5 whatever the metabolism inputs say",
-      "pca_x": 5.5999,
-      "pca_y": -0.6604
+      "pca_x": 5.6472,
+      "pca_y": -0.659
     },
     {
       "name": "ko_ignore_endowment",
       "role": "negative",
       "doc": "endowments always drawn from Mesa's default 25-50 whatever the endowment inputs say",
-      "pca_x": 4.0503,
-      "pca_y": 0.9971
+      "pca_x": 4.0993,
+      "pca_y": 0.997
     },
     {
       "name": "ko_trade_always",
       "role": "negative",
       "doc": "agents trade even when enable_trade is false (the trade switch is ignored)",
-      "pca_x": 3.5694,
-      "pca_y": 0.3944
+      "pca_x": 3.618,
+      "pca_y": 0.3965
     },
     {
       "name": "null_random_walk",
       "role": "null",
       "doc": "random walkers with multiplicative random wealth; no resources, no interaction",
-      "pca_x": 6.9953,
-      "pca_y": -1.7799
+      "pca_x": 7.0406,
+      "pca_y": -1.7808
     },
     {
       "name": "null_static_agents",
       "role": "null",
       "doc": "agents never move (no foraging)",
-      "pca_x": 7.9993,
-      "pca_y": -2.4872
+      "pca_x": 8.0433,
+      "pca_y": -2.49
     },
     {
       "name": "null_noise_exchange",
       "role": "null",
       "doc": "one exchange per encounter at a random price, with no welfare or MRS check (noise trading)",
-      "pca_x": 4.8817,
-      "pca_y": -0.1943
+      "pca_x": 4.9295,
+      "pca_y": -0.1927
     },
     {
       "name": "ko_no_mrs_stop",
       "role": "probe",
       "doc": "MRS-crossing stop removed from the trade rule",
-      "pca_x": 0.8787,
-      "pca_y": 0.3625
+      "pca_x": 0.9269,
+      "pca_y": 0.3683
     },
     {
       "name": "null_random_price",
       "role": "probe",
       "doc": "random price unrelated to MRS, but trades still need both parties better off (zero-intelligence traders with a budget constraint, Gode & Sunder 1993)",
-      "pca_x": 1.848,
-      "pca_y": 0.2207
+      "pca_x": 1.896,
+      "pca_y": 0.2247
     }
   ]
 }
