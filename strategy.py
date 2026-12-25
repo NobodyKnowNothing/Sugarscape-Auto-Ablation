@@ -17,6 +17,9 @@ def init(env, rng):
         "exchanges": []
     }
     
+    state["res"] = rng.integers(env["endowment_min"], env["endowment_max"] + 1, (pop, 2)).astype(float)
+    state["met"] = rng.integers(env["metabolism_min"], env["metabolism_max"] + 1, (pop, 2)).astype(float)
+    state["vis"] = rng.integers(env["vision_min"], env["vision_max"] + 1, pop)
     for i in range(pop):
         while True:
             x, y = rng.integers(0, 50, size=2)
@@ -24,11 +27,6 @@ def init(env, rng):
                 state["occ"][x, y] = i
                 state["pos"][i] = [x, y]
                 break
-        state["res"][i] = [float(rng.integers(env["endowment_min"], env["endowment_max"], endpoint=True)),
-                           float(rng.integers(env["endowment_min"], env["endowment_max"], endpoint=True))]
-        state["met"][i] = [float(rng.integers(env["metabolism_min"], env["metabolism_max"], endpoint=True)),
-                           float(rng.integers(env["metabolism_min"], env["metabolism_max"], endpoint=True))]
-        state["vis"][i] = rng.integers(env["vision_min"], env["vision_max"], endpoint=True)
     return state
 
 def get_welfare(res, met):

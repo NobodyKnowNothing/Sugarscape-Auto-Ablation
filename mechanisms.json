@@ -299,9 +299,27 @@
     },
     "heterogeneity": {
       "rule": "Endowments, metabolisms and vision drawn per agent from uniform ranges",
-      "status": "kept",
+      "status": "merged",
       "canonical_knockout": null,
-      "evidence": [],
+      "evidence": [
+        {
+          "trajectory": 8,
+          "generation": 101,
+          "candidate": "ed64ed6c2854794b",
+          "action": "merge",
+          "description": "Vectorize initial trait assignment",
+          "hypothesis": "Replacing the per-agent initialization loop for resources, metabolism, and vision with vectorized numpy calls reduces the logic complexity while maintaining the same statistical distribution of traits.",
+          "judge_hash": "7fb5260dd83ddfd8",
+          "features": {
+            "E1": "pass",
+            "E2": "pass",
+            "E3": "pass",
+            "E4": "pass",
+            "E5": "pass"
+          },
+          "eq_distance": 0.7430231041719587
+        }
+      ],
       "cross_trajectory_history": {
         "T1": "kept",
         "T2": "kept",

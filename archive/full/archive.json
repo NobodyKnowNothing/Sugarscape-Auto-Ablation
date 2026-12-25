@@ -1081,6 +1081,28 @@
    "hypothesis": "Combining the two resource grids (sugar and spice) and their respective capacity grids into single 3D NumPy arrays (2, 50, 50) reduces the number of state variables without changing the model's behavior.",
    "ncd_canonical": 0.8785,
    "audited": false
+  },
+  {
+   "id": "ed64ed6c2854794b",
+   "trajectory": 8,
+   "parent": "e72cde6d9490a584",
+   "C": 1123,
+   "eq_distance": 0.7430231041719587,
+   "label": "mechanism",
+   "delta_C": 13,
+   "digests": [
+    "0f59c65ebad295f0",
+    "0ede4a1314aa1b94",
+    "5d4828bb1ed3a454"
+   ],
+   "generation": 101,
+   "desc": "Vectorize initial trait assignment",
+   "move": "collapse_parameters",
+   "mechanism": "heterogeneity",
+   "action": "merge",
+   "hypothesis": "Replacing the per-agent initialization loop for resources, metabolism, and vision with vectorized numpy calls reduces the logic complexity while maintaining the same statistical distribution of traits.",
+   "ncd_canonical": 0.8791,
+   "audited": false
   }
  ],
  "audits": [
@@ -1465,12 +1487,12 @@
    }
   }
  ],
- "generation": 100,
+ "generation": 103,
  "trajectory": 8,
  "trajectory_start_gen": 85,
  " trajectory_started_at": "2026-11-08T20:28:46+00:00",
- "last_best_improvement_gen": 95,
- "attempts_since_improvement": 16,
- "trajectory_attempts": 58,
+ "last_best_improvement_gen": 101,
+ "attempts_since_improvement": 10,
+ "trajectory_attempts": 70,
  "trajectory_started_at": "2026-12-17T12:50:42+00:00"
 }
