@@ -1103,6 +1103,72 @@
    "hypothesis": "Replacing the per-agent initialization loop for resources, metabolism, and vision with vectorized numpy calls reduces the logic complexity while maintaining the same statistical distribution of traits.",
    "ncd_canonical": 0.8791,
    "audited": false
+  },
+  {
+   "id": "467349e5d4322b83",
+   "trajectory": 8,
+   "parent": "ed64ed6c2854794b",
+   "C": 1109,
+   "eq_distance": 0.8260094833999587,
+   "label": "refactor",
+   "delta_C": 14,
+   "digests": [
+    "0f59c65ebad295f0",
+    "0ede4a1314aa1b94",
+    "5d4828bb1ed3a454"
+   ],
+   "generation": 105,
+   "desc": "Replace movement tie-breaking logic with a single weighted score.",
+   "move": "substitute_rule",
+   "mechanism": "move_tiebreak",
+   "action": "substitute",
+   "hypothesis": "Using a single score `welfare - epsilon * distance` for movement selection simplifies the logic while maintaining the same preference for high welfare and minimum distance, preserving E4 and E5.",
+   "ncd_canonical": 0.8756,
+   "audited": false
+  },
+  {
+   "id": "4f386f4806482376",
+   "trajectory": 8,
+   "parent": "ed64ed6c2854794b",
+   "C": 1113,
+   "eq_distance": 0.7447301107486968,
+   "label": "refactor",
+   "delta_C": 10,
+   "digests": [
+    "0f59c65ebad295f0",
+    "0ede4a1314aa1b94",
+    "5d4828bb1ed3a454"
+   ],
+   "generation": 105,
+   "desc": "Consolidate agent holdings and metabolism into a single array.",
+   "move": "representation",
+   "mechanism": "heterogeneity",
+   "action": "representation",
+   "hypothesis": "Merging `res` and `met` into a single `state[\"a\"]` array of shape `(pop, 4)` reduces the number of state variables and dictionary lookups, simplifying the code without affecting emergent features.",
+   "ncd_canonical": 0.8709,
+   "audited": false
+  },
+  {
+   "id": "ddf4cc8c833aacb7",
+   "trajectory": 8,
+   "parent": "ed64ed6c2854794b",
+   "C": 1115,
+   "eq_distance": 0.942037724629825,
+   "label": "refactor",
+   "delta_C": 8,
+   "digests": [
+    "0f59c65ebad295f0",
+    "0ede4a1314aa1b94",
+    "5d4828bb1ed3a454"
+   ],
+   "generation": 105,
+   "desc": "Collapse the two-good resource and metabolism structures into a single array.",
+   "move": "collapse_parameters",
+   "mechanism": "two_goods",
+   "action": "merge",
+   "hypothesis": "By treating the two goods as a single dimension in a larger array, we can use single-index operations for both sugar and spice, reducing the number of parallel code paths and array lookups.",
+   "ncd_canonical": 0.8744,
+   "audited": false
   }
  ],
  "audits": [
@@ -1487,12 +1553,12 @@
    }
   }
  ],
- "generation": 103,
+ "generation": 106,
  "trajectory": 8,
  "trajectory_start_gen": 85,
  " trajectory_started_at": "2026-11-08T20:28:46+00:00",
- "last_best_improvement_gen": 101,
- "attempts_since_improvement": 10,
- "trajectory_attempts": 70,
+ "last_best_improvement_gen": 105,
+ "attempts_since_improvement": 7,
+ "trajectory_attempts": 82,
  "trajectory_started_at": "2026-12-17T12:50:42+00:00"
 }

@@ -47,20 +47,17 @@ def step(state, rng):
         if not alive[i]: continue
         x, y = pos[i]
         v = vis[i]
-        best_w, best_d, candidates = -1.0, 100, []
+        best_s, candidates = -1e18, []
         for dx in range(-v, v + 1):
             for dy in range(-(v - abs(dx)), (v - abs(dx)) + 1):
                 nx, ny = x + dx, y + dy
                 if 0 <= nx < 50 and 0 <= ny < 50 and occ[nx, ny] == -1:
-                    w = get_welfare(res[i] + [grids[0, nx, ny], grids[1, nx, ny]], met[i])
-                    d = abs(nx-x) + abs(ny-y)
-                    if w > best_w + 1e-9:
-                        best_w, best_d, candidates = w, d, [(nx, ny)]
-                    elif abs(w - best_w) < 1e-9:
-                        if d < best_d:
-                            best_d, candidates = d, [(nx, ny)]
-                        elif d == best_d:
-                            candidates.append((nx, ny))
+                    w = get_welfare(res[i] + grids[:, nx, ny], met[i])
+                    s = w - 1e-10 * (abs(nx-x) + abs(ny-y))
+                    if s > best_s + 1e-11:
+                        best_s, candidates = s, [(nx, ny)]
+                    elif abs(s - best_s) < 1e-11:
+                        candidates.append((nx, ny))
         if candidates:
             nx, ny = rng.choice(candidates)
             occ[x, y], occ[nx, ny], pos[i] = -1, i, [nx, ny]
