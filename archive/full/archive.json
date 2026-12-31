@@ -926,7 +926,7 @@
    "action": "replace",
    "hypothesis": "Replacing the `Trader.create_agents` call with a standard Python loop avoids the overhead of the `CellAgent`'s potentially heavy `create_agents` class method.",
    "ncd_canonical": 0.0777,
-   "audited": false
+   "audited": true
   },
   {
    "id": "ee3664ff7b7c3e02",
@@ -948,7 +948,7 @@
    "action": "substitute",
    "hypothesis": "The spatial clustering (E4) and carrying capacity (E2) are driven primarily by the welfare maximization and the vision radius; the specific distance metric for tie-breaking among equally optimal cells is unlikely to alter these emergent features significantly.",
    "ncd_canonical": 0.3314,
-   "audited": false
+   "audited": true
   },
   {
    "id": "5f4c35c02234fa11",
@@ -970,7 +970,7 @@
    "action": "substitute",
    "hypothesis": "By replacing the Mesa Model, Agent, and Grid machinery with simple NumPy arrays and Python dictionaries, we drastically reduce the amount of executed library code (C) while maintaining identical agent logic for movement, metabolism, and trade.",
    "ncd_canonical": 0.8538,
-   "audited": false
+   "audited": true
   },
   {
    "id": "0536580965c1b054",
@@ -1014,7 +1014,7 @@
    "action": "substitute",
    "hypothesis": "Flat arrays for positions, resources, and metabolisms reduce the overhead of dictionary lookups and object creation, while preserving the exact state transitions.",
    "ncd_canonical": 0.8679,
-   "audited": false
+   "audited": true
   },
   {
    "id": "2cb163a4c34ce0f6",
@@ -1080,7 +1080,7 @@
    "action": "merge",
    "hypothesis": "Combining the two resource grids (sugar and spice) and their respective capacity grids into single 3D NumPy arrays (2, 50, 50) reduces the number of state variables without changing the model's behavior.",
    "ncd_canonical": 0.8785,
-   "audited": false
+   "audited": true
   },
   {
    "id": "ed64ed6c2854794b",
@@ -1102,7 +1102,7 @@
    "action": "merge",
    "hypothesis": "Replacing the per-agent initialization loop for resources, metabolism, and vision with vectorized numpy calls reduces the logic complexity while maintaining the same statistical distribution of traits.",
    "ncd_canonical": 0.8791,
-   "audited": false
+   "audited": true
   },
   {
    "id": "467349e5d4322b83",
@@ -1124,7 +1124,7 @@
    "action": "substitute",
    "hypothesis": "Using a single score `welfare - epsilon * distance` for movement selection simplifies the logic while maintaining the same preference for high welfare and minimum distance, preserving E4 and E5.",
    "ncd_canonical": 0.8756,
-   "audited": false
+   "audited": true
   },
   {
    "id": "4f386f4806482376",
@@ -1169,6 +1169,23 @@
    "hypothesis": "By treating the two goods as a single dimension in a larger array, we can use single-index operations for both sugar and spice, reducing the number of parallel code paths and array lookups.",
    "ncd_canonical": 0.8744,
    "audited": false
+  },
+  {
+   "id": "af314acdce5789e2",
+   "trajectory": 9,
+   "parent": null,
+   "C": 6158,
+   "eq_distance": 0.0,
+   "label": "origin",
+   "delta_C": 0,
+   "digests": [
+    "6e61de32fd87a22b",
+    "71dbacda95640fe3",
+    "b1f2aaa5749d37ab"
+   ],
+   "generation": 111,
+   "desc": "canonical Sugarscape origin (trajectory 9)",
+   "audited": true
   }
  ],
  "audits": [
@@ -1551,14 +1568,58 @@
     "worst": 0.06972320946213899,
     "any_statistic_union": 0.7676516715592135
    }
+  },
+  {
+   "trajectory": 8,
+   "model": "467349e5d4322b83",
+   "time": "2026-12-31T14:58:29+00:00",
+   "passed": true,
+   "features": {
+    "E1": "pass",
+    "E2": "pass",
+    "E3": "pass",
+    "E4": "pass",
+    "E5": "pass"
+   },
+   "reason": "",
+   "eq_distance": 0.6513089862635775,
+   "located_failures": [],
+   "coverage": {
+    "per_statistic": {
+     "gini_T|trade": 0.046500298160070175,
+     "gini_c1|trade": 0.03698907992331038,
+     "top10_T|trade": 0.04080909322814977,
+     "cv_T|trade": 0.03835404212075733,
+     "loghill_T|trade": 0.06787254329403022,
+     "plateau_frac|trade": 0.010334876208814878,
+     "disp_late|trade": 0.01677327803394034,
+     "disp_decay|trade": 0.01906323584136868,
+     "price_level|trade": 0.05469070071074425,
+     "exch_rate|trade": 0.003200675800893764,
+     "drc_c1|trade": 0.022304690196883515,
+     "drc_T|trade": 0.036834338701185826,
+     "moran_T|trade": 0.018252299470678204,
+     "gini_T|notrade": 0.008658337703367361,
+     "gini_c1|notrade": 0.005838891361600889,
+     "top10_T|notrade": 0.0,
+     "cv_T|notrade": 0.011477883879178126,
+     "loghill_T|notrade": 0.056264306496002565,
+     "plateau_frac|notrade": 0.04973865597999575,
+     "drc_c1|notrade": 0.03913380330319102,
+     "drc_T|notrade": 0.010629588066265733,
+     "moran_T|notrade": 0.03689091866878289
+    },
+    "worst": 0.06787254329403022,
+    "any_statistic_union": 0.6306115371492117
+   }
   }
  ],
- "generation": 109,
- "trajectory": 8,
- "trajectory_start_gen": 85,
+ "generation": 112,
+ "trajectory": 9,
+ "trajectory_start_gen": 111,
  " trajectory_started_at": "2026-11-08T20:28:46+00:00",
- "last_best_improvement_gen": 105,
- "attempts_since_improvement": 19,
- "trajectory_attempts": 94,
- "trajectory_started_at": "2026-12-17T12:50:42+00:00"
+ "last_best_improvement_gen": 111,
+ "attempts_since_improvement": 4,
+ "trajectory_attempts": 4,
+ "trajectory_started_at": "2026-12-31T14:58:31+00:00"
 }

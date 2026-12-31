@@ -529,5 +529,117 @@
         "desc": "Remove the `mrs_not_crossing` check in `maybe_sell_spice`."
       }
     ]
+  },
+  {
+    "trajectory_id": 8,
+    "started_at": "2026-12-17T12:50:42+00:00",
+    "completed_at": "2026-12-31T14:58:29+00:00",
+    "start_generation": 86,
+    "end_generation": 111,
+    "generations_run": 26,
+    "attempts_evaluated": 102,
+    "variants_accepted": 12,
+    "origin_id": "af314acdce5789e2",
+    "origin_C": 6158,
+    "champion_id": "467349e5d4322b83",
+    "champion_C": 1109,
+    "champion_eq_distance": 0.8260094833999587,
+    "total_bytes_saved": 5049,
+    "compression_ratio": 0.1801,
+    "bytes_saved_refactor": 164.0,
+    "bytes_saved_mechanism": 4885.0,
+    "mechanisms_modified": {
+      "move_tiebreak": "replaced",
+      "heterogeneity": "merged",
+      "mesa_framework": "replaced"
+    },
+    "mechanisms_kept": [
+      "growback",
+      "move_welfare",
+      "welfare",
+      "metabolism",
+      "death",
+      "vision",
+      "trade",
+      "mrs_stop",
+      "price_rule",
+      "two_goods",
+      "random_activation"
+    ],
+    "plateau_reason": "frontier_stagnation: 6 generations (27 attempts) without C_min improvement (95% upper bound on per-attempt improvement rate p < 0.105)",
+    "lineage": [
+      {
+        "id": "af314acdce5789e2",
+        "C": 6158,
+        "delta_C": 0,
+        "label": "origin",
+        "move": "",
+        "mechanism": "",
+        "desc": "canonical Sugarscape origin (trajectory 8)"
+      },
+      {
+        "id": "97c51e703716c2e4",
+        "C": 5907,
+        "delta_C": 251,
+        "label": "mechanism",
+        "move": "replace_library",
+        "mechanism": "mesa_framework",
+        "desc": "Replace Trader.create_agents with a manual loop"
+      },
+      {
+        "id": "ee3664ff7b7c3e02",
+        "C": 5886,
+        "delta_C": 21,
+        "label": "mechanism",
+        "move": "substitute_rule",
+        "mechanism": "move_tiebreak",
+        "desc": "Simplify movement tie-breaking by using Manhattan distance instead of Euclidean distance."
+      },
+      {
+        "id": "5f4c35c02234fa11",
+        "C": 1286,
+        "delta_C": 4600,
+        "label": "mechanism",
+        "move": "representation",
+        "mechanism": "mesa_framework",
+        "desc": "Full NumPy rewrite to remove Mesa framework overhead and optimize representation."
+      },
+      {
+        "id": "c3a3d79db4187300",
+        "C": 1194,
+        "delta_C": 92,
+        "label": "refactor",
+        "move": "representation",
+        "mechanism": "none",
+        "desc": "Use NumPy arrays for agent traits instead of a list of dictionaries."
+      },
+      {
+        "id": "e72cde6d9490a584",
+        "C": 1136,
+        "delta_C": 58,
+        "label": "refactor",
+        "move": "representation",
+        "mechanism": "none",
+        "desc": "Merge resource grids"
+      },
+      {
+        "id": "ed64ed6c2854794b",
+        "C": 1123,
+        "delta_C": 13,
+        "label": "mechanism",
+        "move": "collapse_parameters",
+        "mechanism": "heterogeneity",
+        "desc": "Vectorize initial trait assignment"
+      },
+      {
+        "id": "467349e5d4322b83",
+        "C": 1109,
+        "delta_C": 14,
+        "label": "refactor",
+        "move": "substitute_rule",
+        "mechanism": "move_tiebreak",
+        "desc": "Replace movement tie-breaking logic with a single weighted score."
+      }
+    ]
   }
 ]

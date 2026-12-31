@@ -19,7 +19,8 @@
         "T4": "kept",
         "T5": "kept",
         "T6": "kept",
-        "T7": "kept"
+        "T7": "kept",
+        "T8": "kept"
       }
     },
     "move_welfare": {
@@ -34,12 +35,13 @@
         "T4": "kept",
         "T5": "kept",
         "T6": "kept",
-        "T7": "kept"
+        "T7": "kept",
+        "T8": "kept"
       }
     },
     "move_tiebreak": {
       "rule": "Among best cells prefer the nearest (euclidean, 1% tolerance), then random",
-      "status": "replaced",
+      "status": "kept",
       "canonical_knockout": null,
       "evidence": [
         {
@@ -118,7 +120,8 @@
         "T4": "replaced",
         "T5": "kept",
         "T6": "kept",
-        "T7": "kept"
+        "T7": "kept",
+        "T8": "replaced"
       }
     },
     "welfare": {
@@ -151,7 +154,8 @@
         "T4": "kept",
         "T5": "kept",
         "T6": "kept",
-        "T7": "kept"
+        "T7": "kept",
+        "T8": "kept"
       }
     },
     "metabolism": {
@@ -166,7 +170,8 @@
         "T4": "kept",
         "T5": "kept",
         "T6": "kept",
-        "T7": "kept"
+        "T7": "kept",
+        "T8": "kept"
       }
     },
     "death": {
@@ -181,7 +186,8 @@
         "T4": "kept",
         "T5": "kept",
         "T6": "kept",
-        "T7": "kept"
+        "T7": "kept",
+        "T8": "kept"
       }
     },
     "vision": {
@@ -196,7 +202,8 @@
         "T4": "kept",
         "T5": "kept",
         "T6": "kept",
-        "T7": "kept"
+        "T7": "kept",
+        "T8": "kept"
       }
     },
     "trade": {
@@ -229,7 +236,8 @@
         "T4": "kept",
         "T5": "kept",
         "T6": "kept",
-        "T7": "kept"
+        "T7": "kept",
+        "T8": "kept"
       }
     },
     "mrs_stop": {
@@ -279,7 +287,8 @@
         "T4": "kept",
         "T5": "kept",
         "T6": "kept",
-        "T7": "removed"
+        "T7": "removed",
+        "T8": "kept"
       }
     },
     "price_rule": {
@@ -294,12 +303,13 @@
         "T4": "kept",
         "T5": "kept",
         "T6": "kept",
-        "T7": "kept"
+        "T7": "kept",
+        "T8": "kept"
       }
     },
     "heterogeneity": {
       "rule": "Endowments, metabolisms and vision drawn per agent from uniform ranges",
-      "status": "merged",
+      "status": "kept",
       "canonical_knockout": null,
       "evidence": [
         {
@@ -327,7 +337,8 @@
         "T4": "kept",
         "T5": "kept",
         "T6": "kept",
-        "T7": "kept"
+        "T7": "kept",
+        "T8": "merged"
       }
     },
     "two_goods": {
@@ -342,7 +353,8 @@
         "T4": "kept",
         "T5": "kept",
         "T6": "kept",
-        "T7": "kept"
+        "T7": "kept",
+        "T8": "kept"
       }
     },
     "random_activation": {
@@ -357,12 +369,13 @@
         "T4": "kept",
         "T5": "kept",
         "T6": "kept",
-        "T7": "kept"
+        "T7": "kept",
+        "T8": "kept"
       }
     },
     "mesa_framework": {
       "rule": "Mesa Model/AgentSet/Cell/PropertyLayer machinery (counted in complexity via tracing)",
-      "status": "replaced",
+      "status": "kept",
       "canonical_knockout": null,
       "evidence": [
         {
@@ -475,7 +488,8 @@
         "T4": "kept",
         "T5": "kept",
         "T6": "kept",
-        "T7": "kept"
+        "T7": "kept",
+        "T8": "replaced"
       }
     }
   }
