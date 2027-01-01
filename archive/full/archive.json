@@ -1186,6 +1186,50 @@
    "generation": 111,
    "desc": "canonical Sugarscape origin (trajectory 9)",
    "audited": true
+  },
+  {
+   "id": "b4fe6d4f41e3b7d3",
+   "trajectory": 9,
+   "parent": "af314acdce5789e2",
+   "C": 6150,
+   "eq_distance": 0.7982345852143102,
+   "label": "refactor",
+   "delta_C": 8,
+   "digests": [
+    "6e61de32fd87a22b",
+    "71dbacda95640fe3",
+    "b1f2aaa5749d37ab"
+   ],
+   "generation": 114,
+   "desc": "Remove redundant `include_center=True` in movement neighborhood.",
+   "move": "remove_rule",
+   "mechanism": "move_welfare",
+   "action": "remove",
+   "hypothesis": "The movement logic filters cells by `cell.is_empty`. Since the cell an agent currently occupies is never empty, the center cell is always excluded from the candidates regardless of `include_center=True`.",
+   "ncd_canonical": 0.1492,
+   "audited": false
+  },
+  {
+   "id": "575e4a100c567fd0",
+   "trajectory": 9,
+   "parent": "af314acdce5789e2",
+   "C": 6150,
+   "eq_distance": 0.7894912478117825,
+   "label": "mechanism",
+   "delta_C": 8,
+   "digests": [
+    "8879bbee1d1e839e",
+    "6b1d3fbb30db4014",
+    "1b1b4245d23c00c3"
+   ],
+   "generation": 114,
+   "desc": "Substitute Euclidean distance with Manhattan distance for tie-breaking.",
+   "move": "substitute_rule",
+   "mechanism": "move_tiebreak",
+   "action": "substitute",
+   "hypothesis": "Manhattan distance is a simpler metric that generally preserves the same spatial clustering (E4) and resource-seeking behavior as Euclidean distance in a grid-based world.",
+   "ncd_canonical": 0.3231,
+   "audited": false
   }
  ],
  "audits": [
@@ -1614,12 +1658,12 @@
    }
   }
  ],
- "generation": 112,
+ "generation": 115,
  "trajectory": 9,
  "trajectory_start_gen": 111,
  " trajectory_started_at": "2026-11-08T20:28:46+00:00",
- "last_best_improvement_gen": 111,
- "attempts_since_improvement": 4,
- "trajectory_attempts": 4,
+ "last_best_improvement_gen": 114,
+ "attempts_since_improvement": 6,
+ "trajectory_attempts": 16,
  "trajectory_started_at": "2026-12-31T14:58:31+00:00"
 }

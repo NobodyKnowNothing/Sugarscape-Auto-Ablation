@@ -41,7 +41,7 @@
     },
     "move_tiebreak": {
       "rule": "Among best cells prefer the nearest (euclidean, 1% tolerance), then random",
-      "status": "kept",
+      "status": "replaced",
       "canonical_knockout": null,
       "evidence": [
         {
@@ -111,6 +111,23 @@
             "E5": "pass"
           },
           "eq_distance": 0.8413202589624679
+        },
+        {
+          "trajectory": 9,
+          "generation": 114,
+          "candidate": "575e4a100c567fd0",
+          "action": "substitute",
+          "description": "Substitute Euclidean distance with Manhattan distance for tie-breaking.",
+          "hypothesis": "Manhattan distance is a simpler metric that generally preserves the same spatial clustering (E4) and resource-seeking behavior as Euclidean distance in a grid-based world.",
+          "judge_hash": "7fb5260dd83ddfd8",
+          "features": {
+            "E1": "pass",
+            "E2": "pass",
+            "E3": "pass",
+            "E4": "pass",
+            "E5": "pass"
+          },
+          "eq_distance": 0.7894912478117825
         }
       ],
       "cross_trajectory_history": {
