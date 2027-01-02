@@ -1658,12 +1658,12 @@
    }
   }
  ],
- "generation": 115,
+ "generation": 118,
  "trajectory": 9,
  "trajectory_start_gen": 111,
  " trajectory_started_at": "2026-11-08T20:28:46+00:00",
  "last_best_improvement_gen": 114,
- "attempts_since_improvement": 6,
- "trajectory_attempts": 16,
+ "attempts_since_improvement": 18,
+ "trajectory_attempts": 28,
  "trajectory_started_at": "2026-12-31T14:58:31+00:00"
 }

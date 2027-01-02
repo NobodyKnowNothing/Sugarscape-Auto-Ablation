@@ -1,8 +1,8 @@
 # Sugarscape Auto-Ablation: Behavioral Clustering & Attractor Report (`full`)
 
-- **Updated**: `2027-01-01T14:52:09+00:00`
+- **Updated**: `2027-01-02T13:04:55+00:00`
 - **Active Trajectory**: `Trajectory #9` (`8` plateau resets completed)
-- **Total Attempts Logged**: `438` (`289` with full behavioral vectors)
+- **Total Attempts Logged**: `450` (`295` with full behavioral vectors)
 
 ![Behavioral Attractor Map](./attractor_map.svg)
 
@@ -47,8 +47,8 @@ Rejected attempts are clustered in standardized behavioral response space and ma
 | Cluster | Archetype | Count | Trajectories Hit | Cross-Trajectory? | Failed Features | Top Failing Statistics | Nearest Control | Targeted Mechanisms |
 | :---: | :--- | :---: | :---: | :---: | :---: | :--- | :--- | :--- |
 | **`F1`** | E3+E2 Breakdown (~ko_no_mrs_stop) | `39` | T1, T2, T3, T4, T5, T6, T7, T8, T9 | 🔥 **YES** | `E3, E2, E5, E1, E4` | `pop_traj(l2), plateau_frac(l2), disp_traj(l2)` | `ko_no_mrs_stop` | move_tiebreak (18), mesa_framework (6), none (5) |
-| **`F2`** | E1+E2 Breakdown (~ko_ignore_regrowth) | `18` | T1, T2, T3, T4, T5, T6, T8, T9 | 🔥 **YES** | `E1, E2, E3, E4, E5` | `exch_rate(slope), disp_late(slope), loghill_T(slope)` | `ko_ignore_regrowth` | mesa_framework (4), move_tiebreak (4), trade (3) |
-| **`G0`** | Stage 0 Gate Rejection (Complexity / Guard / Smoke) | `179` | T1, T2, T3, T4, T5, T6, T7, T8, T9 | 🔥 **YES** | `Stage 0/1` | `—` | `stage_0_gate` | mesa_framework (49), none (34), two_goods (28) |
+| **`F2`** | E1+E2 Breakdown (~ko_ignore_regrowth) | `19` | T1, T2, T3, T4, T5, T6, T8, T9 | 🔥 **YES** | `E1, E2, E3, E4, E5` | `exch_rate(slope), disp_late(slope), loghill_T(slope)` | `ko_ignore_regrowth` | mesa_framework (4), move_tiebreak (4), trade (4) |
+| **`G0`** | Stage 0 Gate Rejection (Complexity / Guard / Smoke) | `184` | T1, T2, T3, T4, T5, T6, T7, T8, T9 | 🔥 **YES** | `Stage 0/1` | `—` | `stage_0_gate` | mesa_framework (50), none (34), two_goods (29) |
 | **`G1`** | Stage 1 Gate Rejection (Complexity / Guard / Smoke) | `4` | T2, T3, T6 | 🔥 **YES** | `Stage 0/1` | `—` | `stage_1_gate` | none (2), mesa_framework (2) |
 
 ---
@@ -61,15 +61,15 @@ Worst-case feature discrepancy ratio ($\text{ratio} < 1.0$ passes equivalence; $
 | :--- | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | **`growback`** | compressible | `7` (`1` / `6`) | — | `1.99` | `1.61` | `1.81` | `1.58` | `3.13` | `G0` |
 | **`move_welfare`** | compressible | `1` (`1` / `0`) | — | `0.80` | `0.69` | `0.72` | `0.55` | `0.63` | `none` |
-| **`move_tiebreak`** | compressible | `48` (`12` / `36`) | T3, T4, T8, T9 | `2.18` | `3.22` | `3.20` | `4.22` | `8.50` | `F1` |
+| **`move_tiebreak`** | compressible | `49` (`12` / `37`) | T3, T4, T8, T9 | `2.18` | `3.22` | `3.20` | `4.22` | `8.50` | `F1` |
 | **`welfare`** | compressible | `6` (`1` / `5`) | — | `2.48` | `1.72` | `20.44` | `1.60` | `23.61` | `G0` |
-| **`metabolism`** | untested/under-explored | `1` (`0` / `1`) | — | `0.00` | `0.00` | `0.00` | `0.00` | `0.00` | `G0` |
+| **`metabolism`** | load-bearing (candidate) | `2` (`0` / `2`) | — | `0.00` | `0.00` | `0.00` | `0.00` | `0.00` | `G0` |
 | **`death`** | untested/under-explored | `0` (`0` / `0`) | — | `0.00` | `0.00` | `0.00` | `0.00` | `0.00` | `none` |
 | **`vision`** | untested/under-explored | `1` (`0` / `1`) | — | `0.00` | `0.00` | `0.00` | `0.00` | `0.00` | `G0` |
-| **`trade`** | compressible | `17` (`4` / `13`) | — | `1.90` | `2.32` | `26.57` | `1.67` | `33.43` | `G0` |
+| **`trade`** | compressible | `19` (`4` / `15`) | — | `1.90` | `2.32` | `26.57` | `1.68` | `33.43` | `G0` |
 | **`mrs_stop`** | compressible | `10` (`4` / `6`) | T1, T7 | `0.79` | `0.68` | `1.03` | `0.56` | `0.78` | `G0` |
 | **`price_rule`** | compressible | `11` (`1` / `10`) | — | `2.26` | `1.32` | `3.12` | `1.35` | `4.16` | `G0` |
 | **`heterogeneity`** | compressible | `14` (`2` / `12`) | T8 | `2.98` | `9.85` | `4.36` | `4.94` | `14.59` | `G0` |
-| **`two_goods`** | compressible | `33` (`2` / `31`) | — | `1.10` | `1.77` | `1.36` | `1.22` | `1.64` | `G0` |
+| **`two_goods`** | compressible | `34` (`2` / `32`) | — | `1.10` | `1.77` | `1.36` | `1.22` | `1.64` | `G0` |
 | **`random_activation`** | compressible | `12` (`1` / `11`) | — | `1.36` | `0.79` | `0.87` | `0.91` | `1.19` | `G0` |
-| **`mesa_framework`** | compressible | `67` (`6` / `61`) | T2, T3, T8 | `2.74` | `4.40` | `3.52` | `1.86` | `11.71` | `G0` |
+| **`mesa_framework`** | compressible | `68` (`6` / `62`) | T2, T3, T8 | `2.74` | `4.40` | `3.52` | `1.86` | `11.71` | `G0` |
